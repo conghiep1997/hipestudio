@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import { spawn } from 'node:child_process';
 import { readFile } from 'node:fs/promises';
 import { once } from 'node:events';
-import { locales } from '../src/i18n.mjs';
+import { locales, siteOrigin } from '../src/i18n.mjs';
 import { selectPublicMedia, selectPublicProducts } from '../src/public-catalog.mjs';
 
 const catalog = JSON.parse(await readFile(new URL('../content/fixtures/products.json', import.meta.url), 'utf8'));
@@ -51,7 +51,8 @@ try {
   assert.equal(((await sitemap.text()).match(/<loc>/g) || []).length, (products.length + 1) * locales.length);
   const robots = await fetch(`${address}/robots.txt`);
   assert.equal(robots.status, 200);
-  assert.match(await robots.text(), /Sitemap: https:\/\/hipestudio\.xyz\/sitemap\.xml/);
+  assert.match(robots.headers.get('content-type'), /^text\/plain/);
+  assert.equal(await robots.text(), `User-agent: *\nAllow: /\nSitemap: ${siteOrigin(process.env.SITE_URL || undefined)}/sitemap.xml\n`);
   for (const {file} of media) {
     const response = await fetch(`${address}/media/${file}`);
     assert.equal(response.status, 200, file);
@@ -80,3 +81,4 @@ try {
   child.kill();
   if (child.exitCode === null && child.signalCode === null) await once(child, 'exit');
 }
+
