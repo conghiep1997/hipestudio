@@ -63,3 +63,6 @@ for (const file of ['avatar.png', 'banner.png', 'style.css']) {
 const landingHtml = await readFile(path.join(root, landing, 'index.html'), 'utf8');
 await writeFile(path.join(landingOutput, 'index.html'),
   landingHtml.replaceAll(siteOrigin() + '/pronapper/', origin + '/pronapper/'));
+
+const pilotRoute = path.join('vi', 'tools', 'csv-validator');
+await cp(path.join(root, 'public', pilotRoute), path.join(dist, pilotRoute), { recursive: true });

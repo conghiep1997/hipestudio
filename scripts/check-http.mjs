@@ -61,6 +61,16 @@ try {
     assert.ok(response.headers.get('content-type')?.startsWith(type), '/pronapper/' + file);
     assert.ok((await response.arrayBuffer()).byteLength > 0, '/pronapper/' + file);
   }
+  const pilot = '/vi/tools/csv-validator/';
+  assert.ok(!sitemapXml.includes(pilot), 'the pilot must stay out of the sitemap');
+  for (const [file, type] of [['', 'text/html'], ['style.css', 'text/css'], ['validator.js', 'text/javascript'], ['app.js', 'text/javascript']]) {
+    const response = await fetch(`${address}${pilot}${file}`, { redirect: 'error' });
+    assert.equal(response.status, 200, `${pilot}${file}`);
+    assert.ok(response.headers.get('content-type')?.startsWith(type), `${pilot}${file}: content type`);
+    const body = await response.text();
+    assert.ok(body.length > 0, `${pilot}${file}: empty response`);
+    if (!file) assert.match(body, /<meta name="robots" content="noindex, nofollow">/);
+  }
   for (const {file} of media) {
     const response = await fetch(`${address}/media/${file}`);
     assert.equal(response.status, 200, file);

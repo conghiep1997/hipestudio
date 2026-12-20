@@ -51,6 +51,7 @@ for (const locale of locales) {
     assert.match(html, /\/media\/hipe-studio\.png/, 'brand image missing');
     assert.deepEqual([...html.matchAll(/<link rel="canonical" href="([^"]+)">/g)].map(([, url]) => url),
       [origin + localizedRoute], localizedRoute + ': each page needs exactly one canonical');
+    assert.ok(!html.includes('/vi/tools/csv-validator/'), localizedRoute + ': pilot link leaked');
     assert.ok(html.includes(`<meta property="og:url" content="${origin}${localizedRoute}">`));
     assert.ok(html.includes(`<meta property="og:image" content="${origin}/media/hipe-studio.png">`));
     assert.match(html, /<meta property="og:title" content="[^"]+">/);

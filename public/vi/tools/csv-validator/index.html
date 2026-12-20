@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<title>Kiểm tra CSV trước khi gộp · Professional Napper</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="validator.js"></script>
+<script defer src="app.js"></script>
+</head>
+<body>
+<main>
+  <header>
+    <p class="brand">Professional Napper <span>· Bản dùng thử</span></p>
+    <h1>Kiểm tra CSV trước khi gộp</h1>
+    <p class="lead">Tìm tệp thiếu cột, mã đơn trùng và dòng sai thành tiền trước khi làm báo cáo tuần. Tệp được xử lý ngay trên thiết bị.</p>
+  </header>
+  <section class="card" aria-labelledby="check-title">
+    <h2 id="check-title">Kiểm tra tệp</h2>
+    <p>Chạy bộ mẫu, rồi tìm dòng sai thành tiền và hai dòng có mã trùng. Bạn cũng có thể chọn tối đa 10 tệp CSV UTF-8 dùng dấu phẩy, mỗi tệp không quá 1 MiB.</p>
+    <button id="sample" type="button">Chạy bộ mẫu</button>
+    <form id="check">
+      <label for="files">Chọn tệp CSV</label>
+      <input type="file" id="files" accept=".csv,text/csv" multiple>
+      <button id="submit" type="submit" class="secondary">Kiểm tra tệp đã chọn</button>
+    </form>
+    <p id="status" role="status" aria-live="polite"></p>
+    <noscript>Bật JavaScript để chạy phép kiểm trong trình duyệt.</noscript>
+  </section>
+  <section id="results" class="card" hidden aria-labelledby="result-title">
+    <h2 id="result-title" tabindex="-1">Kết quả kiểm tra</h2>
+    <dl>
+      <div><dt>Tệp đã chọn</dt><dd id="file-count"></dd></div>
+      <div><dt>Dòng hợp lệ</dt><dd id="accepted"></dd></div>
+      <div><dt>Vấn đề</dt><dd id="flag-count"></dd></div>
+      <div><dt>Thành tiền dòng hợp lệ</dt><dd id="total"></dd></div>
+    </dl>
+    <p id="report-note"></p>
+    <div class="table-scroll" role="region" aria-label="Danh sách vấn đề" tabindex="0">
+      <table><thead><tr><th scope="col">Tệp</th><th scope="col">Dòng</th><th scope="col">Cần kiểm tra</th></tr></thead><tbody id="issues"></tbody></table>
+    </div>
+  </section>
+  <details class="card">
+    <summary>Các cột của mẫu</summary>
+    <code>OrderID, Ngày, Mã, Số lượng, Đơn giá, Thành tiền, Khu vực</code>
+    <p>Tên và thứ tự cột theo đúng mẫu. Dòng hợp lệ đầu tiên của một mã được tính vào tổng. Đối chiếu các mã bị đánh dấu trước khi gộp báo cáo. Công cụ chỉ đọc tệp.</p>
+  </details>
+</main>
+</body>
+</html>
