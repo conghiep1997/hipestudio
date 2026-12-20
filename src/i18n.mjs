@@ -49,6 +49,11 @@ export function localizePage(html, locale = 'en', pathname = '/', origin = siteO
   const newTab = {en:'opens in a new tab',vi:'mở tab mới',es:'se abre en una pestaña nueva',pt:'abre em nova aba',fr:'ouvre un nouvel onglet',de:'öffnet einen neuen Tab',ja:'新しいタブで開く',ko:'새 탭에서 열림','zh-CN':'在新标签页打开',hi:'नए टैब में खुलेगा'}[locale];
   html = html.replace(/<a class="button" ([^>]*target="_blank"[^>]*)>([^<]*)<\/a>/g, (_, attrs, label) => `<a class="button" ${attrs}>${label}<span class="new-tab-note"> (${newTab})</span></a>`);
   const links = alternate ? `<link rel="canonical" href="${origin}${localePath(pathname, locale)}">${locales.map((lang) => `<link rel="alternate" hreflang="${lang}" href="${origin}${localePath(pathname, lang)}">`).join('')}<link rel="alternate" hreflang="x-default" href="${origin}${pathname}">` : '';
+  // Use the already localized and HTML-escaped title/description from the page.
+  const title = (html.match(/<title>([^<]*)<\/title>/)?.[1] || 'Hipe Studio').replaceAll('"', '&quot;');
+  const description = html.match(/<meta name="description" content="([^"]*)">/)?.[1] || title;
+  const social = alternate ? `<meta property="og:type" content="website"><meta property="og:site_name" content="Hipe Studio"><meta property="og:title" content="${title}"><meta property="og:description" content="${description}"><meta property="og:url" content="${origin}${localePath(pathname, locale)}"><meta property="og:image" content="${origin}/media/hipe-studio.png"><meta name="twitter:card" content="summary"><meta name="twitter:title" content="${title}"><meta name="twitter:description" content="${description}"><meta name="twitter:image" content="${origin}/media/hipe-studio.png">` : '';
   const switcher = `<nav class="language-switcher" aria-label="${({en:'Language',vi:'Ngôn ngữ',es:'Idioma',pt:'Idioma',fr:'Langue',de:'Sprache',ja:'言語',ko:'언어','zh-CN':'语言',hi:'भाषा'})[locale]}"><details><summary>${localeNames[locale]}</summary><div class="language-menu">${locales.map((lang) => `<a href="${localePath(pathname, lang)}" lang="${lang}" hreflang="${lang}"${locale === lang ? ' aria-current="page"' : ''}>${localeNames[lang]}</a>`).join('')}</div></details></nav>`;
-  return html.replace('</head>', `${links}</head>`).replace('</header>', `${switcher}</header>`);
+  return html.replace('</head>', `${links}${social}</head>`).replace('</header>', `${switcher}</header>`);
 }
+
