@@ -37,6 +37,7 @@ for (const locale of locales) {
 const routes = ['/', ...products.map(({ slug }) => `/products/${slug}/`)];
 const urls = locales.flatMap((locale) => routes.map((route) => `<url><loc>${origin}${localePath(route, locale)}</loc>${[...locales, 'x-default'].map((lang) => `<xhtml:link rel="alternate" hreflang="${lang}" href="${origin}${localePath(route, lang)}"/>`).join('')}</url>`));
 await writeFile(path.join(dist, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">${urls.join('')}</urlset>\n`);
+await writeFile(path.join(dist, 'robots.txt'), `User-agent: *\nAllow: /\nSitemap: ${origin}/sitemap.xml\n`);
 await mkdir(path.join(dist, 'media'), { recursive: true });
 for (const entry of media) await cp(path.join(root, 'content/media', entry.file), path.join(dist, 'media', entry.file));
 await cp(path.join(root, 'src/site.css'), path.join(dist, 'site.css'));
