@@ -3,7 +3,7 @@ import { translations } from './translations-extra.mjs';
 
 export const locales = ['en','vi','es','pt','fr','de','ja','ko','zh-CN','hi'];
 export const localeNames = {en:'English',vi:'Tiếng Việt',es:'Español',pt:'Português',fr:'Français',de:'Deutsch',ja:'日本語',ko:'한국어','zh-CN':'简体中文',hi:'हिन्दी'};
-export const siteOrigin = (value = 'https://www.hipestudio.abrdns.com') => {
+export const siteOrigin = (value = 'https://hipestudio.xyz') => {
   const url = new URL(value);
   if (!['https:', 'http:'].includes(url.protocol) || url.pathname !== '/' || url.search || url.hash || url.username || url.password) throw new Error('SITE_URL must be an HTTP(S) origin');
   return url.origin;
