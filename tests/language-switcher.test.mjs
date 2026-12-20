@@ -8,12 +8,20 @@ function harness(beforeControls = [], afterControls = []) {
   const selectors = ['main', '.site-header', '.site-footer', '.skip-link'];
   const incoming = Object.fromEntries(selectors.map((key) => [key, { key }]));
   const replaced = {};
-  const metadata = [{ name: 'canonical' }, { name: 'alternates' }];
+  const metadata = [
+    { selector: 'link[rel="canonical"]' },
+    { selector: 'link[rel="alternate"][hreflang]' },
+    { selector: 'meta[name="description"]' },
+    { selector: 'meta[property^="og:"]' },
+    { selector: 'meta[name^="twitter:"]' },
+    { selector: 'script[type="application/ld+json"]' },
+  ];
   const appended = [];
   const removed = [];
   const next = {
     title: 'Vietnamese page', documentElement: { lang: 'vi' },
-    querySelector: (key) => incoming[key], querySelectorAll: () => metadata,
+    querySelector: (key) => incoming[key],
+    querySelectorAll: (selector) => metadata.filter((node) => selector.split(', ').includes(node.selector)),
   };
   let click;
   let controls = beforeControls;

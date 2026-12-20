@@ -16,11 +16,30 @@ assert.equal(catalog.length, 18, 'source catalog changed unexpectedly');
 assert.equal(products.length, 12, 'public catalog must contain only the 12 reviewed pages');
 assert.ok(catalog.filter(({ visibility }) => visibility !== 'public').every(({ slug }) => !products.some((product) => product.slug === slug)), 'private product leaked into the public catalog');
 for (const route of ['index.html','404.html',...products.map(({ slug }) => `products/${slug}/index.html`)]) assert.ok((await stat(path.join(root, route))).isFile(), `missing route ${route}`);
-const expected = new Set(['index.html','404.html','site.css','shop-profit.mjs','shop-profit-demo.mjs','product-page.mjs','product-demos.mjs','i18n.mjs','translations-en.mjs','translations-extra.mjs','products','media','assets',...locales.filter(l => l !== 'en').map(l => l.toLowerCase()),'sitemap.xml','googledf11d98c074555f6.html','google08c273990796fafe.html']);
+const expected = new Set(['index.html','404.html','site.css','shop-profit.mjs','shop-profit-demo.mjs','product-page.mjs','product-demos.mjs','i18n.mjs','translations-en.mjs','translations-extra.mjs','products','pronapper','media','assets',...locales.filter(l => l !== 'en').map(l => l.toLowerCase()),'sitemap.xml','robots.txt','googledf11d98c074555f6.html','google08c273990796fafe.html']);
 assert.deepEqual((await readdir(root)).sort(), [...expected].sort());
 assert.deepEqual((await readdir(path.join(root,'assets/fonts'))).sort(), ['OFL.txt','be-vietnam-pro-400-latin-ext.woff2','be-vietnam-pro-400-latin.woff2','be-vietnam-pro-700-latin-ext.woff2','be-vietnam-pro-700-latin.woff2']);
 const origin = siteOrigin(process.env.SITE_URL || undefined);
+const landing = path.join(root, 'pronapper');
+assert.deepEqual((await readdir(landing)).sort(), ['avatar.png', 'banner.png', 'index.html', 'style.css']);
+const landingHtml = await readFile(path.join(landing, 'index.html'), 'utf8');
+assert.match(landingHtml, /<html lang="vi">/);
+assert.deepEqual([...landingHtml.matchAll(/<link rel="canonical" href="([^"]+)">/g)].map(([, url]) => url),
+  [origin + '/pronapper/']);
+assert.ok(landingHtml.includes('<meta property="og:image" content="' + origin + '/pronapper/banner.png">'));
+assert.ok(landingHtml.includes('<meta property="og:url" content="' + origin + '/pronapper/">'));
+assert.match(landingHtml, /<meta name="twitter:card" content="summary_large_image">/);
+assert.ok(landingHtml.includes('<meta name="twitter:image" content="' + origin + '/pronapper/banner.png">'));
+const landingStructuredData = landingHtml.match(/<script type="application\/ld\+json">([^<]+)<\/script>/)?.[1];
+assert.deepEqual(JSON.parse(landingStructuredData), {
+  '@context': 'https://schema.org', '@type': 'WebPage', url: origin + '/pronapper/', inLanguage: 'vi',
+});
+for (const [, link] of landingHtml.matchAll(/(?:href|src)="(\/[^"#]*)(?:#[^"]*)?"/g)) {
+  assert.ok((await stat(path.join(root, link, link.endsWith('/') ? 'index.html' : ''))).isFile(), link);
+}
 const sitemap = await readFile(path.join(root, 'sitemap.xml'), 'utf8');
+const robots = await readFile(path.join(root, 'robots.txt'), 'utf8');
+assert.equal(robots, `User-agent: *\nAllow: /\nSitemap: ${origin}/sitemap.xml\n`);
 assert.equal((sitemap.match(/<loc>/g) || []).length, (products.length + 1) * locales.length);
 for (const locale of locales) {
   assert.deepEqual((await readdir(path.join(root, locale === 'en' ? 'products' : `${locale.toLowerCase()}/products`))).sort(), products.map(({ slug }) => slug).sort());
@@ -30,7 +49,25 @@ for (const locale of locales) {
     assert.ok(html.includes(`<html lang="${locale}">`));
     assert.match(html, /<title>/);
     assert.match(html, /\/media\/hipe-studio\.png/, 'brand image missing');
-    assert.ok(html.includes(`<link rel="canonical" href="${origin}${localizedRoute}">`));
+    assert.deepEqual([...html.matchAll(/<link rel="canonical" href="([^"]+)">/g)].map(([, url]) => url),
+      [origin + localizedRoute], localizedRoute + ': each page needs exactly one canonical');
+    assert.ok(html.includes(`<meta property="og:url" content="${origin}${localizedRoute}">`));
+    assert.ok(html.includes(`<meta property="og:image" content="${origin}/media/hipe-studio.png">`));
+    assert.match(html, /<meta property="og:title" content="[^"]+">/);
+    assert.match(html, /<meta property="og:description" content="[^"]+">/);
+    assert.match(html, /<meta name="twitter:card" content="summary">/);
+    assert.match(html, /<meta name="twitter:title" content="[^"]+">/);
+    assert.match(html, /<meta name="twitter:description" content="[^"]+">/);
+    assert.ok(html.includes('<meta name="twitter:image" content="' + origin + '/media/hipe-studio.png">'));
+    const jsonLd = html.match(/<script type="application\/ld\+json">([^<]+)<\/script>/)?.[1];
+    assert.deepEqual(JSON.parse(jsonLd), {
+      '@context': 'https://schema.org', '@type': 'WebPage', url: origin + localizedRoute, inLanguage: locale,
+    });
+    const sitemapEntry = sitemap.split('<url>').find((entry) => entry.startsWith('<loc>' + origin + localizedRoute + '</loc>'));
+    assert.ok(sitemapEntry, localizedRoute + ': missing sitemap entry');
+    for (const lang of [...locales, 'x-default']) {
+      assert.ok(sitemapEntry.includes('hreflang="' + lang + '" href="' + origin + localePath(route, lang) + '"'));
+    }
     for (const lang of [...locales, 'x-default']) assert.ok(html.includes(`hreflang="${lang}" href="${origin}${localePath(route, lang)}"`));
     const footer = html.match(/<footer class="site-footer">[\s\S]*?<p>([^<]+)<\/p>/)?.[1] || '';
     assert.ok(footer.includes('Hipe Studio') && footer.includes('12'), `${localizedRoute}: incorrect public product count`);
