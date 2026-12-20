@@ -22,6 +22,10 @@ test('both locales have reciprocal page switchers, canonical URLs, and hreflang'
       const html = product ? renderProduct(product, locale, origin) : renderHome(products, locale, origin);
       assert.ok(html.includes(`<html lang="${locale}">`));
       assert.ok(html.includes(`rel="canonical" href="${origin}${localePath(route, locale)}"`));
+      assert.ok(html.includes(`<meta property="og:url" content="${origin}${localePath(route, locale)}">`));
+      assert.ok(html.includes(`<meta property="og:image" content="${origin}/media/hipe-studio.png">`));
+      assert.match(html, /<meta property="og:title" content="[^"]+">/);
+      assert.match(html, /<meta property="og:description" content="[^"]+">/);
       for (const lang of locales) {
         const path = localePath(route, lang);
         assert.ok(html.includes(`rel="alternate" hreflang="${lang}" href="${origin}${path}"`));
@@ -119,10 +123,11 @@ test('verified store buttons retain destinations and pending Lite pages have no 
 test('404 pages are localized and excluded from canonical and hreflang sets', () => {
   assert.match(renderNotFound(), /Page not found/);
   assert.match(renderNotFound('vi'), /Không tìm thấy trang/);
-  assert.doesNotMatch(renderNotFound(), /rel="canonical"|rel="alternate"/);
+  assert.doesNotMatch(renderNotFound(), /rel="canonical"|rel="alternate"|property="og:/);
 });
 
 test('site origin rejects paths, credentials, and non-HTTP protocols', () => {
   assert.equal(siteOrigin('https://studio.example/'), origin);
   for (const url of ['https://studio.example/path', 'javascript:alert(1)', 'https://a:b@studio.example/']) assert.throws(() => siteOrigin(url));
 });
+
