@@ -25,19 +25,14 @@ npm run verify:ci
 
 ## Production deployment
 
-Run `npm run verify:ci` and upload the contents of `dist/` to the `hipe-studio` Cloudflare Pages project.
-ClouDNS points `www` to `hipe-studio.pages.dev`. Verify HTTPS on `www.hipestudio.abrdns.com` before deploying the apex redirect.
-For the Netlify apex deployment, add [the redirect rules](netlify-redirect/_redirects) at the root of the upload package.
-Check that an apex product URL returns 301 with the same path and query string on the `www` host.
-The Netlify fallback sends clients with a cached old `www` CNAME to the Pages hostname with a temporary redirect.
-Netlify pairs the apex and `www` on its certificate. After moving `www` to Pages, Netlify reported a renewal failure.
-The apex certificate currently expires March 15, 2027. Netlify support can separate the paired names for apex-only certificate provisioning.
+Run `npm run verify:ci` to prepare the static artifact. Follow the [release review](docs/RELEASE_READINESS.md) for the Git-connected `hipe-studio` Pages project, remote preview, release approval, and rollback.
+The primary origin is https://hipestudio.xyz. Verify the approved release scope and rollback target before updating Pages. Legacy hostname redirects are managed separately. Verify that redirected requests preserve the product path and query string.
 
 ## Languages and public URLs
 
 English is the default at `/` and `/products/[slug]/`; Vietnamese is under `/vi/`. The local build also generates Spanish, Portuguese, French, German, Japanese, Korean, Simplified Chinese and Hindi routes. The header switcher keeps the current product. Vietnamese source copy stays in `content/fixtures/products.json` and the templates; translation modules supply the other locales, including demo labels and feedback. Product names stay the same. Local generation is not proof that every locale is published or editorially reviewed.
 
-Builds generate canonical URLs, reciprocal hreflang links across 10 languages (with x-default), and `dist/sitemap.xml` with 130 localized URLs: 12 product pages and one homepage per locale. Set `SITE_URL` to the production origin when building if it differs from `https://www.hipestudio.abrdns.com`. Use the same value when running `scripts/check-output.mjs`. Neither 404 page is indexed in the sitemap.
+Builds generate canonical URLs, reciprocal hreflang links across 10 languages (with x-default), and `dist/sitemap.xml` with 130 localized URLs: 12 product pages and one homepage per locale. Set `SITE_URL` to the production origin when building if it differs from `https://hipestudio.xyz`. Use the same value when running `scripts/check-output.mjs`. Neither 404 page is indexed in the sitemap.
 
 Product `storeLinks` contain the destination URL and Vietnamese button label, with an English translation in the dictionary. Store buttons append `utm_source=hipe-showcase`, `utm_medium=web`, and the product's `utmCampaign` (or slug). The Lite email form remains a local demo.
 
@@ -64,7 +59,7 @@ Thêm sản phẩm bằng slug mới trong `content/fixtures/products.json`, kha
 
 ## Trạng thái nội dung
 
-Shop Profit Calculator, Product Image Batch Kit, Product Listing AI Playbook và Indie Launch Directory được gắn trạng thái “Đang xác minh khả năng nhận Lite”; website không còn CTA dẫn sang gói Pro cho các SKU này. Các listing bán hàng bên ngoài chưa được sửa, và khả năng giao Lite vẫn cần xác minh. Các trang public còn lại giữ nhóm và trạng thái trong fixture. Sáu SKU bổ sung (Laser, Reseller, Home Bakery, Marketplace, Shopify và Dev Utility) vẫn là `Candidate cục bộ` và không có route/media trong build public cho tới khi quyền, tier, package buyer và review được xác nhận. Media candidate được giữ ở nguồn và manifest để duyệt nội bộ; candidate CLI được ghi rõ là output replay. Showcase không có checkout, tài khoản, telemetry hay upload.
+Shop Profit Calculator, Product Image Batch Kit, Product Listing AI Playbook và Indie Launch Directory được gắn trạng thái “Đang xác minh giao Lite và media thao tác”; website không còn CTA dẫn sang gói Pro cho các SKU này. Các listing bán hàng bên ngoài chưa được sửa, và khả năng giao Lite vẫn cần xác minh. Các trang public còn lại giữ nhóm và trạng thái trong fixture. Sáu SKU bổ sung (Laser, Reseller, Home Bakery, Marketplace, Shopify và Dev Utility) vẫn là `Candidate cục bộ` và không có route/media trong build public cho tới khi quyền, tier, package buyer và review được xác nhận. Media candidate được giữ ở nguồn và manifest để duyệt nội bộ; candidate CLI được ghi rõ là output replay. Showcase không có checkout, tài khoản, telemetry hay upload.
 
 ## Repo
 
