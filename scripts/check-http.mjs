@@ -49,6 +49,9 @@ try {
   assert.equal(sitemap.status, 200);
   assert.match(sitemap.headers.get('content-type'), /^application\/xml/);
   assert.equal(((await sitemap.text()).match(/<loc>/g) || []).length, (products.length + 1) * locales.length);
+  const robots = await fetch(`${address}/robots.txt`);
+  assert.equal(robots.status, 200);
+  assert.match(await robots.text(), /Sitemap: https:\/\/hipestudio\.xyz\/sitemap\.xml/);
   for (const {file} of media) {
     const response = await fetch(`${address}/media/${file}`);
     assert.equal(response.status, 200, file);
