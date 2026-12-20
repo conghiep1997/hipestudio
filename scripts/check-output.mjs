@@ -16,11 +16,13 @@ assert.equal(catalog.length, 18, 'source catalog changed unexpectedly');
 assert.equal(products.length, 12, 'public catalog must contain only the 12 reviewed pages');
 assert.ok(catalog.filter(({ visibility }) => visibility !== 'public').every(({ slug }) => !products.some((product) => product.slug === slug)), 'private product leaked into the public catalog');
 for (const route of ['index.html','404.html',...products.map(({ slug }) => `products/${slug}/index.html`)]) assert.ok((await stat(path.join(root, route))).isFile(), `missing route ${route}`);
-const expected = new Set(['index.html','404.html','site.css','shop-profit.mjs','shop-profit-demo.mjs','product-page.mjs','product-demos.mjs','i18n.mjs','translations-en.mjs','translations-extra.mjs','products','media','assets',...locales.filter(l => l !== 'en').map(l => l.toLowerCase()),'sitemap.xml','googledf11d98c074555f6.html','google08c273990796fafe.html']);
+const expected = new Set(['index.html','404.html','site.css','shop-profit.mjs','shop-profit-demo.mjs','product-page.mjs','product-demos.mjs','i18n.mjs','translations-en.mjs','translations-extra.mjs','products','media','assets',...locales.filter(l => l !== 'en').map(l => l.toLowerCase()),'sitemap.xml','robots.txt','googledf11d98c074555f6.html','google08c273990796fafe.html']);
 assert.deepEqual((await readdir(root)).sort(), [...expected].sort());
 assert.deepEqual((await readdir(path.join(root,'assets/fonts'))).sort(), ['OFL.txt','be-vietnam-pro-400-latin-ext.woff2','be-vietnam-pro-400-latin.woff2','be-vietnam-pro-700-latin-ext.woff2','be-vietnam-pro-700-latin.woff2']);
 const origin = siteOrigin(process.env.SITE_URL || undefined);
 const sitemap = await readFile(path.join(root, 'sitemap.xml'), 'utf8');
+const robots = await readFile(path.join(root, 'robots.txt'), 'utf8');
+assert.equal(robots, `User-agent: *\nAllow: /\nSitemap: ${origin}/sitemap.xml\n`);
 assert.equal((sitemap.match(/<loc>/g) || []).length, (products.length + 1) * locales.length);
 for (const locale of locales) {
   assert.deepEqual((await readdir(path.join(root, locale === 'en' ? 'products' : `${locale.toLowerCase()}/products`))).sort(), products.map(({ slug }) => slug).sort());
