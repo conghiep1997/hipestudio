@@ -33,6 +33,10 @@ for (const locale of locales) {
     assert.match(html, /<title>/);
     assert.match(html, /\/media\/hipe-studio\.png/, 'brand image missing');
     assert.ok(html.includes(`<link rel="canonical" href="${origin}${localizedRoute}">`));
+    assert.ok(html.includes(`<meta property="og:url" content="${origin}${localizedRoute}">`));
+    assert.ok(html.includes(`<meta property="og:image" content="${origin}/media/hipe-studio.png">`));
+    assert.match(html, /<meta property="og:title" content="[^"]+">/);
+    assert.match(html, /<meta property="og:description" content="[^"]+">/);
     for (const lang of [...locales, 'x-default']) assert.ok(html.includes(`hreflang="${lang}" href="${origin}${localePath(route, lang)}"`));
     const footer = html.match(/<footer class="site-footer">[\s\S]*?<p>([^<]+)<\/p>/)?.[1] || '';
     assert.ok(footer.includes('Hipe Studio') && footer.includes('12'), `${localizedRoute}: incorrect public product count`);
@@ -47,3 +51,4 @@ for (const locale of locales) {
 assert.match(await readFile(path.join(root,'404.html'),'utf8'),/Not found/);
 assert.match(await readFile(path.join(root,'vi/404.html'),'utf8'),/Không tìm thấy/);
 console.log(`Verified ${products.length * locales.length} product routes, localized homepages and 404s, hreflang, internal links, sitemap, and output allowlist.`);
+
