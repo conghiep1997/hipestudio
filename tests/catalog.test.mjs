@@ -28,14 +28,14 @@ test('source catalog has eighteen records and the public catalog has twelve revi
   assert.equal(products.length, 18);
   assert.equal(new Set(products.map(({ slug }) => slug)).size, 18);
   assert.equal(publicProducts.length, 12);
-  assert.equal(products[0].stage, 'Đang xác minh khả năng nhận Lite');
-  assert.equal(products[1].stage, 'Bản duyệt RC5');
+  assert.equal(products[0].stage, 'Đang xác minh giao Lite và media thao tác');
+  assert.equal(products[1].stage, 'Bản duyệt RC5 · chưa có video thao tác');
   const concepts = products.filter(({ group }) => group === 'Concept đang phát triển');
   assert.equal(concepts.length, 3);
-  assert.equal(products.find(({ slug }) => slug === 'product-listing-ai-playbook').stage, 'Đang xác minh khả năng nhận Lite');
+  assert.equal(products.find(({ slug }) => slug === 'product-listing-ai-playbook').stage, 'Đang xác minh giao Lite và media thao tác');
   assert.ok(concepts.every(({ stage }) => stage === 'Concept'));
   assert.ok(concepts.every(({ example, table }) => example?.length || table?.length));
-  assert.equal(products.find(({ slug }) => slug === 'reelday-studio').stage, 'Ứng dụng cục bộ');
+  assert.equal(products.find(({ slug }) => slug === 'reelday-studio').stage, 'Ứng dụng cục bộ · media thao tác đang chờ duyệt');
   for (const product of products) assert.ok(product.slug && product.name && product.summary && product.stage);
   assert.deepEqual(products.filter(({ stage }) => stage === 'Candidate cục bộ').map(({ slug }) => slug).sort(), ['dev-local-utility-kit','home-bakery-costing-tracker','laser-3d-quote-calculator','marketplace-profit-calculator','reseller-profit-tax-tracker','shopify-net-profit-calculator'].sort());
 });
@@ -44,7 +44,7 @@ test('Lite delivery review pages have no external store links', () => {
   const slugs = ['shop-profit-calculator','product-image-batch-kit','product-listing-ai-playbook','indie-launch-directory'];
   for (const slug of slugs) {
     const product = products.find((entry) => entry.slug === slug);
-    assert.equal(product.stage, 'Đang xác minh khả năng nhận Lite', slug);
+    assert.equal(product.stage, 'Đang xác minh giao Lite và media thao tác', slug);
     assert.deepEqual(product.storeLinks || [], [], `${slug}: unverified Lite listing CTA remains`);
   }
 });
@@ -130,7 +130,7 @@ test('product pages load demos without a misleading Lite signup', () => {
 
 test('reviewed catalog matches the available local product artifacts', () => {
   const indie = products.find(({ slug }) => slug === 'indie-launch-directory');
-  assert.equal(indie.stage, 'Đang xác minh khả năng nhận Lite');
+  assert.equal(indie.stage, 'Đang xác minh giao Lite và media thao tác');
   assert.deepEqual(indie.example.map(item => item.split(' — ')[0]), ['name','url','category','audience','price_status','submission_url','requirements','checked_at','source_url','notes']);
   assert.match(indie.body, /60/);
   const icons = products.find(({ slug }) => slug === 'commerce-outline-icons');
