@@ -115,7 +115,7 @@ export function initLanguageSwitcher(doc = document, win = window) {
         }
         doc.title = next.title;
         doc.documentElement.lang = locale;
-        const metadata = 'link[rel="canonical"], link[rel="alternate"][hreflang], meta[name="description"]';
+        const metadata = 'link[rel="canonical"], link[rel="alternate"][hreflang], meta[name="description"], meta[property^="og:"], meta[name^="twitter:"], script[type="application/ld+json"]';
         doc.querySelectorAll(metadata).forEach((node) => node.remove());
         next.querySelectorAll(metadata).forEach((node) => doc.head.append(doc.importNode(node, true)));
         win.history.replaceState(win.history.state, '', target.href);
