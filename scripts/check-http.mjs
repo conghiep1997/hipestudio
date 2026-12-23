@@ -33,7 +33,9 @@ try {
     const prefix = locale === 'en' ? '' : `/${locale.toLowerCase()}`;
     const localizedHome = await fetch(`${address}${prefix}/`);
     assert.equal(localizedHome.status, 200);
-    assert.ok((await localizedHome.text()).includes(`<html lang="${locale}">`));
+    const homeHtml = await localizedHome.text();
+    assert.ok(homeHtml.includes(`<html lang="${locale}">`));
+    assert.ok(homeHtml.includes('href="/pronapper/" hreflang="vi"'));
     for (const product of products) {
       const response = await fetch(`${address}${prefix}/products/${product.slug}/`);
       assert.equal(response.status, 200, product.slug);
@@ -54,7 +56,8 @@ try {
   const origin = siteOrigin(process.env.SITE_URL || undefined);
   assert.equal(await robots.text(), 'User-agent: *\nAllow: /\nSitemap: ' + origin + '/sitemap.xml\n');
   const sitemapXml = await sitemap.text();
-  assert.equal((sitemapXml.match(/<loc>/g) || []).length, (products.length + 1) * locales.length);
+  assert.equal((sitemapXml.match(/<loc>/g) || []).length, (products.length + 1) * locales.length + 1);
+  assert.ok(sitemapXml.includes(`<url><loc>${origin}/pronapper/</loc></url>`));
   for (const [file, type] of [['', 'text/html'], ['style.css', 'text/css'], ['avatar.png', 'image/png'], ['banner.png', 'image/png']]) {
     const response = await fetch(address + '/pronapper/' + file, { redirect: 'error' });
     assert.equal(response.status, 200, '/pronapper/' + file);

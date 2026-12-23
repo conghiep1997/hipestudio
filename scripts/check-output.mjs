@@ -40,7 +40,8 @@ for (const [, link] of landingHtml.matchAll(/(?:href|src)="(\/[^"#]*)(?:#[^"]*)?
 const sitemap = await readFile(path.join(root, 'sitemap.xml'), 'utf8');
 const robots = await readFile(path.join(root, 'robots.txt'), 'utf8');
 assert.equal(robots, `User-agent: *\nAllow: /\nSitemap: ${origin}/sitemap.xml\n`);
-assert.equal((sitemap.match(/<loc>/g) || []).length, (products.length + 1) * locales.length);
+assert.equal((sitemap.match(/<loc>/g) || []).length, (products.length + 1) * locales.length + 1);
+assert.ok(sitemap.includes(`<url><loc>${origin}/pronapper/</loc></url>`));
 for (const locale of locales) {
   assert.deepEqual((await readdir(path.join(root, locale === 'en' ? 'products' : `${locale.toLowerCase()}/products`))).sort(), products.map(({ slug }) => slug).sort());
   for (const route of ['/', ...products.map(({ slug }) => `/products/${slug}/`)]) {
@@ -48,6 +49,11 @@ for (const locale of locales) {
     const html = await readFile(path.join(root, localizedRoute, 'index.html'),'utf8');
     assert.ok(html.includes(`<html lang="${locale}">`));
     assert.match(html, /<title>/);
+    if (route === '/') assert.ok(html.includes('href="/pronapper/" hreflang="vi"'), localizedRoute + ': missing creator hub link');
+    const description = html.match(/<meta name="description" content="([^"]+)">/)?.[1];
+    const title = html.match(/<title>([^<]+)<\/title>/)?.[1];
+    assert.ok(description?.trim() && description !== title?.replace(/ \u00b7 Hipe Studio$/, ''), localizedRoute + ': missing distinct description');
+    assert.ok(html.includes('<meta property="og:description" content="' + description + '">'), localizedRoute + ': social description mismatch');
     assert.match(html, /\/media\/hipe-studio\.png/, 'brand image missing');
     assert.deepEqual([...html.matchAll(/<link rel="canonical" href="([^"]+)">/g)].map(([, url]) => url),
       [origin + localizedRoute], localizedRoute + ': each page needs exactly one canonical');
