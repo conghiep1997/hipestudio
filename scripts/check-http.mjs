@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import { spawn } from 'node:child_process';
 import { readFile } from 'node:fs/promises';
 import { once } from 'node:events';
-import { locales } from '../src/i18n.mjs';
+import { locales, siteOrigin } from '../src/i18n.mjs';
 import { selectPublicMedia, selectPublicProducts } from '../src/public-catalog.mjs';
 
 const catalog = JSON.parse(await readFile(new URL('../content/fixtures/products.json', import.meta.url), 'utf8'));
@@ -33,7 +33,9 @@ try {
     const prefix = locale === 'en' ? '' : `/${locale.toLowerCase()}`;
     const localizedHome = await fetch(`${address}${prefix}/`);
     assert.equal(localizedHome.status, 200);
-    assert.ok((await localizedHome.text()).includes(`<html lang="${locale}">`));
+    const homeHtml = await localizedHome.text();
+    assert.ok(homeHtml.includes(`<html lang="${locale}">`));
+    assert.ok(homeHtml.includes('href="/pronapper/" hreflang="vi"'));
     for (const product of products) {
       const response = await fetch(`${address}${prefix}/products/${product.slug}/`);
       assert.equal(response.status, 200, product.slug);
@@ -48,7 +50,26 @@ try {
   const sitemap = await fetch(`${address}/sitemap.xml`);
   assert.equal(sitemap.status, 200);
   assert.match(sitemap.headers.get('content-type'), /^application\/xml/);
-  assert.equal(((await sitemap.text()).match(/<loc>/g) || []).length, (products.length + 1) * locales.length);
+  const robots = await fetch(address + '/robots.txt');
+  assert.equal(robots.status, 200);
+  assert.match(robots.headers.get('content-type'), /^text\/plain/);
+  const origin = siteOrigin(process.env.SITE_URL || undefined);
+  assert.equal(await robots.text(), 'User-agent: *\nAllow: /\nSitemap: ' + origin + '/sitemap.xml\n');
+  const sitemapXml = await sitemap.text();
+  assert.equal((sitemapXml.match(/<loc>/g) || []).length, (products.length + 1) * locales.length + 1);
+  assert.ok(sitemapXml.includes(`<url><loc>${origin}/pronapper/</loc></url>`));
+  for (const [file, type] of [['', 'text/html'], ['style.css', 'text/css'], ['avatar.png', 'image/png'], ['banner.png', 'image/png']]) {
+    const response = await fetch(address + '/pronapper/' + file, { redirect: 'error' });
+    assert.equal(response.status, 200, '/pronapper/' + file);
+    assert.ok(response.headers.get('content-type')?.startsWith(type), '/pronapper/' + file);
+    assert.ok((await response.arrayBuffer()).byteLength > 0, '/pronapper/' + file);
+  }
+  const pilot = '/vi/tools/csv-validator/';
+  assert.ok(!sitemapXml.includes(pilot), 'the pilot must stay out of the sitemap');
+  for (const file of ['', 'style.css', 'validator.js', 'app.js']) {
+    const response = await fetch(`${address}${pilot}${file}`, { redirect: 'error' });
+    assert.equal(response.status, 404, `unapproved pilot must not deploy: ${pilot}${file}`);
+  }
   for (const {file} of media) {
     const response = await fetch(`${address}/media/${file}`);
     assert.equal(response.status, 200, file);

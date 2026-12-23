@@ -1,0 +1,61 @@
+@font-face {
+  font-family: "Be Vietnam Pro";
+  src: url("/assets/fonts/be-vietnam-pro-400-latin-ext.woff2");
+  font-display: swap;
+}
+@font-face {
+  font-family: "Be Vietnam Pro";
+  src: url("/assets/fonts/be-vietnam-pro-700-latin-ext.woff2");
+  font-weight: 700;
+  font-display: swap;
+}
+* { box-sizing: border-box; }
+body {
+  --lavender: #c9b8ff;
+  --yellow: #ffd54f;
+  --line: 1px solid #38383f;
+  margin: auto;
+  width: min(1080px, 90%);
+  background: #141418;
+  color: #f7f3e9;
+  font: 16px/1.6 "Be Vietnam Pro", sans-serif;
+}
+a { color: inherit; text-decoration: none; }
+a:hover, a:focus-visible, h1 span, .brand span { color: var(--lavender); }
+a:focus-visible { outline: 3px solid var(--yellow); outline-offset: 4px; }
+header, .brand, .hero, nav { display: flex; align-items: center; }
+header, .hero { justify-content: space-between; }
+header { padding: 22px 0; border-bottom: var(--line); }
+.brand { font-size: 1.35rem; font-weight: 700; letter-spacing: -.04em; }
+.brand img { border-radius: 50%; margin-right: 12px; }
+.hero { padding: clamp(48px, 6vw, 90px) 0; }
+h1 { margin: 0; font-size: clamp(2rem, 4.4vw, 3.8rem); letter-spacing: -.055em; line-height: 1.18; }
+p { max-width: 490px; margin: 24px 0 30px; color: #d1cfd8; font-size: 1.1rem; }
+.cta { display: inline-flex; gap: 24px; padding: 13px 23px; background: var(--yellow); color: #141418; border-radius: 32px; font-weight: 700; }
+.cta:hover, .cta:focus-visible { background: var(--lavender); color: #141418; }
+.hero-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; }
+.secondary-cta { text-decoration: underline; text-underline-offset: 4px; font-weight: 600; }
+/* Frame the original mascot, excluding the banner lettering. */
+.mascot { flex: 0 0 38%; aspect-ratio: 1.48; overflow: hidden; position: relative; }
+.mascot img { position: absolute; width: 505%; left: -113%; top: -158%; max-width: none; }
+h2 { font-size: 1.4rem; letter-spacing: -.035em; }
+.tool { display: grid; grid-template-columns: 34% 1fr auto; align-items: center; gap: 20px; padding: 22px 0; border-top: var(--line); }
+.tool strong { font-size: 1.16rem; }
+.tool span, small { color: #bbb9c6; }
+.tool::after { content: "↗"; color: var(--lavender); font-size: 1.6rem; }
+footer { padding: 48px 0; }
+nav { flex-wrap: wrap; gap: 10px 26px; color: var(--lavender); margin-bottom: 24px; }
+nav a:hover, small a { text-decoration: underline; text-underline-offset: 4px; }
+@media (max-width: 740px) {
+  header { font-size: .9rem; padding: 16px 0; }
+  .brand { font-size: 1.08rem; }
+  .brand img { width: 35px; height: 35px; margin-right: 7px; }
+  .hero { flex-direction: column-reverse; text-align: center; padding: 28px 0 44px; gap: 24px; }
+  .hero-actions { justify-content: center; }
+  .mascot { width: min(68%, 290px); flex: none; }
+  h1 { font-size: clamp(1.5rem, 8.3vw, 2.6rem); }
+  p { font-size: 1rem; margin: 18px auto 24px; }
+  .tool { grid-template-columns: 1fr auto; gap: 6px 12px; }
+  .tool span { grid-column: 1; }
+  .tool::after { grid-column: 2; grid-row: 1 / 3; }
+}
