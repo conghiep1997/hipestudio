@@ -36,7 +36,7 @@ for (const locale of locales) {
 }
 const routes = ['/', ...products.map(({ slug }) => `/products/${slug}/`)];
 const urls = locales.flatMap((locale) => routes.map((route) => `<url><loc>${origin}${localePath(route, locale)}</loc>${[...locales, 'x-default'].map((lang) => `<xhtml:link rel="alternate" hreflang="${lang}" href="${origin}${localePath(route, lang)}"/>`).join('')}</url>`));
-urls.push(`<url><loc>${origin}/pronapper/</loc></url>`);
+urls.push(`<url><loc>${origin}/napper-chill/</loc></url>`);
 await writeFile(path.join(dist, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">${urls.join('')}</urlset>\n`);
 await writeFile(path.join(dist, 'robots.txt'), `User-agent: *\nAllow: /\nSitemap: ${origin}/sitemap.xml\n`);
 await mkdir(path.join(dist, 'media'), { recursive: true });
@@ -56,11 +56,12 @@ await cp(path.join(root, 'public/googledf11d98c074555f6.html'), path.join(dist, 
 await cp(path.join(root, 'public/google08c273990796fafe.html'), path.join(dist, 'google08c273990796fafe.html'));
 
 const landing = path.join('public', 'pronapper');
-const landingOutput = path.join(dist, 'pronapper');
+const landingOutput = path.join(dist, 'napper-chill');
 await mkdir(landingOutput, { recursive: true });
 for (const file of ['avatar.png', 'banner.png', 'style.css']) {
   await cp(path.join(root, landing, file), path.join(landingOutput, file));
 }
 const landingHtml = await readFile(path.join(root, landing, 'index.html'), 'utf8');
 await writeFile(path.join(landingOutput, 'index.html'),
-  landingHtml.replaceAll(siteOrigin() + '/pronapper/', origin + '/pronapper/'));
+  landingHtml.replaceAll(siteOrigin() + '/napper-chill/', origin + '/napper-chill/'));
+await cp(path.join(root, 'public/_redirects'), path.join(dist, '_redirects'));

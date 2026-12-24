@@ -1,0 +1,9 @@
+# Permanent route migration; exact paths only.
+/pronapper /napper-chill/ 301
+/pronapper/ /napper-chill/ 301
+/pronapper/index.html /napper-chill/ 301
+/pronapper/avatar.png /napper-chill/avatar.png 301
+/pronapper/banner.png /napper-chill/banner.png 301
+/pronapper/style.css /napper-chill/style.css 301
+/napper-chill /napper-chill/ 301
+/napper-chill/index.html /napper-chill/ 301
