@@ -83,7 +83,6 @@ test('review badges preserve Lite and media gates in every locale', () => {
   };
   const states = {
     'shop-profit-calculator': 'Đang xác minh giao Lite và media thao tác',
-    'product-image-batch-kit': 'Đang xác minh giao Lite và media thao tác',
     'product-listing-ai-playbook': 'Đang xác minh giao Lite và media thao tác',
     'indie-launch-directory': 'Đang xác minh giao Lite và media thao tác',
     'irregular-income-budget-2027': 'Bản duyệt RC5 · chưa có video thao tác',

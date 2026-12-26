@@ -21,7 +21,7 @@ test('public Pro and verified Lite CTA destinations are exact; HOLD products hav
     const html = renderProduct(product);
     for (const url of urls) assert.ok(html.includes(url), slug + ': ' + url);
   }
-  for (const slug of ['n8n-content-research-pack', 'commerce-outline-icons', 'digital-download-starter']) {
+  for (const slug of ['n8n-content-research-pack', 'digital-download-starter']) {
     const product = products.find((entry) => entry.slug === slug);
     assert.deepEqual(product.storeLinks || [], [], slug);
     assert.doesNotMatch(renderProduct(product), /https:\/\/(?:payhip\.com|hipestudiovn\.gumroad\.com|hipe-studio\.itch\.io)\//);
@@ -47,11 +47,11 @@ test('source catalog has nineteen records and the public catalog has eighteen re
   assert.deepEqual(products.filter(({ stage }) => stage === 'Candidate cục bộ').map(({ slug }) => slug).sort(), ['dev-local-utility-kit'].sort());
 });
 
-test('Lite delivery review pages have no external store links', () => {
-  const slugs = ['product-image-batch-kit'];
+test('HOLD delivery review pages have no external store links', () => {
+  const slugs = ['n8n-content-research-pack','digital-download-starter'];
   for (const slug of slugs) {
     const product = products.find((entry) => entry.slug === slug);
-    assert.equal(product.stage, 'Đang xác minh giao Lite và media thao tác', slug);
+    assert.equal(product.stage, 'Đang xác minh gói giao và media', slug);
     assert.deepEqual(product.storeLinks || [], [], `${slug}: unverified Lite listing CTA remains`);
   }
 });
@@ -167,6 +167,7 @@ test('new listing-only routes expose qualified storefronts without unapproved me
     'reseller-profit-tax-tracker': ['https://hipe-studio.itch.io/2027-reseller-profit-schedule-c-tax-tracker-v123','https://hipestudiovn.gumroad.com/l/jappep','https://payhip.com/b/vDd9W'],
     'home-bakery-costing-tracker': ['https://hipe-studio.itch.io/home-bakery-recipe-costing-order-tracker-v123','https://payhip.com/b/k2PHX'],
     'bulk-link-opener-tab-scraper': ['https://hipe-studio.itch.io/bulk-link-opener-tab-scraper-v112','https://payhip.com/b/ULlca'],
+    'product-image-batch-kit': ['https://hipe-studio.itch.io/product-image-batch-kit-pro','https://hipe-studio.itch.io/product-image-batch-kit-lite'],
     'marketplace-profit-calculator': ['https://hipe-studio.itch.io/marketplace-profit-fee-calculator-v100','https://payhip.com/b/qHWio'],
     'shopify-net-profit-calculator': ['https://hipe-studio.itch.io/shopify-true-net-profit-mer-calculator-v100','https://payhip.com/b/vuiae'],
   };
@@ -190,4 +191,31 @@ test('Budget links only verified paid listings and accurately states package con
   assert.ok(product.body.includes('nhập thủ công vào Google Sheets'));
   assert.match(renderProduct(product), /manual import into Google Sheets/);
   assert.match(renderProduct(product), /fillable PDF/);
+});
+
+test('Icons published package accurately states count, license and distinct prices', () => {
+  const icons = products.find(p => p.slug === 'commerce-outline-icons');
+  assert.equal(icons.group, 'Sản phẩm có sẵn');
+  assert.deepEqual(icons.storeLinks, [
+    { url: 'https://hipe-studio.itch.io/commerce-outline-icons-svg-kit', label: 'Trả tùy ý trên itch.io' },
+    { url: 'https://payhip.com/b/zgDKE', label: 'Tải miễn phí trên Payhip' },
+  ]);
+  const html = renderProduct(icons);
+  assert.match(html, /10 editable SVGs and 30 PNGs/);
+  assert.match(html, /finished client work/);
+  assert.match(html, /original SVG pack may not be resold or redistributed as a standalone icon pack/);
+  assert.doesNotMatch(html, /not finalized|verify the license|60 icons/);
+  assert.match(html, /Pay what you want on itch.io/);
+  assert.match(html, /Download free on Payhip/);
+});
+
+test('Image Batch release is portable, unsigned and uses only verified itch listings', () => {
+  const product = products.find(p => p.slug === 'product-image-batch-kit');
+  assert.equal(product.listingOnly, true);
+  const html = renderProduct(product);
+  assert.match(html, /Portable Windows x64 application with GUI and CLI/);
+  assert.match(html, /EXE files are unsigned/);
+  assert.match(html, /Lite · Pay what you want on itch.io/);
+  assert.doesNotMatch(html, /Windows 11|id="input-example"|class="image-kit-preview"/);
+  assert.deepEqual(product.storeLinks.map(l => l.url), ['https://hipe-studio.itch.io/product-image-batch-kit-pro', 'https://hipe-studio.itch.io/product-image-batch-kit-lite']);
 });

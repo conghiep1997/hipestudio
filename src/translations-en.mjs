@@ -335,4 +335,9 @@ Lite · Tải miễn phí trên itch.io|Lite · Download free on itch.io
 Lite · Tải miễn phí trên Gumroad|Lite · Download free on Gumroad
 Lite · Tải miễn phí trên Payhip|Lite · Download free on Payhip
 Gói gồm bảng tính Excel, hướng dẫn nhập thủ công vào Google Sheets và PDF điền được.|Includes an Excel spreadsheet, instructions for manual import into Google Sheets, and a fillable PDF.
+Gồm 10 SVG có thể chỉnh sửa và 30 PNG (16/24/32 px). Giấy phép cho phép dùng trong dự án cá nhân, kinh doanh và thành phẩm cho khách; không bán lại hoặc tái phân phối bộ SVG gốc như một gói icon độc lập.|Includes 10 editable SVGs and 30 PNGs (16/24/32 px). The license allows use in personal projects, business projects and finished client work; the original SVG pack may not be resold or redistributed as a standalone icon pack.
+Trả tùy ý trên itch.io|Pay what you want on itch.io
+Tải miễn phí trên Payhip|Download free on Payhip
+Đổi kích thước và tên ảnh hàng loạt; chạy cục bộ trên Windows x64.|Resize and rename images in batches; runs locally on Windows x64.
+Ứng dụng portable Windows x64 với GUI và CLI; tệp EXE chưa ký số. Bản tải itch.io đã được kiểm thử; gói tải từ nền tảng khác và media đang được xác minh.|Portable Windows x64 application with GUI and CLI; EXE files are unsigned. The itch.io downloads have been tested; other storefront downloads and media are still being verified.
 `.trim().split('\n').map((line) => line.split('|')));

@@ -2781,3 +2781,85 @@ for (const [locale, message] of Object.entries({
   "zh-CN": "包含Excel电子表格、手动导入Google Sheets的说明及可填写的PDF。",
   "hi": "इसमें Excel स्प्रेडशीट, Google Sheets में मैन्युअल इम्पोर्ट के निर्देश और भरने योग्य PDF शामिल हैं।"
 })) translations[locale]["Gói gồm bảng tính Excel, hướng dẫn nhập thủ công vào Google Sheets và PDF điền được."] = message;
+
+// Commerce icons release: authorized finished-project use, original asset redistribution prohibited.
+const iconsReleaseTranslations = {
+  "es": {
+    "Gồm 10 SVG có thể chỉnh sửa và 30 PNG (16/24/32 px). Giấy phép cho phép dùng trong dự án cá nhân, kinh doanh và thành phẩm cho khách; không bán lại hoặc tái phân phối bộ SVG gốc như một gói icon độc lập.": "Incluye 10 SVG editables y 30 PNG (16/24/32 px). La licencia permite su uso en proyectos personales, comerciales y trabajos terminados para clientes; el paquete SVG original no puede revenderse ni redistribuirse como paquete de iconos independiente.",
+    "Trả tùy ý trên itch.io": "Paga lo que quieras en itch.io",
+    "Tải miễn phí trên Payhip": "Descarga gratis en Payhip"
+  },
+  "pt": {
+    "Gồm 10 SVG có thể chỉnh sửa và 30 PNG (16/24/32 px). Giấy phép cho phép dùng trong dự án cá nhân, kinh doanh và thành phẩm cho khách; không bán lại hoặc tái phân phối bộ SVG gốc như một gói icon độc lập.": "Inclui 10 SVG editáveis e 30 PNG (16/24/32 px). A licença permite o uso em projetos pessoais, comerciais e trabalhos finais para clientes; o pacote SVG original não pode ser revendido nem redistribuído como pacote de ícones independente.",
+    "Trả tùy ý trên itch.io": "Pague quanto quiser no itch.io",
+    "Tải miễn phí trên Payhip": "Download grátis no Payhip"
+  },
+  "fr": {
+    "Gồm 10 SVG có thể chỉnh sửa và 30 PNG (16/24/32 px). Giấy phép cho phép dùng trong dự án cá nhân, kinh doanh và thành phẩm cho khách; không bán lại hoặc tái phân phối bộ SVG gốc như một gói icon độc lập.": "Comprend 10 SVG modifiables et 30 PNG (16/24/32 px). La licence autorise l’utilisation dans les projets personnels, commerciaux et les livrables clients ; le lot SVG d’origine ne peut être revendu ni redistribué comme lot d’icônes autonome.",
+    "Trả tùy ý trên itch.io": "Payez ce que vous voulez sur itch.io",
+    "Tải miễn phí trên Payhip": "Téléchargement gratuit sur Payhip"
+  },
+  "de": {
+    "Gồm 10 SVG có thể chỉnh sửa và 30 PNG (16/24/32 px). Giấy phép cho phép dùng trong dự án cá nhân, kinh doanh và thành phẩm cho khách; không bán lại hoặc tái phân phối bộ SVG gốc như một gói icon độc lập.": "Enthält 10 bearbeitbare SVGs und 30 PNGs (16/24/32 px). Die Lizenz erlaubt die Nutzung in privaten und geschäftlichen Projekten sowie fertigen Kundenarbeiten; das ursprüngliche SVG-Paket darf nicht als eigenständiges Icon-Paket weiterverkauft oder weitergegeben werden.",
+    "Trả tùy ý trên itch.io": "Zahlen Sie auf itch.io, was Sie möchten",
+    "Tải miễn phí trên Payhip": "Kostenlos auf Payhip herunterladen"
+  },
+  "ja": {
+    "Gồm 10 SVG có thể chỉnh sửa và 30 PNG (16/24/32 px). Giấy phép cho phép dùng trong dự án cá nhân, kinh doanh và thành phẩm cho khách; không bán lại hoặc tái phân phối bộ SVG gốc như một gói icon độc lập.": "編集可能なSVG 10点とPNG 30点（16/24/32 px）を収録。個人・商用プロジェクトや顧客向け完成作品での使用が許可されています。元のSVGパックを独立したアイコンパックとして再販売・再配布することは禁止されています。",
+    "Trả tùy ý trên itch.io": "itch.ioで任意の金額を支払う",
+    "Tải miễn phí trên Payhip": "Payhipで無料ダウンロード"
+  },
+  "ko": {
+    "Gồm 10 SVG có thể chỉnh sửa và 30 PNG (16/24/32 px). Giấy phép cho phép dùng trong dự án cá nhân, kinh doanh và thành phẩm cho khách; không bán lại hoặc tái phân phối bộ SVG gốc như một gói icon độc lập.": "편집 가능한 SVG 10개와 PNG 30개(16/24/32 px)를 포함합니다. 개인·상업 프로젝트 및 고객용 완성물에 사용할 수 있으나 원본 SVG 팩을 독립적인 아이콘 팩으로 재판매하거나 재배포할 수 없습니다.",
+    "Trả tùy ý trên itch.io": "itch.io에서 원하는 금액 지불",
+    "Tải miễn phí trên Payhip": "Payhip에서 무료 다운로드"
+  },
+  "zh-CN": {
+    "Gồm 10 SVG có thể chỉnh sửa và 30 PNG (16/24/32 px). Giấy phép cho phép dùng trong dự án cá nhân, kinh doanh và thành phẩm cho khách; không bán lại hoặc tái phân phối bộ SVG gốc như một gói icon độc lập.": "包含10个可编辑SVG和30个PNG（16/24/32像素）。许可允许用于个人项目、商业项目和客户成品；不得将原始SVG包作为独立图标包转售或再分发。",
+    "Trả tùy ý trên itch.io": "在 itch.io 自选支付金额",
+    "Tải miễn phí trên Payhip": "在 Payhip 免费下载"
+  },
+  "hi": {
+    "Gồm 10 SVG có thể chỉnh sửa và 30 PNG (16/24/32 px). Giấy phép cho phép dùng trong dự án cá nhân, kinh doanh và thành phẩm cho khách; không bán lại hoặc tái phân phối bộ SVG gốc như một gói icon độc lập.": "10 संपादन योग्य SVG और 30 PNG (16/24/32 px) शामिल हैं। लाइसेंस निजी व व्यावसायिक परियोजनाओं और ग्राहकों के लिए तैयार किए गए अंतिम काम में उपयोग की अनुमति देता है; मूल SVG पैक को स्वतंत्र आइकन पैक के रूप में दोबारा बेचने या पुनर्वितरित करने की अनुमति नहीं है।",
+    "Trả tùy ý trên itch.io": "itch.io पर अपनी पसंद की राशि दें",
+    "Tải miễn phí trên Payhip": "Payhip पर मुफ़्त डाउनलोड"
+  }
+};
+for (const [locale, messages] of Object.entries(iconsReleaseTranslations)) Object.assign(translations[locale], messages);
+
+// Image Batch released itch downloads; unsigned portable Windows x64, no unverified platform claims.
+const imageReleaseTranslations = {
+  "es": {
+    "Đổi kích thước và tên ảnh hàng loạt; chạy cục bộ trên Windows x64.": "Redimensiona y renombra imágenes por lotes; se ejecuta localmente en Windows x64.",
+    "Ứng dụng portable Windows x64 với GUI và CLI; tệp EXE chưa ký số. Bản tải itch.io đã được kiểm thử; gói tải từ nền tảng khác và media đang được xác minh.": "Aplicación portátil para Windows x64 con GUI y CLI; los archivos EXE no tienen firma digital. Las descargas de itch.io se han probado; las de otras tiendas y los medios siguen en verificación."
+  },
+  "pt": {
+    "Đổi kích thước và tên ảnh hàng loạt; chạy cục bộ trên Windows x64.": "Redimensione e renomeie imagens em lote; execução local no Windows x64.",
+    "Ứng dụng portable Windows x64 với GUI và CLI; tệp EXE chưa ký số. Bản tải itch.io đã được kiểm thử; gói tải từ nền tảng khác và media đang được xác minh.": "Aplicativo portátil para Windows x64 com GUI e CLI; os arquivos EXE não têm assinatura digital. Os downloads do itch.io foram testados; os de outras lojas e as mídias ainda estão em verificação."
+  },
+  "fr": {
+    "Đổi kích thước và tên ảnh hàng loạt; chạy cục bộ trên Windows x64.": "Redimensionnez et renommez les images par lots ; fonctionne localement sous Windows x64.",
+    "Ứng dụng portable Windows x64 với GUI và CLI; tệp EXE chưa ký số. Bản tải itch.io đã được kiểm thử; gói tải từ nền tảng khác và media đang được xác minh.": "Application portable Windows x64 avec interface graphique et CLI ; les fichiers EXE ne sont pas signés numériquement. Les téléchargements itch.io ont été testés ; ceux des autres boutiques et les médias restent en cours de vérification."
+  },
+  "de": {
+    "Đổi kích thước và tên ảnh hàng loạt; chạy cục bộ trên Windows x64.": "Skalieren und benennen Sie Bilder stapelweise um; läuft lokal unter Windows x64.",
+    "Ứng dụng portable Windows x64 với GUI và CLI; tệp EXE chưa ký số. Bản tải itch.io đã được kiểm thử; gói tải từ nền tảng khác và media đang được xác minh.": "Portable Windows-x64-Anwendung mit GUI und CLI; EXE-Dateien sind nicht digital signiert. Die itch.io-Downloads wurden getestet; Downloads anderer Shops und Medien werden noch geprüft."
+  },
+  "ja": {
+    "Đổi kích thước và tên ảnh hàng loạt; chạy cục bộ trên Windows x64.": "画像を一括リサイズ・リネームします。Windows x64上でローカル動作します。",
+    "Ứng dụng portable Windows x64 với GUI và CLI; tệp EXE chưa ký số. Bản tải itch.io đã được kiểm thử; gói tải từ nền tảng khác và media đang được xác minh.": "GUIとCLIを備えたWindows x64向けポータブルアプリです。EXEファイルはデジタル署名されていません。itch.ioのダウンロードはテスト済みで、他ストアのファイルとメディアは確認中です。"
+  },
+  "ko": {
+    "Đổi kích thước và tên ảnh hàng loạt; chạy cục bộ trên Windows x64.": "이미지 크기와 파일 이름을 일괄 변경하며 Windows x64에서 로컬로 실행됩니다.",
+    "Ứng dụng portable Windows x64 với GUI và CLI; tệp EXE chưa ký số. Bản tải itch.io đã được kiểm thử; gói tải từ nền tảng khác và media đang được xác minh.": "GUI와 CLI를 갖춘 Windows x64 휴대용 애플리케이션이며 EXE 파일은 디지털 서명되지 않았습니다. itch.io 다운로드는 테스트했으며 다른 스토어 다운로드와 미디어는 확인 중입니다."
+  },
+  "zh-CN": {
+    "Đổi kích thước và tên ảnh hàng loạt; chạy cục bộ trên Windows x64.": "批量调整图像大小和重命名；在Windows x64本地运行。",
+    "Ứng dụng portable Windows x64 với GUI và CLI; tệp EXE chưa ký số. Bản tải itch.io đã được kiểm thử; gói tải từ nền tảng khác và media đang được xác minh.": "具有GUI和CLI的Windows x64便携应用；EXE文件未进行数字签名。itch.io下载包已通过测试，其他商店的下载包及媒体仍在核验。"
+  },
+  "hi": {
+    "Đổi kích thước và tên ảnh hàng loạt; chạy cục bộ trên Windows x64.": "छवियों का बैच में आकार बदलें और नाम बदलें; Windows x64 पर स्थानीय रूप से चलता है।",
+    "Ứng dụng portable Windows x64 với GUI và CLI; tệp EXE chưa ký số. Bản tải itch.io đã được kiểm thử; gói tải từ nền tảng khác và media đang được xác minh.": "GUI और CLI वाला पोर्टेबल Windows x64 ऐप; EXE फ़ाइलें डिजिटल रूप से हस्ताक्षरित नहीं हैं। itch.io डाउनलोड का परीक्षण हो चुका है; अन्य स्टोर डाउनलोड और मीडिया की पुष्टि जारी है।"
+  }
+};
+for (const [locale, messages] of Object.entries(imageReleaseTranslations)) Object.assign(translations[locale], messages);

@@ -95,7 +95,7 @@ test('English lead form uses English errors and confirmation', () => {
 });
 
 test('verified store buttons retain destinations and pending Lite pages have no external buttons', () => {
-  const gatedSlugs = ['product-image-batch-kit','n8n-content-research-pack','commerce-outline-icons','digital-download-starter'];
+  const gatedSlugs = ['n8n-content-research-pack','digital-download-starter'];
   for (const locale of ['en', 'vi']) {
     for (const product of products) {
       const html = renderProduct(product, locale);
@@ -114,7 +114,7 @@ test('verified store buttons retain destinations and pending Lite pages have no 
         assert.equal(url.searchParams.get('utm_source'), 'hipe-showcase');
         assert.equal(url.searchParams.get('utm_medium'), 'web');
         assert.equal(url.searchParams.get('utm_campaign'), product.utmCampaign || product.slug);
-        assert.match(action[2], locale === 'en' ? /Buy|Download|View/ : /Mua|Tải|Xem/);
+        assert.match(action[2], locale === 'en' ? /Buy|Download|View|Pay/ : /Mua|Tải|Xem|Trả/);
       }
     }
   }
