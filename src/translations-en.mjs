@@ -323,4 +323,14 @@ price_status — trạng thái phí|price_status — fee status
 requirements — yêu cầu|requirements — requirements
 source_url — nguồn|source_url — source
 notes — ghi chú|notes — notes
+Tính báo giá công việc cắt laser, khắc và in 3D.|Calculate quotes for laser cutting, engraving and 3D printing.
+Theo dõi tồn kho, chi phí và lợi nhuận bán lại.|Track inventory, expenses and resale profit.
+Tính giá vốn công thức và theo dõi đơn bánh.|Calculate recipe costs and track bakery orders.
+Mở danh sách liên kết và thu thập dữ liệu từ các tab phù hợp.|Open lists of links and collect data from appropriate tabs.
+Listing đã công khai; gói tải từ cửa hàng và media vẫn đang được xác minh.|Listings are public; the store download packages and media are still being verified.
+Tính lợi nhuận và phí marketplace từ dữ liệu JSON.|Calculate marketplace profit and fees from JSON data.
+Tính lợi nhuận ròng, MER và ROAS từ dữ liệu JSON.|Calculate net profit, MER and ROAS from JSON data.
+Python 3.10 trở lên; chạy dòng lệnh, không có GUI hay kết nối trực tiếp nền tảng. Phí chỉ minh họa, không tính thuế. Listing đã công khai; gói tải từ cửa hàng và media vẫn đang được xác minh.|Python 3.10 or later; command line only, no GUI or live platform connection. Fees are illustrative and tax is not calculated. Listings are public; the store download packages and media are still being verified.
+Lite · Tải miễn phí trên itch.io|Lite · Download free on itch.io
+Lite · Tải miễn phí trên Gumroad|Lite · Download free on Gumroad
 `.trim().split('\n').map((line) => line.split('|')));

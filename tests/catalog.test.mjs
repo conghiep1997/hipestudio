@@ -8,26 +8,33 @@ const manifest = JSON.parse(await readFile(new URL('../content/media-sources.jso
 const publicProducts = selectPublicProducts(products);
 const publicMedia = selectPublicMedia(publicProducts, manifest);
 
-test('retained Payhip destinations are configured without claiming remote verification', () => {
+test('public Pro and verified Lite CTA destinations are exact; HOLD products have no storefront CTAs', () => {
   const destinations = {
-    'n8n-content-research-pack': '56zlX',
-    'commerce-outline-icons': 'zgDKE',
-    'digital-download-starter': 'YGKk6',
+    'shop-profit-calculator': ['https://hipe-studio.itch.io/shop-profit-calculator-pro', 'https://hipestudiovn.gumroad.com/l/shop-profit-calculator-pro', 'https://payhip.com/b/Pt4gU', 'https://hipe-studio.itch.io/shop-profit-calculator-lite'],
+    'indie-launch-directory': ['https://hipe-studio.itch.io/indie-launch-directory-pro', 'https://hipestudiovn.gumroad.com/l/indie-launch-directory-60', 'https://payhip.com/b/PZeoa'],
+    'product-listing-ai-playbook': ['https://hipestudiovn.gumroad.com/l/product-listing-ai-playbook-pro', 'https://payhip.com/b/WDjM8', 'https://hipestudiovn.gumroad.com/l/product-listing-ai-playbook-lite'],
   };
-  for (const [slug, id] of Object.entries(destinations)) {
+  for (const [slug, urls] of Object.entries(destinations)) {
     const product = products.find((entry) => entry.slug === slug);
-    assert.ok(product.storeLinks?.some(({ url }) => url === `https://payhip.com/b/${id}`), slug);
+    assert.deepEqual(product.storeLinks.map(({ url }) => url), urls, slug);
+    for (const { url, label } of product.storeLinks) assert.ok(label.startsWith(url.endsWith('-lite') ? 'Lite · Tải miễn phí' : 'Pro · '), slug + ': ' + url);
+    const html = renderProduct(product);
+    for (const url of urls) assert.ok(html.includes(url), slug + ': ' + url);
   }
-  assert.equal(products.flatMap(({ storeLinks = [] }) => storeLinks).filter(({ url }) => new URL(url).hostname === 'payhip.com').length, 3);
+  for (const slug of ['n8n-content-research-pack', 'commerce-outline-icons', 'digital-download-starter', 'irregular-income-budget-2027']) {
+    const product = products.find((entry) => entry.slug === slug);
+    assert.deepEqual(product.storeLinks || [], [], slug);
+    assert.doesNotMatch(renderProduct(product), /https:\/\/(?:payhip\.com|hipestudiovn\.gumroad\.com|hipe-studio\.itch\.io)\//);
+  }
   const csv = products.find(({ slug }) => slug === 'table-to-csv-extension');
   assert.equal(csv.stage, 'Concept');
-  assert.ok(!csv.storeLinks?.some(({ url }) => url === 'https://payhip.com/b/LRxzE'));
+  assert.deepEqual(csv.storeLinks || [], []);
 });
 
-test('source catalog has eighteen records and the public catalog has twelve reviewed routes', () => {
-  assert.equal(products.length, 18);
-  assert.equal(new Set(products.map(({ slug }) => slug)).size, 18);
-  assert.equal(publicProducts.length, 12);
+test('source catalog has nineteen records and the public catalog has eighteen reviewed routes', () => {
+  assert.equal(products.length, 19);
+  assert.equal(new Set(products.map(({ slug }) => slug)).size, 19);
+  assert.equal(publicProducts.length, 18);
   assert.equal(products[0].stage, 'Đang xác minh giao Lite và media thao tác');
   assert.equal(products[1].stage, 'Bản duyệt RC5 · chưa có video thao tác');
   const concepts = products.filter(({ group }) => group === 'Concept đang phát triển');
@@ -37,11 +44,11 @@ test('source catalog has eighteen records and the public catalog has twelve revi
   assert.ok(concepts.every(({ example, table }) => example?.length || table?.length));
   assert.equal(products.find(({ slug }) => slug === 'reelday-studio').stage, 'Ứng dụng cục bộ · media thao tác đang chờ duyệt');
   for (const product of products) assert.ok(product.slug && product.name && product.summary && product.stage);
-  assert.deepEqual(products.filter(({ stage }) => stage === 'Candidate cục bộ').map(({ slug }) => slug).sort(), ['dev-local-utility-kit','home-bakery-costing-tracker','laser-3d-quote-calculator','marketplace-profit-calculator','reseller-profit-tax-tracker','shopify-net-profit-calculator'].sort());
+  assert.deepEqual(products.filter(({ stage }) => stage === 'Candidate cục bộ').map(({ slug }) => slug).sort(), ['dev-local-utility-kit'].sort());
 });
 
 test('Lite delivery review pages have no external store links', () => {
-  const slugs = ['shop-profit-calculator','product-image-batch-kit','product-listing-ai-playbook','indie-launch-directory'];
+  const slugs = ['product-image-batch-kit'];
   for (const slug of slugs) {
     const product = products.find((entry) => entry.slug === slug);
     assert.equal(product.stage, 'Đang xác minh giao Lite và media thao tác', slug);
@@ -85,6 +92,13 @@ import { renderHome, renderNotFound, renderProduct } from '../src/templates.mjs'
 test('each product action points to its own visible demonstration', () => {
   for (const product of products) {
     const html = renderProduct(product);
+    if (product.listingOnly) {
+      assert.ok(product.storeLinks?.length && product.visibility === 'public');
+      assert.equal(product.showcaseMedia, undefined);
+      assert.deepEqual(product.media, []);
+      assert.doesNotMatch(html, /href="#(?:example|demo|showcase-media)"/);
+      continue;
+    }
     if (product.showcaseMedia && !product.cta && !product.demoKind) {
       assert.ok(html.includes('id="showcase-media"'), `${product.slug}: missing media section`);
       continue;
@@ -144,5 +158,25 @@ test('retired versioned artwork is not linked by any page', () => {
   const pages = [renderHome(products), ...products.map(product => renderProduct(product))];
   for (const html of pages) {
     assert.doesNotMatch(html, /\/media\/(?:image-batch-(?:lite|pro|output)|reelday-audition-v7)\.png/);
+  }
+});
+
+test('new listing-only routes expose qualified storefronts without unapproved media or false demo links', () => {
+  const expected = {
+    'laser-3d-quote-calculator': ['https://hipe-studio.itch.io/laser-3d-print-quote-calculator','https://hipestudiovn.gumroad.com/l/laser-3d-print-quote-calculator','https://payhip.com/b/wLUso'],
+    'reseller-profit-tax-tracker': ['https://hipe-studio.itch.io/2027-reseller-profit-schedule-c-tax-tracker-v123','https://hipestudiovn.gumroad.com/l/jappep','https://payhip.com/b/vDd9W'],
+    'home-bakery-costing-tracker': ['https://hipe-studio.itch.io/home-bakery-recipe-costing-order-tracker-v123','https://payhip.com/b/k2PHX'],
+    'bulk-link-opener-tab-scraper': ['https://hipe-studio.itch.io/bulk-link-opener-tab-scraper-v112','https://payhip.com/b/ULlca'],
+    'marketplace-profit-calculator': ['https://hipe-studio.itch.io/marketplace-profit-fee-calculator-v100','https://payhip.com/b/qHWio'],
+    'shopify-net-profit-calculator': ['https://hipe-studio.itch.io/shopify-true-net-profit-mer-calculator-v100','https://payhip.com/b/vuiae'],
+  };
+  assert.deepEqual(products.filter(p => p.listingOnly).map(p => p.slug).sort(), Object.keys(expected).sort());
+  for (const [slug, urls] of Object.entries(expected)) {
+    const product = products.find(p => p.slug === slug);
+    assert.equal(product.visibility, 'public');
+    assert.equal(product.stage, 'Đang xác minh gói giao và media');
+    assert.deepEqual(product.storeLinks.map(l => l.url), urls);
+    assert.ok(!product.showcaseMedia && !product.example && !product.cta);
+    for (const url of urls) assert.ok(renderProduct(product).includes(url));
   }
 });

@@ -42,7 +42,7 @@ test('both locales have reciprocal page switchers, canonical URLs, and hreflang'
   }
 });
 
-test('all eighteen products have complete English copy and unchanged Vietnamese source copy', () => {
+test('all catalog products have complete English copy and unchanged Vietnamese source copy', () => {
   const check = (value) => {
     if (typeof value === 'string') assert.doesNotMatch(translate(value), vietnamese, `Untranslated: ${value}`);
     else if (Array.isArray(value)) value.forEach(check);
@@ -55,7 +55,7 @@ test('all eighteen products have complete English copy and unchanged Vietnamese 
   }
 });
 
-test('homepage links all eighteen products and derives the concept count from the cards', () => {
+test('homepage links all catalog products and derives the concept count from the cards', () => {
   const conceptCount = products.filter(({ group }) => group === 'Concept đang phát triển').length;
   for (const locale of ['en', 'vi']) {
     const home = renderHome(products, locale);
@@ -95,7 +95,7 @@ test('English lead form uses English errors and confirmation', () => {
 });
 
 test('verified store buttons retain destinations and pending Lite pages have no external buttons', () => {
-  const gatedSlugs = ['shop-profit-calculator','product-image-batch-kit','product-listing-ai-playbook','indie-launch-directory'];
+  const gatedSlugs = ['product-image-batch-kit','n8n-content-research-pack','commerce-outline-icons','digital-download-starter','irregular-income-budget-2027'];
   for (const locale of ['en', 'vi']) {
     for (const product of products) {
       const html = renderProduct(product, locale);

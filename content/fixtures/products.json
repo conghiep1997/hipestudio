@@ -12,7 +12,25 @@
       "shop-profit-lite.png"
     ],
     "demoKind": "shop-profit",
-    "cta": "Thử với số liệu mẫu"
+    "cta": "Thử với số liệu mẫu",
+    "storeLinks": [
+      {
+        "url": "https://hipe-studio.itch.io/shop-profit-calculator-pro",
+        "label": "Pro · Mua trên itch.io"
+      },
+      {
+        "url": "https://hipestudiovn.gumroad.com/l/shop-profit-calculator-pro",
+        "label": "Pro · Mua trên Gumroad"
+      },
+      {
+        "url": "https://payhip.com/b/Pt4gU",
+        "label": "Pro · Mua trên Payhip"
+      },
+      {
+        "url": "https://hipe-studio.itch.io/shop-profit-calculator-lite",
+        "label": "Lite · Tải miễn phí trên itch.io"
+      }
+    ]
   },
   {
     "slug": "irregular-income-budget-2027",
@@ -27,13 +45,7 @@
       "budget-transactions.png",
       "budget-dashboard.png"
     ],
-    "cta": "Xem quy trình lập ngân sách",
-    "storeLinks": [
-      {
-        "url": "https://hipestudiovn.gumroad.com/l/irregular-income-budget-2027",
-        "label": "Mua trên Gumroad"
-      }
-    ]
+    "cta": "Xem quy trình lập ngân sách"
   },
   {
     "slug": "product-listing-ai-playbook",
@@ -50,7 +62,21 @@
       "Mô tả nháp: Tải tệp PDF 12 trang để in hoặc xem bằng phần mềm đọc PDF; tệp không chỉnh sửa được.",
       "Cần kiểm tra: khả năng dùng với ứng dụng ghi chú chưa được xác nhận."
     ],
-    "cta": "Xem ví dụ nội dung đăng bán"
+    "cta": "Xem ví dụ nội dung đăng bán",
+    "storeLinks": [
+      {
+        "url": "https://hipestudiovn.gumroad.com/l/product-listing-ai-playbook-pro",
+        "label": "Pro · Mua trên Gumroad"
+      },
+      {
+        "url": "https://payhip.com/b/WDjM8",
+        "label": "Pro · Mua trên Payhip"
+      },
+      {
+        "url": "https://hipestudiovn.gumroad.com/l/product-listing-ai-playbook-lite",
+        "label": "Lite · Tải miễn phí trên Gumroad"
+      }
+    ]
   },
   {
     "slug": "product-image-batch-kit",
@@ -73,8 +99,8 @@
   {
     "slug": "n8n-content-research-pack",
     "name": "n8n Content Research Pack",
-    "group": "Sản phẩm có sẵn",
-    "stage": "Đang bổ sung ảnh/video sản phẩm",
+    "group": "Sản phẩm đang duyệt",
+    "stage": "Đang xác minh gói giao và media",
     "visibility": "public",
     "summary": "Thu thập RSS và gom ý tưởng thành bảng nghiên cứu có thể biên tập.",
     "body": "Bản ghi minh họa, không phải dữ liệu nghiên cứu thực tế. Quy trình đọc nguồn tin, chuẩn hóa tiêu đề và nguồn, sau đó đưa bản tóm tắt vào bảng chờ biên tập.",
@@ -84,21 +110,7 @@
       "Chủ đề: hình ảnh sản phẩm",
       "Trạng thái: chờ biên tập"
     ],
-    "cta": "Xem luồng nghiên cứu",
-    "storeLinks": [
-      {
-        "url": "https://payhip.com/b/56zlX",
-        "label": "Mua trên Payhip"
-      },
-      {
-        "url": "https://hipestudiovn.gumroad.com/l/uydfu",
-        "label": "Mua trên Gumroad"
-      },
-      {
-        "url": "https://hipe-studio.itch.io/n8n-content-research-automation-pack",
-        "label": "Mua trên itch.io"
-      }
-    ]
+    "cta": "Xem luồng nghiên cứu"
   },
   {
     "slug": "freelancer-delivery-os",
@@ -137,7 +149,21 @@
       "source_url — nguồn",
       "notes — ghi chú"
     ],
-    "cta": "Xem cấu trúc danh mục"
+    "cta": "Xem cấu trúc danh mục",
+    "storeLinks": [
+      {
+        "url": "https://hipe-studio.itch.io/indie-launch-directory-pro",
+        "label": "Pro · Mua trên itch.io"
+      },
+      {
+        "url": "https://hipestudiovn.gumroad.com/l/indie-launch-directory-60",
+        "label": "Pro · Mua trên Gumroad"
+      },
+      {
+        "url": "https://payhip.com/b/PZeoa",
+        "label": "Pro · Mua trên Payhip"
+      }
+    ]
   },
   {
     "slug": "table-to-csv-extension",
@@ -186,13 +212,7 @@
       "truck · package · shield",
       "star · search · filter"
     ],
-    "cta": "Xem danh mục icon",
-    "storeLinks": [
-      {
-        "url": "https://payhip.com/b/zgDKE",
-        "label": "Xem listing trên Payhip"
-      }
-    ]
+    "cta": "Xem danh mục icon"
   },
   {
     "slug": "creator-desk-sfx",
@@ -225,13 +245,7 @@
       "Quyền tải được cấp",
       "Email hướng dẫn gửi"
     ],
-    "cta": "Xem luồng giao hàng số",
-    "storeLinks": [
-      {
-        "url": "https://payhip.com/b/YGKk6",
-        "label": "Xem listing trên Payhip"
-      }
-    ]
+    "cta": "Xem luồng giao hàng số"
   },
   {
     "slug": "reelday-studio",
@@ -253,98 +267,75 @@
     "slug": "laser-3d-quote-calculator",
     "name": "Laser & 3D Print Quote Calculator",
     "group": "Sản phẩm đang duyệt",
-    "stage": "Candidate cục bộ",
-    "visibility": "private",
+    "stage": "Đang xác minh gói giao và media",
+    "visibility": "public",
     "utmCampaign": "laser-3d-quote-calculator",
-    "summary": "Candidate calculator báo giá việc cắt/khắc laser và in 3D.",
-    "body": "Bản candidate cục bộ để duyệt media; trang không xác nhận phát hành, package người mua, quyền sử dụng hay nghiệm thu.",
+    "summary": "Tính báo giá công việc cắt laser, khắc và in 3D.",
+    "body": "Listing đã công khai; gói tải từ cửa hàng và media vẫn đang được xác minh.",
     "media": [],
-    "showcaseMedia": {
-      "video": "laser-quote-operations.mp4",
-      "poster": "laser-quote-focus.png",
-      "caption": "Calculator candidate cục bộ; package buyer, quyền media và review độc lập còn mở.",
-      "images": [
-        {
-          "file": "laser-quote-live.png",
-          "alt": "Laser quote calculator live quote screen"
-        },
-        {
-          "file": "laser-quote-focus.png",
-          "alt": "Laser quote calculator result focus"
-        },
-        {
-          "file": "laser-quote-zoom-out.png",
-          "alt": "Laser quote calculator zoomed-out overview"
-        },
-        {
-          "file": "laser-quote-reset.png",
-          "alt": "Laser quote calculator reset state"
-        }
-      ],
-      "label": "Video candidate"
-    }
+    "listingOnly": true,
+    "storeLinks": [
+      {
+        "url": "https://hipe-studio.itch.io/laser-3d-print-quote-calculator",
+        "label": "Mua trên itch.io"
+      },
+      {
+        "url": "https://hipestudiovn.gumroad.com/l/laser-3d-print-quote-calculator",
+        "label": "Mua trên Gumroad"
+      },
+      {
+        "url": "https://payhip.com/b/wLUso",
+        "label": "Mua trên Payhip"
+      }
+    ]
   },
   {
     "slug": "reseller-profit-tax-tracker",
-    "name": "Reseller Profit Tax Tracker",
+    "name": "Reseller Profit & Inventory Tracker",
     "group": "Sản phẩm đang duyệt",
-    "stage": "Candidate cục bộ",
-    "visibility": "private",
+    "stage": "Đang xác minh gói giao và media",
+    "visibility": "public",
     "utmCampaign": "reseller-profit-tax-tracker",
-    "summary": "Candidate app theo dõi lợi nhuận và thuế cho người bán lại.",
-    "body": "Bản candidate cục bộ để duyệt media; trang không xác nhận phát hành, package người mua, quyền sử dụng hay nghiệm thu.",
+    "summary": "Theo dõi tồn kho, chi phí và lợi nhuận bán lại.",
+    "body": "Listing đã công khai; gói tải từ cửa hàng và media vẫn đang được xác minh.",
     "media": [],
-    "showcaseMedia": {
-      "video": "reseller-profit-operations.mp4",
-      "poster": "reseller-profit-focus.png",
-      "caption": "App candidate; workbook Lite/Pro là deliverable riêng, mapping và buyer delivery còn mở.",
-      "images": [
-        {
-          "file": "reseller-profit-after-sale.png",
-          "alt": "Reseller profit tracker after-sale screen"
-        },
-        {
-          "file": "reseller-profit-focus.png",
-          "alt": "Reseller profit tracker profit detail"
-        }
-      ],
-      "label": "App candidate"
-    }
+    "listingOnly": true,
+    "storeLinks": [
+      {
+        "url": "https://hipe-studio.itch.io/2027-reseller-profit-schedule-c-tax-tracker-v123",
+        "label": "Mua trên itch.io"
+      },
+      {
+        "url": "https://hipestudiovn.gumroad.com/l/jappep",
+        "label": "Mua trên Gumroad"
+      },
+      {
+        "url": "https://payhip.com/b/vDd9W",
+        "label": "Mua trên Payhip"
+      }
+    ]
   },
   {
     "slug": "home-bakery-costing-tracker",
-    "name": "Home Bakery Costing Tracker",
+    "name": "Home Bakery Recipe Costing & Order Tracker",
     "group": "Sản phẩm đang duyệt",
-    "stage": "Candidate cục bộ",
-    "visibility": "private",
+    "stage": "Đang xác minh gói giao và media",
+    "visibility": "public",
     "utmCampaign": "home-bakery-costing-tracker",
-    "summary": "Candidate app tính giá vốn công thức và theo dõi đơn bánh.",
-    "body": "Bản candidate cục bộ để duyệt media; trang không xác nhận phát hành, package người mua, quyền sử dụng hay nghiệm thu.",
+    "summary": "Tính giá vốn công thức và theo dõi đơn bánh.",
+    "body": "Listing đã công khai; gói tải từ cửa hàng và media vẫn đang được xác minh.",
     "media": [],
-    "showcaseMedia": {
-      "video": "bakery-operations-review.mp4",
-      "poster": "bakery-calculation-focus.png",
-      "caption": "App candidate; video không đại diện workbook Lite/Pro, Excel và buyer parity còn mở.",
-      "images": [
-        {
-          "file": "bakery-full-preview.png",
-          "alt": "Home Bakery costing app full preview"
-        },
-        {
-          "file": "bakery-calculation-focus.png",
-          "alt": "Home Bakery recipe calculation detail"
-        },
-        {
-          "file": "bakery-zoom-in-focus.png",
-          "alt": "Home Bakery close-up workflow"
-        },
-        {
-          "file": "bakery-zoom-out-overview.png",
-          "alt": "Home Bakery full workflow overview"
-        }
-      ],
-      "label": "App candidate"
-    }
+    "listingOnly": true,
+    "storeLinks": [
+      {
+        "url": "https://hipe-studio.itch.io/home-bakery-recipe-costing-order-tracker-v123",
+        "label": "Mua trên itch.io"
+      },
+      {
+        "url": "https://payhip.com/b/k2PHX",
+        "label": "Mua trên Payhip"
+      }
+    ]
   },
   {
     "slug": "dev-local-utility-kit",
@@ -375,70 +366,66 @@
     "slug": "marketplace-profit-calculator",
     "name": "Marketplace Profit Calculator",
     "group": "Sản phẩm đang duyệt",
-    "stage": "Candidate cục bộ",
-    "visibility": "private",
+    "stage": "Đang xác minh gói giao và media",
+    "visibility": "public",
     "utmCampaign": "marketplace-profit-calculator",
-    "summary": "Candidate Python CLI tính lợi nhuận marketplace.",
-    "body": "Bản candidate cục bộ để duyệt media; trang không xác nhận phát hành, package người mua, quyền sử dụng hay nghiệm thu.",
+    "summary": "Tính lợi nhuận và phí marketplace từ dữ liệu JSON.",
+    "body": "Python 3.10 trở lên; chạy dòng lệnh, không có GUI hay kết nối trực tiếp nền tảng. Phí chỉ minh họa, không tính thuế. Listing đã công khai; gói tải từ cửa hàng và media vẫn đang được xác minh.",
     "media": [],
-    "showcaseMedia": {
-      "video": "marketplace-cli-output-replay.mp4",
-      "poster": "marketplace-cli-overview.png",
-      "caption": "CLI output replay, không phải terminal native hay browser UI; fee profile chỉ minh họa.",
-      "images": [
-        {
-          "file": "marketplace-cli-overview.png",
-          "alt": "Marketplace Profit Calculator CLI output overview"
-        },
-        {
-          "file": "marketplace-cli-result-focus.png",
-          "alt": "Marketplace Profit Calculator result focus"
-        },
-        {
-          "file": "marketplace-cli-zoom-in.png",
-          "alt": "Marketplace Profit Calculator zoom-in output"
-        },
-        {
-          "file": "marketplace-cli-zoom-out.png",
-          "alt": "Marketplace Profit Calculator zoom-out output"
-        }
-      ],
-      "label": "CLI output replay"
-    }
+    "listingOnly": true,
+    "storeLinks": [
+      {
+        "url": "https://hipe-studio.itch.io/marketplace-profit-fee-calculator-v100",
+        "label": "Mua trên itch.io"
+      },
+      {
+        "url": "https://payhip.com/b/qHWio",
+        "label": "Mua trên Payhip"
+      }
+    ]
   },
   {
     "slug": "shopify-net-profit-calculator",
     "name": "Shopify Net Profit Calculator",
     "group": "Sản phẩm đang duyệt",
-    "stage": "Candidate cục bộ",
-    "visibility": "private",
+    "stage": "Đang xác minh gói giao và media",
+    "visibility": "public",
     "utmCampaign": "shopify-net-profit-calculator",
-    "summary": "Candidate Python CLI phân tích lợi nhuận, MER và ROAS.",
-    "body": "Bản candidate cục bộ để duyệt media; trang không xác nhận phát hành, package người mua, quyền sử dụng hay nghiệm thu.",
+    "summary": "Tính lợi nhuận ròng, MER và ROAS từ dữ liệu JSON.",
+    "body": "Python 3.10 trở lên; chạy dòng lệnh, không có GUI hay kết nối trực tiếp nền tảng. Phí chỉ minh họa, không tính thuế. Listing đã công khai; gói tải từ cửa hàng và media vẫn đang được xác minh.",
     "media": [],
-    "showcaseMedia": {
-      "video": "shopify-cli-output-replay.mp4",
-      "poster": "shopify-cli-overview.png",
-      "caption": "CLI output replay, không phải terminal native hay Shopify live; số liệu mẫu.",
-      "images": [
-        {
-          "file": "shopify-cli-overview.png",
-          "alt": "Shopify Net Profit Calculator CLI output overview"
-        },
-        {
-          "file": "shopify-cli-result-focus.png",
-          "alt": "Shopify Net Profit Calculator result focus"
-        },
-        {
-          "file": "shopify-cli-zoom-in.png",
-          "alt": "Shopify Net Profit Calculator zoom-in output"
-        },
-        {
-          "file": "shopify-cli-zoom-out.png",
-          "alt": "Shopify Net Profit Calculator zoom-out output"
-        }
-      ],
-      "label": "CLI output replay"
-    }
+    "listingOnly": true,
+    "storeLinks": [
+      {
+        "url": "https://hipe-studio.itch.io/shopify-true-net-profit-mer-calculator-v100",
+        "label": "Mua trên itch.io"
+      },
+      {
+        "url": "https://payhip.com/b/vuiae",
+        "label": "Mua trên Payhip"
+      }
+    ]
+  },
+  {
+    "slug": "bulk-link-opener-tab-scraper",
+    "name": "Bulk Link Opener & Tab Scraper",
+    "group": "Sản phẩm đang duyệt",
+    "stage": "Đang xác minh gói giao và media",
+    "visibility": "public",
+    "utmCampaign": "bulk-link-opener-tab-scraper",
+    "summary": "Mở danh sách liên kết và thu thập dữ liệu từ các tab phù hợp.",
+    "body": "Listing đã công khai; gói tải từ cửa hàng và media vẫn đang được xác minh.",
+    "media": [],
+    "listingOnly": true,
+    "storeLinks": [
+      {
+        "url": "https://hipe-studio.itch.io/bulk-link-opener-tab-scraper-v112",
+        "label": "Mua trên itch.io"
+      },
+      {
+        "url": "https://payhip.com/b/ULlca",
+        "label": "Mua trên Payhip"
+      }
+    ]
   }
 ]

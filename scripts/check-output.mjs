@@ -12,8 +12,8 @@ const manifest = JSON.parse(await readFile(new URL('../content/media-sources.jso
 const media = selectPublicMedia(products, manifest);
 assert.deepEqual((await readdir(path.join(root, 'media'))).sort(), media.map(({ file }) => file).sort(), 'public media output differs from the selected catalog media');
 assert.deepEqual((await readdir(path.join(root, 'products'))).sort(), products.map(({ slug }) => slug).sort(), 'product routes differ from catalog');
-assert.equal(catalog.length, 18, 'source catalog changed unexpectedly');
-assert.equal(products.length, 12, 'public catalog must contain only the 12 reviewed pages');
+assert.equal(catalog.length, 19, 'source catalog changed unexpectedly');
+assert.equal(products.length, 18, 'public catalog must contain only the 18 reviewed pages');
 assert.ok(catalog.filter(({ visibility }) => visibility !== 'public').every(({ slug }) => !products.some((product) => product.slug === slug)), 'private product leaked into the public catalog');
 for (const route of ['index.html','404.html',...products.map(({ slug }) => `products/${slug}/index.html`)]) assert.ok((await stat(path.join(root, route))).isFile(), `missing route ${route}`);
 const expected = new Set(['index.html','404.html','site.css','shop-profit.mjs','shop-profit-demo.mjs','product-page.mjs','product-demos.mjs','i18n.mjs','translations-en.mjs','translations-extra.mjs','products','napper-chill','_redirects','media','assets',...locales.filter(l => l !== 'en').map(l => l.toLowerCase()),'sitemap.xml','robots.txt','googledf11d98c074555f6.html','google08c273990796fafe.html']);
@@ -92,7 +92,7 @@ for (const locale of locales) {
     }
     for (const lang of [...locales, 'x-default']) assert.ok(html.includes(`hreflang="${lang}" href="${origin}${localePath(route, lang)}"`));
     const footer = html.match(/<footer class="site-footer">[\s\S]*?<p>([^<]+)<\/p>/)?.[1] || '';
-    assert.ok(footer.includes('Hipe Studio') && footer.includes('12'), `${localizedRoute}: incorrect public product count`);
+    assert.ok(footer.includes('Hipe Studio') && footer.includes(String(products.length)), `${localizedRoute}: incorrect public product count`);
     for (const candidate of catalog.filter(({ visibility }) => visibility !== 'public')) assert.ok(!html.includes(`/products/${candidate.slug}/`), `${localizedRoute}: private product link leaked`);
     assert.ok(sitemap.includes(`<loc>${origin}${localizedRoute}</loc>`));
     for (const [, href] of html.matchAll(/href="(\/[^"#]*)(?:#[^"]*)?"/g)) {

@@ -2614,3 +2614,146 @@ const catalogStatusTranslations = {
 };
 
 for (const [locale, messages] of Object.entries(catalogStatusTranslations)) Object.assign(translations[locale], messages);
+
+// Published storefront catalog cards; delivery and media remain under review.
+const publishedCatalogTranslations = {
+  "es": {
+    "Tính báo giá công việc cắt laser, khắc và in 3D.": "Calcula presupuestos de corte láser, grabado e impresión 3D.",
+    "Theo dõi tồn kho, chi phí và lợi nhuận bán lại.": "Controla inventario, gastos y beneficio de reventa.",
+    "Tính giá vốn công thức và theo dõi đơn bánh.": "Calcula costes de recetas y controla pedidos de repostería.",
+    "Mở danh sách liên kết và thu thập dữ liệu từ các tab phù hợp.": "Abre listas de enlaces y recopila datos de las pestañas adecuadas.",
+    "Listing đã công khai; gói tải từ cửa hàng và media vẫn đang được xác minh.": "Los anuncios son públicos; los paquetes descargables y los medios de la tienda siguen en verificación."
+  },
+  "pt": {
+    "Tính báo giá công việc cắt laser, khắc và in 3D.": "Calcule orçamentos de corte a laser, gravação e impressão 3D.",
+    "Theo dõi tồn kho, chi phí và lợi nhuận bán lại.": "Acompanhe estoque, despesas e lucro de revenda.",
+    "Tính giá vốn công thức và theo dõi đơn bánh.": "Calcule custos de receitas e acompanhe pedidos de confeitaria.",
+    "Mở danh sách liên kết và thu thập dữ liệu từ các tab phù hợp.": "Abra listas de links e recolha dados de abas adequadas.",
+    "Listing đã công khai; gói tải từ cửa hàng và media vẫn đang được xác minh.": "Os anúncios estão públicos; os pacotes para download e as mídias da loja ainda estão em verificação."
+  },
+  "fr": {
+    "Tính báo giá công việc cắt laser, khắc và in 3D.": "Calculez des devis de découpe laser, gravure et impression 3D.",
+    "Theo dõi tồn kho, chi phí và lợi nhuận bán lại.": "Suivez le stock, les coûts et le bénéfice de revente.",
+    "Tính giá vốn công thức và theo dõi đơn bánh.": "Calculez le coût des recettes et suivez les commandes de pâtisserie.",
+    "Mở danh sách liên kết và thu thập dữ liệu từ các tab phù hợp.": "Ouvrez des listes de liens et collectez les données des onglets appropriés.",
+    "Listing đã công khai; gói tải từ cửa hàng và media vẫn đang được xác minh.": "Les annonces sont publiques ; les fichiers à télécharger et les médias de la boutique restent en cours de vérification."
+  },
+  "de": {
+    "Tính báo giá công việc cắt laser, khắc và in 3D.": "Berechnen Sie Angebote für Laserschneiden, Gravieren und 3D-Druck.",
+    "Theo dõi tồn kho, chi phí và lợi nhuận bán lại.": "Verfolgen Sie Bestand, Kosten und Wiederverkaufsgewinn.",
+    "Tính giá vốn công thức và theo dõi đơn bánh.": "Berechnen Sie Rezeptkosten und verfolgen Sie Backwarenbestellungen.",
+    "Mở danh sách liên kết và thu thập dữ liệu từ các tab phù hợp.": "Öffnen Sie Linklisten und erfassen Sie Daten aus geeigneten Tabs.",
+    "Listing đã công khai; gói tải từ cửa hàng và media vẫn đang được xác minh.": "Die Angebote sind öffentlich; Downloadpakete und Medien im Shop werden noch geprüft."
+  },
+  "ja": {
+    "Tính báo giá công việc cắt laser, khắc và in 3D.": "レーザー切断、彫刻、3Dプリントの見積もりを計算します。",
+    "Theo dõi tồn kho, chi phí và lợi nhuận bán lại.": "在庫、経費、再販売の利益を管理します。",
+    "Tính giá vốn công thức và theo dõi đơn bánh.": "レシピの原価を計算し、焼き菓子の注文を管理します。",
+    "Mở danh sách liên kết và thu thập dữ liệu từ các tab phù hợp.": "リンクの一覧を開き、適切なタブからデータを収集します。",
+    "Listing đã công khai; gói tải từ cửa hàng và media vẫn đang được xác minh.": "商品ページは公開済みです。ストアのダウンロードファイルとメディアは確認中です。"
+  },
+  "ko": {
+    "Tính báo giá công việc cắt laser, khắc và in 3D.": "레이저 절단, 각인 및 3D 프린팅 견적을 계산합니다.",
+    "Theo dõi tồn kho, chi phí và lợi nhuận bán lại.": "재고, 비용 및 재판매 수익을 추적합니다.",
+    "Tính giá vốn công thức và theo dõi đơn bánh.": "레시피 원가를 계산하고 베이커리 주문을 관리합니다.",
+    "Mở danh sách liên kết và thu thập dữ liệu từ các tab phù hợp.": "링크 목록을 열고 적합한 탭에서 데이터를 수집합니다.",
+    "Listing đã công khai; gói tải từ cửa hàng và media vẫn đang được xác minh.": "상품 목록은 공개되었으며, 스토어 다운로드 패키지와 미디어는 확인 중입니다."
+  },
+  "zh-CN": {
+    "Tính báo giá công việc cắt laser, khắc và in 3D.": "计算激光切割、雕刻及3D打印报价。",
+    "Theo dõi tồn kho, chi phí và lợi nhuận bán lại.": "跟踪库存、成本与转售利润。",
+    "Tính giá vốn công thức và theo dõi đơn bánh.": "计算配方成本并跟踪烘焙订单。",
+    "Mở danh sách liên kết và thu thập dữ liệu từ các tab phù hợp.": "打开链接列表并从适当的标签页收集数据。",
+    "Listing đã công khai; gói tải từ cửa hàng và media vẫn đang được xác minh.": "商品页面已公开；商店下载包和媒体仍在核验。"
+  },
+  "hi": {
+    "Tính báo giá công việc cắt laser, khắc và in 3D.": "लेज़र कटिंग, उत्कीर्णन और 3D प्रिंटिंग के लिए कोटेशन की गणना करें।",
+    "Theo dõi tồn kho, chi phí và lợi nhuận bán lại.": "इन्वेंटरी, खर्च और पुनर्विक्रय लाभ ट्रैक करें।",
+    "Tính giá vốn công thức và theo dõi đơn bánh.": "रेसिपी लागत की गणना करें और बेकरी ऑर्डर ट्रैक करें।",
+    "Mở danh sách liên kết và thu thập dữ liệu từ các tab phù hợp.": "लिंक की सूची खोलें और उपयुक्त टैब से डेटा एकत्र करें।",
+    "Listing đã công khai; gói tải từ cửa hàng và media vẫn đang được xác minh.": "लिस्टिंग सार्वजनिक हैं; स्टोर डाउनलोड पैकेज और मीडिया की पुष्टि जारी है।"
+  }
+};
+for (const [locale, messages] of Object.entries(publishedCatalogTranslations)) Object.assign(translations[locale], messages);
+
+// CLI listing descriptions; no live platform or tax calculation claims.
+const cliCatalogTranslations = {
+  "es": {
+    "Tính lợi nhuận và phí marketplace từ dữ liệu JSON.": "Calcula beneficios y comisiones de marketplace a partir de datos JSON.",
+    "Tính lợi nhuận ròng, MER và ROAS từ dữ liệu JSON.": "Calcula beneficio neto, MER y ROAS a partir de datos JSON.",
+    "Python 3.10 trở lên; chạy dòng lệnh, không có GUI hay kết nối trực tiếp nền tảng. Phí chỉ minh họa, không tính thuế. Listing đã công khai; gói tải từ cửa hàng và media vẫn đang được xác minh.": "Python 3.10 o posterior; solo línea de comandos, sin GUI ni conexión en directo a la plataforma. Las comisiones son ilustrativas y no se calculan impuestos. Los anuncios son públicos; los paquetes descargables y los medios siguen en verificación."
+  },
+  "pt": {
+    "Tính lợi nhuận và phí marketplace từ dữ liệu JSON.": "Calcule lucro e taxas de marketplace a partir de dados JSON.",
+    "Tính lợi nhuận ròng, MER và ROAS từ dữ liệu JSON.": "Calcule lucro líquido, MER e ROAS a partir de dados JSON.",
+    "Python 3.10 trở lên; chạy dòng lệnh, không có GUI hay kết nối trực tiếp nền tảng. Phí chỉ minh họa, không tính thuế. Listing đã công khai; gói tải từ cửa hàng và media vẫn đang được xác minh.": "Python 3.10 ou posterior; somente linha de comando, sem GUI ou conexão direta à plataforma. As taxas são ilustrativas e não há cálculo de impostos. Os anúncios estão públicos; os pacotes para download e as mídias ainda estão em verificação."
+  },
+  "fr": {
+    "Tính lợi nhuận và phí marketplace từ dữ liệu JSON.": "Calculez le bénéfice et les frais de marketplace à partir de données JSON.",
+    "Tính lợi nhuận ròng, MER và ROAS từ dữ liệu JSON.": "Calculez le bénéfice net, le MER et le ROAS à partir de données JSON.",
+    "Python 3.10 trở lên; chạy dòng lệnh, không có GUI hay kết nối trực tiếp nền tảng. Phí chỉ minh họa, không tính thuế. Listing đã công khai; gói tải từ cửa hàng và media vẫn đang được xác minh.": "Python 3.10 ou ultérieur ; ligne de commande uniquement, sans interface graphique ni connexion directe à la plateforme. Les frais sont indicatifs et les taxes ne sont pas calculées. Les annonces sont publiques ; les fichiers téléchargeables et les médias restent en cours de vérification."
+  },
+  "de": {
+    "Tính lợi nhuận và phí marketplace từ dữ liệu JSON.": "Berechnen Sie Marktplatzgewinn und Gebühren aus JSON-Daten.",
+    "Tính lợi nhuận ròng, MER và ROAS từ dữ liệu JSON.": "Berechnen Sie Nettogewinn, MER und ROAS aus JSON-Daten.",
+    "Python 3.10 trở lên; chạy dòng lệnh, không có GUI hay kết nối trực tiếp nền tảng. Phí chỉ minh họa, không tính thuế. Listing đã công khai; gói tải từ cửa hàng và media vẫn đang được xác minh.": "Python 3.10 oder neuer; nur Kommandozeile, keine GUI oder direkte Plattformverbindung. Gebühren sind beispielhaft, Steuern werden nicht berechnet. Die Angebote sind öffentlich; Downloadpakete und Medien werden noch geprüft."
+  },
+  "ja": {
+    "Tính lợi nhuận và phí marketplace từ dữ liệu JSON.": "JSONデータからマーケットプレイスの利益と手数料を計算します。",
+    "Tính lợi nhuận ròng, MER và ROAS từ dữ liệu JSON.": "JSONデータから純利益、MER、ROASを計算します。",
+    "Python 3.10 trở lên; chạy dòng lệnh, không có GUI hay kết nối trực tiếp nền tảng. Phí chỉ minh họa, không tính thuế. Listing đã công khai; gói tải từ cửa hàng và media vẫn đang được xác minh.": "Python 3.10以降。コマンドライン専用で、GUIやプラットフォームへの直接接続はありません。手数料は例示のみで、税額計算は行いません。商品ページは公開済みで、ダウンロードファイルとメディアは確認中です。"
+  },
+  "ko": {
+    "Tính lợi nhuận và phí marketplace từ dữ liệu JSON.": "JSON 데이터로 마켓플레이스 수익 및 수수료를 계산합니다.",
+    "Tính lợi nhuận ròng, MER và ROAS từ dữ liệu JSON.": "JSON 데이터로 순이익, MER 및 ROAS를 계산합니다.",
+    "Python 3.10 trở lên; chạy dòng lệnh, không có GUI hay kết nối trực tiếp nền tảng. Phí chỉ minh họa, không tính thuế. Listing đã công khai; gói tải từ cửa hàng và media vẫn đang được xác minh.": "Python 3.10 이상, 명령줄 전용으로 GUI나 플랫폼 직접 연결은 없습니다. 수수료는 예시이며 세금은 계산하지 않습니다. 상품 목록은 공개되었으며 다운로드 패키지와 미디어는 확인 중입니다."
+  },
+  "zh-CN": {
+    "Tính lợi nhuận và phí marketplace từ dữ liệu JSON.": "根据JSON数据计算市场平台利润与费用。",
+    "Tính lợi nhuận ròng, MER và ROAS từ dữ liệu JSON.": "根据JSON数据计算净利润、MER和ROAS。",
+    "Python 3.10 trở lên; chạy dòng lệnh, không có GUI hay kết nối trực tiếp nền tảng. Phí chỉ minh họa, không tính thuế. Listing đã công khai; gói tải từ cửa hàng và media vẫn đang được xác minh.": "需要Python 3.10或更高版本，仅命令行，无GUI或平台实时连接。费用仅供示例，不计算税费。商品页面已公开，下载包和媒体仍在核验。"
+  },
+  "hi": {
+    "Tính lợi nhuận và phí marketplace từ dữ liệu JSON.": "JSON डेटा से मार्केटप्लेस लाभ और शुल्क की गणना करें।",
+    "Tính lợi nhuận ròng, MER và ROAS từ dữ liệu JSON.": "JSON डेटा से शुद्ध लाभ, MER और ROAS की गणना करें।",
+    "Python 3.10 trở lên; chạy dòng lệnh, không có GUI hay kết nối trực tiếp nền tảng. Phí chỉ minh họa, không tính thuế. Listing đã công khai; gói tải từ cửa hàng và media vẫn đang được xác minh.": "Python 3.10 या नया संस्करण; केवल कमांड लाइन, कोई GUI या प्लेटफ़ॉर्म का प्रत्यक्ष कनेक्शन नहीं। शुल्क केवल उदाहरण हैं और कर की गणना नहीं की जाती। लिस्टिंग सार्वजनिक हैं; डाउनलोड पैकेज और मीडिया की पुष्टि जारी है।"
+  }
+};
+for (const [locale, messages] of Object.entries(cliCatalogTranslations)) Object.assign(translations[locale], messages);
+
+// Free Lite download destinations verified independently of Pro listings.
+const liteCatalogTranslations = {
+  "es": {
+    "Lite · Tải miễn phí trên itch.io": "Lite · Descarga gratis en itch.io",
+    "Lite · Tải miễn phí trên Gumroad": "Lite · Descarga gratis en Gumroad"
+  },
+  "pt": {
+    "Lite · Tải miễn phí trên itch.io": "Lite · Download grátis no itch.io",
+    "Lite · Tải miễn phí trên Gumroad": "Lite · Download grátis no Gumroad"
+  },
+  "fr": {
+    "Lite · Tải miễn phí trên itch.io": "Lite · Téléchargement gratuit sur itch.io",
+    "Lite · Tải miễn phí trên Gumroad": "Lite · Téléchargement gratuit sur Gumroad"
+  },
+  "de": {
+    "Lite · Tải miễn phí trên itch.io": "Lite · Kostenlos auf itch.io herunterladen",
+    "Lite · Tải miễn phí trên Gumroad": "Lite · Kostenlos auf Gumroad herunterladen"
+  },
+  "ja": {
+    "Lite · Tải miễn phí trên itch.io": "Lite · itch.ioで無料ダウンロード",
+    "Lite · Tải miễn phí trên Gumroad": "Lite · Gumroadで無料ダウンロード"
+  },
+  "ko": {
+    "Lite · Tải miễn phí trên itch.io": "Lite · itch.io에서 무료 다운로드",
+    "Lite · Tải miễn phí trên Gumroad": "Lite · Gumroad에서 무료 다운로드"
+  },
+  "zh-CN": {
+    "Lite · Tải miễn phí trên itch.io": "Lite · 在 itch.io 免费下载",
+    "Lite · Tải miễn phí trên Gumroad": "Lite · 在 Gumroad 免费下载"
+  },
+  "hi": {
+    "Lite · Tải miễn phí trên itch.io": "Lite · itch.io पर मुफ़्त डाउनलोड",
+    "Lite · Tải miễn phí trên Gumroad": "Lite · Gumroad पर मुफ़्त डाउनलोड"
+  }
+};
+for (const [locale, messages] of Object.entries(liteCatalogTranslations)) Object.assign(translations[locale], messages);
