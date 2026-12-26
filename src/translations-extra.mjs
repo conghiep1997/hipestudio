@@ -2757,3 +2757,27 @@ const liteCatalogTranslations = {
   }
 };
 for (const [locale, messages] of Object.entries(liteCatalogTranslations)) Object.assign(translations[locale], messages);
+
+// Verified free Lite listing on Payhip.
+for (const [locale, label] of Object.entries({
+  "es": "Lite · Descarga gratis en Payhip",
+  "pt": "Lite · Download grátis no Payhip",
+  "fr": "Lite · Téléchargement gratuit sur Payhip",
+  "de": "Lite · Kostenlos auf Payhip herunterladen",
+  "ja": "Lite · Payhipで無料ダウンロード",
+  "ko": "Lite · Payhip에서 무료 다운로드",
+  "zh-CN": "Lite · 在 Payhip 免费下载",
+  "hi": "Lite · Payhip पर मुफ़्त डाउनलोड"
+})) translations[locale]["Lite · Tải miễn phí trên Payhip"] = label;
+
+// Budget buyer package contents, including manual Sheets import.
+for (const [locale, message] of Object.entries({
+  "es": "Incluye una hoja de cálculo Excel, instrucciones para importarla manualmente a Google Sheets y un PDF rellenable.",
+  "pt": "Inclui uma planilha Excel, instruções para importação manual no Google Sheets e um PDF preenchível.",
+  "fr": "Comprend une feuille de calcul Excel, des instructions d’importation manuelle dans Google Sheets et un PDF remplissable.",
+  "de": "Enthält eine Excel-Tabelle, eine Anleitung zum manuellen Import in Google Sheets und ein ausfüllbares PDF.",
+  "ja": "Excelスプレッドシート、Google Sheetsへの手動インポート手順、入力可能なPDFが含まれます。",
+  "ko": "Excel 스프레드시트, Google Sheets 수동 가져오기 안내 및 작성 가능한 PDF가 포함됩니다.",
+  "zh-CN": "包含Excel电子表格、手动导入Google Sheets的说明及可填写的PDF。",
+  "hi": "इसमें Excel स्प्रेडशीट, Google Sheets में मैन्युअल इम्पोर्ट के निर्देश और भरने योग्य PDF शामिल हैं।"
+})) translations[locale]["Gói gồm bảng tính Excel, hướng dẫn nhập thủ công vào Google Sheets và PDF điền được."] = message;

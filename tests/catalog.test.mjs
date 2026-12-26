@@ -10,18 +10,18 @@ const publicMedia = selectPublicMedia(publicProducts, manifest);
 
 test('public Pro and verified Lite CTA destinations are exact; HOLD products have no storefront CTAs', () => {
   const destinations = {
-    'shop-profit-calculator': ['https://hipe-studio.itch.io/shop-profit-calculator-pro', 'https://hipestudiovn.gumroad.com/l/shop-profit-calculator-pro', 'https://payhip.com/b/Pt4gU', 'https://hipe-studio.itch.io/shop-profit-calculator-lite'],
-    'indie-launch-directory': ['https://hipe-studio.itch.io/indie-launch-directory-pro', 'https://hipestudiovn.gumroad.com/l/indie-launch-directory-60', 'https://payhip.com/b/PZeoa'],
-    'product-listing-ai-playbook': ['https://hipestudiovn.gumroad.com/l/product-listing-ai-playbook-pro', 'https://payhip.com/b/WDjM8', 'https://hipestudiovn.gumroad.com/l/product-listing-ai-playbook-lite'],
+    'shop-profit-calculator': ['https://hipe-studio.itch.io/shop-profit-calculator-pro', 'https://hipestudiovn.gumroad.com/l/shop-profit-calculator-pro', 'https://payhip.com/b/Pt4gU', 'https://hipe-studio.itch.io/shop-profit-calculator-lite', 'https://hipestudiovn.gumroad.com/l/shop-profit-calculator-lite', 'https://payhip.com/b/jlFhD'],
+    'indie-launch-directory': ['https://hipe-studio.itch.io/indie-launch-directory-pro', 'https://hipestudiovn.gumroad.com/l/indie-launch-directory-60', 'https://payhip.com/b/PZeoa', 'https://hipe-studio.itch.io/indie-launch-directory-lite'],
+    'product-listing-ai-playbook': ['https://hipestudiovn.gumroad.com/l/product-listing-ai-playbook-pro', 'https://payhip.com/b/WDjM8', 'https://hipestudiovn.gumroad.com/l/product-listing-ai-playbook-lite', 'https://payhip.com/b/sly1B', 'https://hipe-studio.itch.io/product-listing-ai-playbook-lite-v101'],
   };
   for (const [slug, urls] of Object.entries(destinations)) {
     const product = products.find((entry) => entry.slug === slug);
     assert.deepEqual(product.storeLinks.map(({ url }) => url), urls, slug);
-    for (const { url, label } of product.storeLinks) assert.ok(label.startsWith(url.endsWith('-lite') ? 'Lite · Tải miễn phí' : 'Pro · '), slug + ': ' + url);
+    for (const { url, label } of product.storeLinks) assert.ok(label.startsWith((url.endsWith('-lite') || ['https://payhip.com/b/jlFhD', 'https://payhip.com/b/sly1B', 'https://hipe-studio.itch.io/product-listing-ai-playbook-lite-v101'].includes(url)) ? 'Lite · Tải miễn phí' : 'Pro · '), slug + ': ' + url);
     const html = renderProduct(product);
     for (const url of urls) assert.ok(html.includes(url), slug + ': ' + url);
   }
-  for (const slug of ['n8n-content-research-pack', 'commerce-outline-icons', 'digital-download-starter', 'irregular-income-budget-2027']) {
+  for (const slug of ['n8n-content-research-pack', 'commerce-outline-icons', 'digital-download-starter']) {
     const product = products.find((entry) => entry.slug === slug);
     assert.deepEqual(product.storeLinks || [], [], slug);
     assert.doesNotMatch(renderProduct(product), /https:\/\/(?:payhip\.com|hipestudiovn\.gumroad\.com|hipe-studio\.itch\.io)\//);
@@ -179,4 +179,15 @@ test('new listing-only routes expose qualified storefronts without unapproved me
     assert.ok(!product.showcaseMedia && !product.example && !product.cta);
     for (const url of urls) assert.ok(renderProduct(product).includes(url));
   }
+});
+
+test('Budget links only verified paid listings and accurately states package contents', () => {
+  const product = products.find(p => p.slug === 'irregular-income-budget-2027');
+  assert.deepEqual(product.storeLinks.map(l => l.url), [
+    'https://hipestudiovn.gumroad.com/l/irregular-income-budget-2027',
+    'https://payhip.com/b/cT79d',
+  ]);
+  assert.ok(product.body.includes('nhập thủ công vào Google Sheets'));
+  assert.match(renderProduct(product), /manual import into Google Sheets/);
+  assert.match(renderProduct(product), /fillable PDF/);
 });

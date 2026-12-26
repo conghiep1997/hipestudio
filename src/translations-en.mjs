@@ -333,4 +333,6 @@ Tính lợi nhuận ròng, MER và ROAS từ dữ liệu JSON.|Calculate net pro
 Python 3.10 trở lên; chạy dòng lệnh, không có GUI hay kết nối trực tiếp nền tảng. Phí chỉ minh họa, không tính thuế. Listing đã công khai; gói tải từ cửa hàng và media vẫn đang được xác minh.|Python 3.10 or later; command line only, no GUI or live platform connection. Fees are illustrative and tax is not calculated. Listings are public; the store download packages and media are still being verified.
 Lite · Tải miễn phí trên itch.io|Lite · Download free on itch.io
 Lite · Tải miễn phí trên Gumroad|Lite · Download free on Gumroad
+Lite · Tải miễn phí trên Payhip|Lite · Download free on Payhip
+Gói gồm bảng tính Excel, hướng dẫn nhập thủ công vào Google Sheets và PDF điền được.|Includes an Excel spreadsheet, instructions for manual import into Google Sheets, and a fillable PDF.
 `.trim().split('\n').map((line) => line.split('|')));

@@ -29,6 +29,14 @@
       {
         "url": "https://hipe-studio.itch.io/shop-profit-calculator-lite",
         "label": "Lite · Tải miễn phí trên itch.io"
+      },
+      {
+        "url": "https://hipestudiovn.gumroad.com/l/shop-profit-calculator-lite",
+        "label": "Lite · Tải miễn phí trên Gumroad"
+      },
+      {
+        "url": "https://payhip.com/b/jlFhD",
+        "label": "Lite · Tải miễn phí trên Payhip"
       }
     ]
   },
@@ -39,13 +47,23 @@
     "stage": "Bản duyệt RC5 · chưa có video thao tác",
     "visibility": "public",
     "summary": "Lập ngân sách theo thu nhập thất thường và theo dõi khoản dự phòng an toàn.",
-    "body": "Quy trình xem đi theo đúng thứ tự trong bảng tính: bắt đầu với cấu hình, ghi giao dịch, rồi đọc Dashboard. Số liệu hiển thị là mẫu duyệt; chú ý safe-to-spend và reserve runway.",
+    "body": "Quy trình xem đi theo đúng thứ tự trong bảng tính: bắt đầu với cấu hình, ghi giao dịch, rồi đọc Dashboard. Số liệu hiển thị là mẫu duyệt; chú ý safe-to-spend và reserve runway. Gói gồm bảng tính Excel, hướng dẫn nhập thủ công vào Google Sheets và PDF điền được.",
     "media": [
       "budget-start-here.png",
       "budget-transactions.png",
       "budget-dashboard.png"
     ],
-    "cta": "Xem quy trình lập ngân sách"
+    "cta": "Xem quy trình lập ngân sách",
+    "storeLinks": [
+      {
+        "url": "https://hipestudiovn.gumroad.com/l/irregular-income-budget-2027",
+        "label": "Mua trên Gumroad"
+      },
+      {
+        "url": "https://payhip.com/b/cT79d",
+        "label": "Mua trên Payhip"
+      }
+    ]
   },
   {
     "slug": "product-listing-ai-playbook",
@@ -75,6 +93,14 @@
       {
         "url": "https://hipestudiovn.gumroad.com/l/product-listing-ai-playbook-lite",
         "label": "Lite · Tải miễn phí trên Gumroad"
+      },
+      {
+        "url": "https://payhip.com/b/sly1B",
+        "label": "Lite · Tải miễn phí trên Payhip"
+      },
+      {
+        "url": "https://hipe-studio.itch.io/product-listing-ai-playbook-lite-v101",
+        "label": "Lite · Tải miễn phí trên itch.io"
       }
     ]
   },
@@ -162,6 +188,10 @@
       {
         "url": "https://payhip.com/b/PZeoa",
         "label": "Pro · Mua trên Payhip"
+      },
+      {
+        "url": "https://hipe-studio.itch.io/indie-launch-directory-lite",
+        "label": "Lite · Tải miễn phí trên itch.io"
       }
     ]
   },
