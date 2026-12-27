@@ -389,3 +389,17 @@ Object.assign(english, {
   "Ảnh thực tế của planner": "Actual planner screenshots",
   "Shop Profit Calculator – Tính giá bán theo biên lợi nhuận": "Shop Profit Calculator – Price products for your target margin"
 });
+
+Object.assign(english, {
+  "Gói tải cửa hàng đã xác minh · chưa có demo thao tác": "Seller package verified · no operation demo yet",
+  "Đã đối chiếu SHA-256 khi tải từ tài khoản người bán; chưa kiểm thử giao tệp sau khi khách mua.": "SHA-256 matched the seller-account download; post-purchase buyer file delivery has not been tested.",
+  "Gói tải cửa hàng đã xác minh": "Seller package verified",
+  "Ảnh quy trình là mẫu duyệt trước đó; chưa có video thao tác.": "Workflow images are earlier review samples; no operation video yet.",
+  "Công cụ báo giá chạy offline trong trình duyệt, một loại tiền tệ; không tự tính thuế, vận chuyển hay quy đổi tiền tệ.": "Offline browser quote calculator, one currency; no automatic tax, shipping or currency conversion.",
+  "Theo dõi giá vốn, phí và lợi nhuận bán lại ở trình duyệt, chạy offline. Không tự tính thuế.": "Track resale cost, fees and profit offline in your browser. No automatic tax calculation.",
+  "Công cụ chạy offline trong trình duyệt để tính giá vốn công thức và theo dõi đơn bánh.": "Offline browser tool for recipe costing and bakery order tracking.",
+  "Python 3.10 trở lên; chạy dòng lệnh, không có GUI hay kết nối trực tiếp nền tảng. Phí chỉ minh họa, không tính thuế.": "Python 3.10 or later; command line only, no GUI or live platform connection. Fees are illustrative; no tax calculation.",
+  "Mở danh sách liên kết HTTP(S) và thu thập URL của các tab phù hợp.": "Open a list of HTTP(S) links and collect URLs from matching tabs.",
+  "Chỉ thu thập URL, không thu thập nội dung trang. Không có analytics, backend, tải lên dữ liệu hoặc lưu lịch sử URL.": "Collects URLs only, not page content. No analytics, backend, data upload or saved URL history.",
+  "Ba workflow n8n mẫu cho nghiên cứu RSS, tóm tắt và bản nháp cần duyệt.": "Three n8n starter workflows for RSS research, summaries and drafts requiring review."
+});

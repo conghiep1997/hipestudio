@@ -3256,3 +3256,111 @@ const finalLandingTranslations = {
   }
 };
 for (const [locale, messages] of Object.entries(finalLandingTranslations)) Object.assign(translations[locale], messages);
+
+const sellerVerifiedTranslations = {
+  "es": {
+    "Gói tải cửa hàng đã xác minh · chưa có demo thao tác": "Paquete del vendedor verificado · sin demo de uso todavía",
+    "Đã đối chiếu SHA-256 khi tải từ tài khoản người bán; chưa kiểm thử giao tệp sau khi khách mua.": "SHA-256 coincide con la descarga del vendedor; no se ha probado la entrega al comprador tras la compra.",
+    "Gói tải cửa hàng đã xác minh": "Paquete del vendedor verificado",
+    "Ảnh quy trình là mẫu duyệt trước đó; chưa có video thao tác.": "Las imágenes son muestras de revisión anteriores; aún no hay vídeo de uso.",
+    "Công cụ báo giá chạy offline trong trình duyệt, một loại tiền tệ; không tự tính thuế, vận chuyển hay quy đổi tiền tệ.": "Calculadora de presupuestos sin conexión en el navegador, una moneda; sin impuestos, envío ni conversión automáticos.",
+    "Theo dõi giá vốn, phí và lợi nhuận bán lại ở trình duyệt, chạy offline. Không tự tính thuế.": "Controla costes, comisiones y beneficio de reventa sin conexión en el navegador. Sin cálculo automático de impuestos.",
+    "Công cụ chạy offline trong trình duyệt để tính giá vốn công thức và theo dõi đơn bánh.": "Herramienta offline en el navegador para costes de recetas y seguimiento de pedidos de repostería.",
+    "Python 3.10 trở lên; chạy dòng lệnh, không có GUI hay kết nối trực tiếp nền tảng. Phí chỉ minh họa, không tính thuế.": "Python 3.10 o posterior; solo línea de comandos, sin GUI ni conexión directa. Comisiones ilustrativas; sin cálculo fiscal.",
+    "Mở danh sách liên kết HTTP(S) và thu thập URL của các tab phù hợp.": "Abre una lista de enlaces HTTP(S) y recopila las URL de pestañas compatibles.",
+    "Chỉ thu thập URL, không thu thập nội dung trang. Không có analytics, backend, tải lên dữ liệu hoặc lưu lịch sử URL.": "Solo recopila URL, no contenido de página. Sin analítica, backend, subida de datos ni historial guardado.",
+    "Ba workflow n8n mẫu cho nghiên cứu RSS, tóm tắt và bản nháp cần duyệt.": "Tres flujos n8n iniciales para investigación RSS, resúmenes y borradores sujetos a revisión."
+  },
+  "pt": {
+    "Gói tải cửa hàng đã xác minh · chưa có demo thao tác": "Pacote do vendedor verificado · ainda sem demonstração de uso",
+    "Đã đối chiếu SHA-256 khi tải từ tài khoản người bán; chưa kiểm thử giao tệp sau khi khách mua.": "SHA-256 conferido no download do vendedor; a entrega após a compra ainda não foi testada.",
+    "Gói tải cửa hàng đã xác minh": "Pacote do vendedor verificado",
+    "Ảnh quy trình là mẫu duyệt trước đó; chưa có video thao tác.": "As imagens são amostras de revisão anteriores; ainda não há vídeo de uso.",
+    "Công cụ báo giá chạy offline trong trình duyệt, một loại tiền tệ; không tự tính thuế, vận chuyển hay quy đổi tiền tệ.": "Calculadora de orçamentos offline no navegador, uma moeda; sem cálculo automático de impostos, envio ou câmbio.",
+    "Theo dõi giá vốn, phí và lợi nhuận bán lại ở trình duyệt, chạy offline. Không tự tính thuế.": "Acompanhe custos, taxas e lucro de revenda offline no navegador. Sem cálculo automático de impostos.",
+    "Công cụ chạy offline trong trình duyệt để tính giá vốn công thức và theo dõi đơn bánh.": "Ferramenta offline no navegador para custos de receitas e acompanhamento de pedidos de confeitaria.",
+    "Python 3.10 trở lên; chạy dòng lệnh, không có GUI hay kết nối trực tiếp nền tảng. Phí chỉ minh họa, không tính thuế.": "Python 3.10 ou superior; linha de comando, sem GUI nem ligação em direto à plataforma. Taxas ilustrativas; sem cálculo fiscal.",
+    "Mở danh sách liên kết HTTP(S) và thu thập URL của các tab phù hợp.": "Abra uma lista de links HTTP(S) e recolha URLs de abas correspondentes.",
+    "Chỉ thu thập URL, không thu thập nội dung trang. Không có analytics, backend, tải lên dữ liệu hoặc lưu lịch sử URL.": "Recolhe apenas URLs, não conteúdo. Sem análise, backend, upload de dados ou histórico guardado.",
+    "Ba workflow n8n mẫu cho nghiên cứu RSS, tóm tắt và bản nháp cần duyệt.": "Três fluxos iniciais n8n para pesquisa RSS, resumos e rascunhos que exigem revisão."
+  },
+  "fr": {
+    "Gói tải cửa hàng đã xác minh · chưa có demo thao tác": "Fichier vendeur vérifié · pas encore de démo d’utilisation",
+    "Đã đối chiếu SHA-256 khi tải từ tài khoản người bán; chưa kiểm thử giao tệp sau khi khách mua.": "SHA-256 conforme au téléchargement vendeur ; la livraison du fichier après achat n’a pas été testée.",
+    "Gói tải cửa hàng đã xác minh": "Fichier vendeur vérifié",
+    "Ảnh quy trình là mẫu duyệt trước đó; chưa có video thao tác.": "Les images proviennent d’une version de revue antérieure ; pas encore de vidéo d’utilisation.",
+    "Công cụ báo giá chạy offline trong trình duyệt, một loại tiền tệ; không tự tính thuế, vận chuyển hay quy đổi tiền tệ.": "Calculateur de devis hors ligne dans le navigateur, une devise ; pas de calcul automatique des taxes, livraison ou conversion.",
+    "Theo dõi giá vốn, phí và lợi nhuận bán lại ở trình duyệt, chạy offline. Không tự tính thuế.": "Suivez les coûts, frais et bénéfices de revente hors ligne dans le navigateur. Pas de calcul fiscal automatique.",
+    "Công cụ chạy offline trong trình duyệt để tính giá vốn công thức và theo dõi đơn bánh.": "Outil hors ligne dans le navigateur pour le coût des recettes et le suivi des commandes de pâtisserie.",
+    "Python 3.10 trở lên; chạy dòng lệnh, không có GUI hay kết nối trực tiếp nền tảng. Phí chỉ minh họa, không tính thuế.": "Python 3.10 ou ultérieur ; ligne de commande, sans GUI ni connexion directe à la plateforme. Frais indicatifs ; pas de calcul fiscal.",
+    "Mở danh sách liên kết HTTP(S) và thu thập URL của các tab phù hợp.": "Ouvrez une liste de liens HTTP(S) et collectez les URL des onglets correspondants.",
+    "Chỉ thu thập URL, không thu thập nội dung trang. Không có analytics, backend, tải lên dữ liệu hoặc lưu lịch sử URL.": "Collecte uniquement les URL, pas le contenu. Pas d’analyse, de backend, d’envoi de données ni d’historique enregistré.",
+    "Ba workflow n8n mẫu cho nghiên cứu RSS, tóm tắt và bản nháp cần duyệt.": "Trois workflows n8n de départ pour recherche RSS, résumés et brouillons à valider."
+  },
+  "de": {
+    "Gói tải cửa hàng đã xác minh · chưa có demo thao tác": "Verkäuferpaket geprüft · noch keine Bedienungsdemo",
+    "Đã đối chiếu SHA-256 khi tải từ tài khoản người bán; chưa kiểm thử giao tệp sau khi khách mua.": "SHA-256 des Verkäufer-Downloads stimmt überein; die Dateilieferung nach Kauf wurde nicht getestet.",
+    "Gói tải cửa hàng đã xác minh": "Verkäuferpaket geprüft",
+    "Ảnh quy trình là mẫu duyệt trước đó; chưa có video thao tác.": "Ablaufbilder sind frühere Review-Beispiele; noch kein Bedienungsvideo.",
+    "Công cụ báo giá chạy offline trong trình duyệt, một loại tiền tệ; không tự tính thuế, vận chuyển hay quy đổi tiền tệ.": "Offline-Kalkulator im Browser, eine Währung; keine automatische Steuer-, Versand- oder Währungsberechnung.",
+    "Theo dõi giá vốn, phí và lợi nhuận bán lại ở trình duyệt, chạy offline. Không tự tính thuế.": "Einstandskosten, Gebühren und Wiederverkaufsgewinn offline im Browser verfolgen. Keine automatische Steuerberechnung.",
+    "Công cụ chạy offline trong trình duyệt để tính giá vốn công thức và theo dõi đơn bánh.": "Offline-Tool im Browser für Rezeptkosten und Backwarenbestellungen.",
+    "Python 3.10 trở lên; chạy dòng lệnh, không có GUI hay kết nối trực tiếp nền tảng. Phí chỉ minh họa, không tính thuế.": "Python 3.10 oder neuer; nur Kommandozeile, keine GUI oder Live-Plattformanbindung. Beispielgebühren; keine Steuerberechnung.",
+    "Mở danh sách liên kết HTTP(S) và thu thập URL của các tab phù hợp.": "HTTP(S)-Linklisten öffnen und URLs passender Tabs sammeln.",
+    "Chỉ thu thập URL, không thu thập nội dung trang. Không có analytics, backend, tải lên dữ liệu hoặc lưu lịch sử URL.": "Sammelt nur URLs, keine Seiteninhalte. Keine Analyse, kein Backend, keine Datenübertragung oder gespeicherte URL-Historie.",
+    "Ba workflow n8n mẫu cho nghiên cứu RSS, tóm tắt và bản nháp cần duyệt.": "Drei n8n-Starter-Workflows für RSS-Recherche, Zusammenfassungen und zu prüfende Entwürfe."
+  },
+  "ja": {
+    "Gói tải cửa hàng đã xác minh · chưa có demo thao tác": "販売者配布パッケージ確認済み · 操作デモは未掲載",
+    "Đã đối chiếu SHA-256 khi tải từ tài khoản người bán; chưa kiểm thử giao tệp sau khi khách mua.": "販売者アカウントからのダウンロードでSHA-256を照合済み。購入者への購入後のファイル配布は未検証。",
+    "Gói tải cửa hàng đã xác minh": "販売者配布パッケージ確認済み",
+    "Ảnh quy trình là mẫu duyệt trước đó; chưa có video thao tác.": "手順画像は以前のレビュー用サンプルです。操作動画は未掲載。",
+    "Công cụ báo giá chạy offline trong trình duyệt, một loại tiền tệ; không tự tính thuế, vận chuyển hay quy đổi tiền tệ.": "ブラウザーでオフライン動作する見積もり計算機。単一通貨、税・送料・為替の自動計算なし。",
+    "Theo dõi giá vốn, phí và lợi nhuận bán lại ở trình duyệt, chạy offline. Không tự tính thuế.": "ブラウザーで仕入原価・手数料・転売利益をオフライン管理。税の自動計算なし。",
+    "Công cụ chạy offline trong trình duyệt để tính giá vốn công thức và theo dõi đơn bánh.": "ブラウザーでオフライン動作し、レシピ原価と菓子注文を管理。",
+    "Python 3.10 trở lên; chạy dòng lệnh, không có GUI hay kết nối trực tiếp nền tảng. Phí chỉ minh họa, không tính thuế.": "Python 3.10以降、コマンドライン専用。GUIやプラットフォーム直接連携なし。手数料は例示、税計算なし。",
+    "Mở danh sách liên kết HTTP(S) và thu thập URL của các tab phù hợp.": "HTTP(S)リンク一覧を開き、対象タブのURLを収集。",
+    "Chỉ thu thập URL, không thu thập nội dung trang. Không có analytics, backend, tải lên dữ liệu hoặc lưu lịch sử URL.": "URLのみ収集し、ページ内容は収集しません。分析、バックエンド、アップロード、URL履歴保存なし。",
+    "Ba workflow n8n mẫu cho nghiên cứu RSS, tóm tắt và bản nháp cần duyệt.": "RSS調査、要約、レビューが必要な下書き向けn8nスターターワークフロー3件。"
+  },
+  "ko": {
+    "Gói tải cửa hàng đã xác minh · chưa có demo thao tác": "판매자 패키지 확인 완료 · 작동 데모는 아직 없음",
+    "Đã đối chiếu SHA-256 khi tải từ tài khoản người bán; chưa kiểm thử giao tệp sau khi khách mua.": "판매자 계정 다운로드의 SHA-256 일치 확인. 구매 후 구매자 파일 전달은 테스트하지 않았습니다.",
+    "Gói tải cửa hàng đã xác minh": "판매자 패키지 확인 완료",
+    "Ảnh quy trình là mẫu duyệt trước đó; chưa có video thao tác.": "워크플로 이미지는 이전 검토용 샘플이며 작동 영상은 아직 없습니다.",
+    "Công cụ báo giá chạy offline trong trình duyệt, một loại tiền tệ; không tự tính thuế, vận chuyển hay quy đổi tiền tệ.": "브라우저에서 오프라인으로 실행하는 견적 계산기, 단일 통화. 세금·배송·환율 자동 계산 없음.",
+    "Theo dõi giá vốn, phí và lợi nhuận bán lại ở trình duyệt, chạy offline. Không tự tính thuế.": "브라우저에서 재판매 원가, 수수료 및 이익을 오프라인으로 추적. 자동 세금 계산 없음.",
+    "Công cụ chạy offline trong trình duyệt để tính giá vốn công thức và theo dõi đơn bánh.": "브라우저 오프라인 도구로 레시피 원가 계산 및 베이커리 주문 추적.",
+    "Python 3.10 trở lên; chạy dòng lệnh, không có GUI hay kết nối trực tiếp nền tảng. Phí chỉ minh họa, không tính thuế.": "Python 3.10 이상, 명령줄 전용. GUI 또는 플랫폼 실시간 연결 없음. 수수료 예시, 세금 계산 없음.",
+    "Mở danh sách liên kết HTTP(S) và thu thập URL của các tab phù hợp.": "HTTP(S) 링크 목록을 열고 해당 탭의 URL을 수집.",
+    "Chỉ thu thập URL, không thu thập nội dung trang. Không có analytics, backend, tải lên dữ liệu hoặc lưu lịch sử URL.": "URL만 수집하고 페이지 콘텐츠는 수집하지 않습니다. 분석, 백엔드, 데이터 업로드, URL 기록 저장 없음.",
+    "Ba workflow n8n mẫu cho nghiên cứu RSS, tóm tắt và bản nháp cần duyệt.": "RSS 연구, 요약 및 검토할 초안을 위한 n8n 스타터 워크플로 3개."
+  },
+  "zh-CN": {
+    "Gói tải cửa hàng đã xác minh · chưa có demo thao tác": "卖家下载包已验证 · 暂无操作演示",
+    "Đã đối chiếu SHA-256 khi tải từ tài khoản người bán; chưa kiểm thử giao tệp sau khi khách mua.": "卖家账户下载的 SHA-256 已匹配；尚未测试买家付款后的文件交付。",
+    "Gói tải cửa hàng đã xác minh": "卖家下载包已验证",
+    "Ảnh quy trình là mẫu duyệt trước đó; chưa có video thao tác.": "流程图片为之前的审核样例；暂无操作视频。",
+    "Công cụ báo giá chạy offline trong trình duyệt, một loại tiền tệ; không tự tính thuế, vận chuyển hay quy đổi tiền tệ.": "浏览器离线报价计算器，单一货币；不自动计算税费、运费或汇率。",
+    "Theo dõi giá vốn, phí và lợi nhuận bán lại ở trình duyệt, chạy offline. Không tự tính thuế.": "在浏览器中离线跟踪转售成本、费用和利润。不自动计算税费。",
+    "Công cụ chạy offline trong trình duyệt để tính giá vốn công thức và theo dõi đơn bánh.": "浏览器离线工具，用于计算配方成本和跟踪烘焙订单。",
+    "Python 3.10 trở lên; chạy dòng lệnh, không có GUI hay kết nối trực tiếp nền tảng. Phí chỉ minh họa, không tính thuế.": "Python 3.10 或更高；仅命令行，无 GUI 或实时平台连接。费率仅作示例，不计算税费。",
+    "Mở danh sách liên kết HTTP(S) và thu thập URL của các tab phù hợp.": "打开 HTTP(S) 链接列表并收集匹配标签页的 URL。",
+    "Chỉ thu thập URL, không thu thập nội dung trang. Không có analytics, backend, tải lên dữ liệu hoặc lưu lịch sử URL.": "仅收集 URL，不收集网页内容。无分析、后端、数据上传或 URL 历史记录。",
+    "Ba workflow n8n mẫu cho nghiên cứu RSS, tóm tắt và bản nháp cần duyệt.": "三个 n8n 入门工作流，用于 RSS 研究、摘要及需审核的草稿。"
+  },
+  "hi": {
+    "Gói tải cửa hàng đã xác minh · chưa có demo thao tác": "विक्रेता पैकेज सत्यापित · संचालन डेमो अभी नहीं",
+    "Đã đối chiếu SHA-256 khi tải từ tài khoản người bán; chưa kiểm thử giao tệp sau khi khách mua.": "विक्रेता खाते से डाउनलोड का SHA-256 मेल खाता है; खरीद के बाद खरीदार को फ़ाइल डिलीवरी का परीक्षण नहीं हुआ।",
+    "Gói tải cửa hàng đã xác minh": "विक्रेता पैकेज सत्यापित",
+    "Ảnh quy trình là mẫu duyệt trước đó; chưa có video thao tác.": "प्रक्रिया चित्र पुराने समीक्षा नमूने हैं; संचालन वीडियो अभी नहीं है।",
+    "Công cụ báo giá chạy offline trong trình duyệt, một loại tiền tệ; không tự tính thuế, vận chuyển hay quy đổi tiền tệ.": "ब्राउज़र में ऑफलाइन कोट कैलकुलेटर, एक मुद्रा; स्वचालित कर, शिपिंग या मुद्रा रूपांतरण नहीं।",
+    "Theo dõi giá vốn, phí và lợi nhuận bán lại ở trình duyệt, chạy offline. Không tự tính thuế.": "ब्राउज़र में ऑफलाइन पुनर्विक्रय लागत, शुल्क और लाभ ट्रैक करें। स्वचालित कर गणना नहीं।",
+    "Công cụ chạy offline trong trình duyệt để tính giá vốn công thức và theo dõi đơn bánh.": "रेसिपी लागत और बेकरी ऑर्डर ट्रैकिंग के लिए ऑफलाइन ब्राउज़र टूल।",
+    "Python 3.10 trở lên; chạy dòng lệnh, không có GUI hay kết nối trực tiếp nền tảng. Phí chỉ minh họa, không tính thuế.": "Python 3.10 या नया; केवल कमांड लाइन, GUI या लाइव प्लेटफॉर्म कनेक्शन नहीं। शुल्क उदाहरण हैं; कर गणना नहीं।",
+    "Mở danh sách liên kết HTTP(S) và thu thập URL của các tab phù hợp.": "HTTP(S) लिंक सूची खोलें और मेल खाने वाले टैब के URL एकत्र करें।",
+    "Chỉ thu thập URL, không thu thập nội dung trang. Không có analytics, backend, tải lên dữ liệu hoặc lưu lịch sử URL.": "केवल URL एकत्र करता है, पेज सामग्री नहीं। एनालिटिक्स, बैकएंड, डेटा अपलोड या URL इतिहास नहीं।",
+    "Ba workflow n8n mẫu cho nghiên cứu RSS, tóm tắt và bản nháp cần duyệt.": "RSS शोध, सारांश और समीक्षा हेतु मसौदों के लिए तीन n8n स्टार्टर वर्कफ़्लो।"
+  }
+};
+for (const [locale, messages] of Object.entries(sellerVerifiedTranslations)) Object.assign(translations[locale], messages);

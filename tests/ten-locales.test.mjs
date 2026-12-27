@@ -82,7 +82,6 @@ test('review badges preserve Lite and media gates in every locale', () => {
     },
   };
   const states = {
-    'irregular-income-budget-2027': 'Bản duyệt RC5 · chưa có video thao tác',
     'reelday-studio': 'Ứng dụng cục bộ · media thao tác đang chờ duyệt',
   };
   for (const [slug, stage] of Object.entries(states)) {

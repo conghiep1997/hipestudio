@@ -69,11 +69,11 @@
   {
     "slug": "irregular-income-budget-2027",
     "name": "Irregular Income Budget & Cash-Flow Buffer",
-    "group": "Sản phẩm đang duyệt",
-    "stage": "Bản duyệt RC5 · chưa có video thao tác",
+    "group": "Sản phẩm có sẵn",
+    "stage": "Gói tải cửa hàng đã xác minh",
     "visibility": "public",
     "summary": "Lập ngân sách theo thu nhập thất thường và theo dõi khoản dự phòng an toàn.",
-    "body": "Quy trình xem đi theo đúng thứ tự trong bảng tính: bắt đầu với cấu hình, ghi giao dịch, rồi đọc Dashboard. Số liệu hiển thị là mẫu duyệt; chú ý safe-to-spend và reserve runway. Gói gồm bảng tính Excel, hướng dẫn nhập thủ công vào Google Sheets và PDF điền được.",
+    "body": "Quy trình xem đi theo đúng thứ tự trong bảng tính: bắt đầu với cấu hình, ghi giao dịch, rồi đọc Dashboard. Số liệu hiển thị là mẫu duyệt; chú ý safe-to-spend và reserve runway. Gói gồm bảng tính Excel, hướng dẫn nhập thủ công vào Google Sheets và PDF điền được. Ảnh quy trình là mẫu duyệt trước đó; chưa có video thao tác. Đã đối chiếu SHA-256 khi tải từ tài khoản người bán; chưa kiểm thử giao tệp sau khi khách mua.",
     "media": [
       "budget-start-here.png",
       "budget-transactions.png",
@@ -89,7 +89,9 @@
         "url": "https://payhip.com/b/cT79d",
         "label": "Mua trên Payhip"
       }
-    ]
+    ],
+    "sellerPackageVerifiedVersion": "1.0.1",
+    "sellerPackageVerification": "owner-download-sha256"
   },
   {
     "slug": "product-listing-ai-playbook",
@@ -213,11 +215,11 @@
   {
     "slug": "n8n-content-research-pack",
     "name": "n8n Content & Research Starter Pack",
-    "group": "Sản phẩm đang duyệt",
-    "stage": "Đang xác minh gói giao và media",
+    "group": "Sản phẩm có sẵn",
+    "stage": "Gói tải cửa hàng đã xác minh · chưa có demo thao tác",
     "visibility": "public",
-    "summary": "Thu thập RSS và gom ý tưởng thành bảng nghiên cứu có thể biên tập.",
-    "body": "Ba workflow n8n chưa kích hoạt, nhập được vào n8n và đã kiểm thử bằng mock. Chưa xác minh RSS, Google Sheets hoặc model trực tiếp; không tự đăng bài. Cần thông tin xác thực và có thể phát sinh phí dịch vụ.",
+    "summary": "Ba workflow n8n mẫu cho nghiên cứu RSS, tóm tắt và bản nháp cần duyệt.",
+    "body": "Ba workflow n8n chưa kích hoạt, nhập được vào n8n và đã kiểm thử bằng mock. Chưa xác minh RSS, Google Sheets hoặc model trực tiếp; không tự đăng bài. Cần thông tin xác thực và có thể phát sinh phí dịch vụ. Đã đối chiếu SHA-256 khi tải từ tài khoản người bán; chưa kiểm thử giao tệp sau khi khách mua.",
     "listingOnly": true,
     "media": [],
     "storeLinks": [
@@ -233,7 +235,9 @@
         "url": "https://payhip.com/b/56zlX",
         "label": "Mua trên Payhip"
       }
-    ]
+    ],
+    "sellerPackageVerifiedVersion": "1.0.0",
+    "sellerPackageVerification": "owner-download-sha256"
   },
   {
     "slug": "freelancer-delivery-os",
@@ -346,10 +350,10 @@
     "slug": "commerce-outline-icons",
     "name": "Commerce Outline Icons",
     "group": "Sản phẩm có sẵn",
-    "stage": "Đang bổ sung ảnh/video sản phẩm",
+    "stage": "Gói tải cửa hàng đã xác minh",
     "visibility": "public",
     "summary": "Bộ 10 icon nét mảnh cho giao diện thương mại điện tử.",
-    "body": "Gồm 10 SVG có thể chỉnh sửa và 30 PNG (16/24/32 px). Giấy phép cho phép dùng trong dự án cá nhân, kinh doanh và thành phẩm cho khách; không bán lại hoặc tái phân phối bộ SVG gốc như một gói icon độc lập.",
+    "body": "Gồm 10 SVG có thể chỉnh sửa và 30 PNG (16/24/32 px). Giấy phép cho phép dùng trong dự án cá nhân, kinh doanh và thành phẩm cho khách; không bán lại hoặc tái phân phối bộ SVG gốc như một gói icon độc lập. Đã đối chiếu SHA-256 khi tải từ tài khoản người bán; chưa kiểm thử giao tệp sau khi khách mua.",
     "demoTitle": "10 icon trong bản lõi",
     "example": [
       "cart · bag · tag · receipt",
@@ -366,7 +370,9 @@
         "url": "https://payhip.com/b/zgDKE",
         "label": "Tải miễn phí trên Payhip"
       }
-    ]
+    ],
+    "sellerPackageVerifiedVersion": "1.0.0",
+    "sellerPackageVerification": "owner-download-sha256"
   },
   {
     "slug": "creator-desk-sfx",
@@ -387,11 +393,11 @@
   {
     "slug": "digital-download-starter",
     "name": "Digital Download Starter Kit",
-    "group": "Sản phẩm đang duyệt",
-    "stage": "Đang xác minh gói giao và media",
+    "group": "Sản phẩm có sẵn",
+    "stage": "Gói tải cửa hàng đã xác minh · chưa có demo thao tác",
     "visibility": "public",
     "summary": "Bộ starter kỹ thuật cho luồng giao sản phẩm số bằng Python và SQLite.",
-    "body": "Bộ starter kỹ thuật Python 3.12+ và SQLite; có mã nguồn, tài liệu và kiểm thử dữ liệu giả lập. Chỉ có điểm nối Checkout kiểm thử; không tích hợp Stripe thật, xác thực, email hoặc giao hàng trực tiếp. Cần tự triển khai.",
+    "body": "Bộ starter kỹ thuật Python 3.12+ và SQLite; có mã nguồn, tài liệu và kiểm thử dữ liệu giả lập. Chỉ có điểm nối Checkout kiểm thử; không tích hợp Stripe thật, xác thực, email hoặc giao hàng trực tiếp. Cần tự triển khai. Đã đối chiếu SHA-256 khi tải từ tài khoản người bán; chưa kiểm thử giao tệp sau khi khách mua.",
     "listingOnly": true,
     "media": [],
     "storeLinks": [
@@ -403,7 +409,9 @@
         "url": "https://payhip.com/b/YGKk6",
         "label": "Mua trên Payhip"
       }
-    ]
+    ],
+    "sellerPackageVerifiedVersion": "1.0.2",
+    "sellerPackageVerification": "owner-download-sha256"
   },
   {
     "slug": "reelday-studio",
@@ -424,12 +432,12 @@
   {
     "slug": "laser-3d-quote-calculator",
     "name": "Laser & 3D Print Quote Calculator",
-    "group": "Sản phẩm đang duyệt",
-    "stage": "Đang xác minh gói giao và media",
+    "group": "Sản phẩm có sẵn",
+    "stage": "Gói tải cửa hàng đã xác minh · chưa có demo thao tác",
     "visibility": "public",
     "utmCampaign": "laser-3d-quote-calculator",
     "summary": "Tính báo giá công việc cắt laser, khắc và in 3D.",
-    "body": "Listing đã công khai; gói tải từ cửa hàng và media vẫn đang được xác minh.",
+    "body": "Công cụ báo giá chạy offline trong trình duyệt, một loại tiền tệ; không tự tính thuế, vận chuyển hay quy đổi tiền tệ. Đã đối chiếu SHA-256 khi tải từ tài khoản người bán; chưa kiểm thử giao tệp sau khi khách mua.",
     "media": [],
     "listingOnly": true,
     "storeLinks": [
@@ -445,17 +453,19 @@
         "url": "https://payhip.com/b/wLUso",
         "label": "Mua trên Payhip"
       }
-    ]
+    ],
+    "sellerPackageVerifiedVersion": "1.2.7",
+    "sellerPackageVerification": "owner-download-sha256"
   },
   {
     "slug": "reseller-profit-tax-tracker",
     "name": "Reseller Profit & Inventory Tracker",
-    "group": "Sản phẩm đang duyệt",
-    "stage": "Đang xác minh gói giao và media",
+    "group": "Sản phẩm có sẵn",
+    "stage": "Gói tải cửa hàng đã xác minh · chưa có demo thao tác",
     "visibility": "public",
     "utmCampaign": "reseller-profit-tax-tracker",
     "summary": "Theo dõi tồn kho, chi phí và lợi nhuận bán lại.",
-    "body": "Listing đã công khai; gói tải từ cửa hàng và media vẫn đang được xác minh.",
+    "body": "Theo dõi giá vốn, phí và lợi nhuận bán lại ở trình duyệt, chạy offline. Không tự tính thuế. Đã đối chiếu SHA-256 khi tải từ tài khoản người bán; chưa kiểm thử giao tệp sau khi khách mua.",
     "media": [],
     "listingOnly": true,
     "storeLinks": [
@@ -471,17 +481,19 @@
         "url": "https://payhip.com/b/vDd9W",
         "label": "Mua trên Payhip"
       }
-    ]
+    ],
+    "sellerPackageVerifiedVersion": "1.2.5",
+    "sellerPackageVerification": "owner-download-sha256"
   },
   {
     "slug": "home-bakery-costing-tracker",
     "name": "Home Bakery Recipe Costing & Order Tracker",
-    "group": "Sản phẩm đang duyệt",
-    "stage": "Đang xác minh gói giao và media",
+    "group": "Sản phẩm có sẵn",
+    "stage": "Gói tải cửa hàng đã xác minh · chưa có demo thao tác",
     "visibility": "public",
     "utmCampaign": "home-bakery-costing-tracker",
     "summary": "Tính giá vốn công thức và theo dõi đơn bánh.",
-    "body": "Listing đã công khai; gói tải từ cửa hàng và media vẫn đang được xác minh.",
+    "body": "Công cụ chạy offline trong trình duyệt để tính giá vốn công thức và theo dõi đơn bánh. Đã đối chiếu SHA-256 khi tải từ tài khoản người bán; chưa kiểm thử giao tệp sau khi khách mua.",
     "media": [],
     "listingOnly": true,
     "storeLinks": [
@@ -493,7 +505,9 @@
         "url": "https://payhip.com/b/k2PHX",
         "label": "Mua trên Payhip"
       }
-    ]
+    ],
+    "sellerPackageVerifiedVersion": "1.2.4",
+    "sellerPackageVerification": "owner-download-sha256"
   },
   {
     "slug": "dev-local-utility-kit",
@@ -523,12 +537,12 @@
   {
     "slug": "marketplace-profit-calculator",
     "name": "Marketplace Profit Calculator",
-    "group": "Sản phẩm đang duyệt",
-    "stage": "Đang xác minh gói giao và media",
+    "group": "Sản phẩm có sẵn",
+    "stage": "Gói tải cửa hàng đã xác minh · chưa có demo thao tác",
     "visibility": "public",
     "utmCampaign": "marketplace-profit-calculator",
     "summary": "Tính lợi nhuận và phí marketplace từ dữ liệu JSON.",
-    "body": "Python 3.10 trở lên; chạy dòng lệnh, không có GUI hay kết nối trực tiếp nền tảng. Phí chỉ minh họa, không tính thuế. Listing đã công khai; gói tải từ cửa hàng và media vẫn đang được xác minh.",
+    "body": "Python 3.10 trở lên; chạy dòng lệnh, không có GUI hay kết nối trực tiếp nền tảng. Phí chỉ minh họa, không tính thuế. Đã đối chiếu SHA-256 khi tải từ tài khoản người bán; chưa kiểm thử giao tệp sau khi khách mua.",
     "media": [],
     "listingOnly": true,
     "storeLinks": [
@@ -540,17 +554,19 @@
         "url": "https://payhip.com/b/qHWio",
         "label": "Mua trên Payhip"
       }
-    ]
+    ],
+    "sellerPackageVerifiedVersion": "1.1.4",
+    "sellerPackageVerification": "owner-download-sha256"
   },
   {
     "slug": "shopify-net-profit-calculator",
     "name": "Shopify Net Profit Calculator",
-    "group": "Sản phẩm đang duyệt",
-    "stage": "Đang xác minh gói giao và media",
+    "group": "Sản phẩm có sẵn",
+    "stage": "Gói tải cửa hàng đã xác minh · chưa có demo thao tác",
     "visibility": "public",
     "utmCampaign": "shopify-net-profit-calculator",
     "summary": "Tính lợi nhuận ròng, MER và ROAS từ dữ liệu JSON.",
-    "body": "Python 3.10 trở lên; chạy dòng lệnh, không có GUI hay kết nối trực tiếp nền tảng. Phí chỉ minh họa, không tính thuế. Listing đã công khai; gói tải từ cửa hàng và media vẫn đang được xác minh.",
+    "body": "Python 3.10 trở lên; chạy dòng lệnh, không có GUI hay kết nối trực tiếp nền tảng. Phí chỉ minh họa, không tính thuế. Đã đối chiếu SHA-256 khi tải từ tài khoản người bán; chưa kiểm thử giao tệp sau khi khách mua.",
     "media": [],
     "listingOnly": true,
     "storeLinks": [
@@ -562,17 +578,19 @@
         "url": "https://payhip.com/b/vuiae",
         "label": "Mua trên Payhip"
       }
-    ]
+    ],
+    "sellerPackageVerifiedVersion": "1.1.4",
+    "sellerPackageVerification": "owner-download-sha256"
   },
   {
     "slug": "bulk-link-opener-tab-scraper",
     "name": "Bulk Link Opener & Tab Scraper",
-    "group": "Sản phẩm đang duyệt",
-    "stage": "Đang xác minh gói giao và media",
+    "group": "Sản phẩm có sẵn",
+    "stage": "Gói tải cửa hàng đã xác minh · chưa có demo thao tác",
     "visibility": "public",
     "utmCampaign": "bulk-link-opener-tab-scraper",
-    "summary": "Mở danh sách liên kết và thu thập dữ liệu từ các tab phù hợp.",
-    "body": "Listing đã công khai; gói tải từ cửa hàng và media vẫn đang được xác minh.",
+    "summary": "Mở danh sách liên kết HTTP(S) và thu thập URL của các tab phù hợp.",
+    "body": "Chỉ thu thập URL, không thu thập nội dung trang. Không có analytics, backend, tải lên dữ liệu hoặc lưu lịch sử URL. Đã đối chiếu SHA-256 khi tải từ tài khoản người bán; chưa kiểm thử giao tệp sau khi khách mua.",
     "media": [],
     "listingOnly": true,
     "storeLinks": [
@@ -584,17 +602,19 @@
         "url": "https://payhip.com/b/ULlca",
         "label": "Mua trên Payhip"
       }
-    ]
+    ],
+    "sellerPackageVerifiedVersion": "1.1.3",
+    "sellerPackageVerification": "owner-download-sha256"
   },
   {
     "slug": "n8n-ai-invoice-receipt-extractor",
     "name": "n8n AI Invoice & Receipt Extractor Starter",
-    "group": "Sản phẩm đang duyệt",
-    "stage": "Đang xác minh gói giao và media",
+    "group": "Sản phẩm có sẵn",
+    "stage": "Gói tải cửa hàng đã xác minh · chưa có demo thao tác",
     "visibility": "public",
     "utmCampaign": "n8n-ai-invoice-receipt-extractor",
     "summary": "Starter n8n trích xuất hóa đơn và biên nhận từ ảnh JPEG/PNG tối đa 5 MB.",
-    "body": "Một workflow JSON chưa kích hoạt, chạy thủ công; nhập thử trong n8n và kiểm thử mock JavaScript. Cần model và Google Sheets riêng; chạy tuần tự để kiểm tra trùng và duyệt thủ công. Chưa xác minh OCR hoặc Google Sheets trực tiếp.",
+    "body": "Một workflow JSON chưa kích hoạt, chạy thủ công; nhập thử trong n8n và kiểm thử mock JavaScript. Cần model và Google Sheets riêng; chạy tuần tự để kiểm tra trùng và duyệt thủ công. Chưa xác minh OCR hoặc Google Sheets trực tiếp. Đã đối chiếu SHA-256 khi tải từ tài khoản người bán; chưa kiểm thử giao tệp sau khi khách mua.",
     "media": [],
     "listingOnly": true,
     "storeLinks": [
@@ -602,6 +622,8 @@
         "url": "https://hipe-studio.itch.io/n8n-ai-invoice-receipt-extractor-v100",
         "label": "Mua trên itch.io"
       }
-    ]
+    ],
+    "sellerPackageVerifiedVersion": "1.0.1",
+    "sellerPackageVerification": "owner-download-sha256"
   }
 ]

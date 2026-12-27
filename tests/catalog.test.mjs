@@ -36,7 +36,7 @@ test('source catalog has twenty records and the public catalog has nineteen revi
   assert.equal(new Set(products.map(({ slug }) => slug)).size, 20);
   assert.equal(publicProducts.length, 19);
   assert.equal(products[0].stage, 'Đã xác minh gói tải');
-  assert.equal(products[1].stage, 'Bản duyệt RC5 · chưa có video thao tác');
+  assert.equal(products[1].stage, "Gói tải cửa hàng đã xác minh");
   const concepts = products.filter(({ group }) => group === 'Concept đang phát triển');
   assert.equal(concepts.length, 3);
   assert.equal(products.find(({ slug }) => slug === 'product-listing-ai-playbook').stage, "Đã xác minh gói tải");
@@ -179,7 +179,7 @@ test('new listing-only routes expose qualified storefronts without unapproved me
   for (const [slug, urls] of Object.entries(expected)) {
     const product = products.find(p => p.slug === slug);
     assert.equal(product.visibility, 'public');
-    assert.equal(product.stage, 'Đang xác minh gói giao và media');
+    assert.equal(product.stage, "Gói tải cửa hàng đã xác minh · chưa có demo thao tác");
     assert.deepEqual(product.storeLinks.map(l => l.url), urls);
     assert.ok(!product.showcaseMedia && !product.example && !product.cta);
     for (const url of urls) assert.ok(renderProduct(product).includes(url));
