@@ -14,12 +14,19 @@ const specs={
 const priorityLabel=['Chọn bản tải','Choose your download','Elige tu descarga','Escolha seu download','Choisir votre téléchargement','Download auswählen','ダウンロードを選ぶ','다운로드 선택','选择下载版本','अपना डाउनलोड चुनें'];
 const otherLabel=['Các cửa hàng khác','Other storefronts','Otras tiendas','Outras lojas','Autres boutiques','Weitere Shops','他のストア','다른 스토어','其他店铺','अन्य स्टोर'];
 const order=['vi','en','es','pt','fr','de','ja','ko','zh-CN','hi'];
+const homeImageLite=["Thử Image Batch Lite · Trả tùy ý", "Try Image Batch Lite · Pay what you want", "Prueba Image Batch Lite · Paga lo que quieras", "Experimente Image Batch Lite · Pague quanto quiser", "Essayer Image Batch Lite · Prix libre", "Image Batch Lite testen · Freie Preiswahl", "Image Batch Liteを試す · 支払額は自由", "Image Batch Lite 체험 · 원하는 금액 지불", "试用 Image Batch Lite · 自愿付费", "Image Batch Lite आज़माएँ · अपनी इच्छा से भुगतान"];
 const urls=html=>[...html.matchAll(/href="([^"]*utm_source=hipe-showcase[^"]*)"/g)].map(x=>new URL(x[1].replaceAll('&amp;','&')));
-test('homepage sends visitors to one concrete Lite path and shows the verified pricing example',()=>{
+test('homepage offers the free Shop Lite and pay-what-you-want Image Lite paths with verified pricing example',()=>{
  for(const locale of locales){
   const html=renderHome(products,locale);
   assert.ok(html.includes(`href="${localePath('/products/shop-profit-calculator/',locale)}#download"`));
-  assert.ok(html.includes(`href="${localePath('/products/product-image-batch-kit/',locale)}#download"`));
+  const homeActions=html.match(/<div class="home-actions">[\s\S]*?<\/div>/)?.[0];
+  assert.ok(homeActions);
+  const exactLinks=[...homeActions.matchAll(/<a class="([^"]+)" href="([^"]+)">([^<]+)<\/a>/g)].map(x=>x.slice(1));
+  assert.equal(exactLinks.length,3);
+  assert.deepEqual(exactLinks[0].slice(0,2),['button button-light',localePath('/products/shop-profit-calculator/',locale)+'#download']);
+  assert.deepEqual(exactLinks[1],['text-link',localePath('/products/product-image-batch-kit/',locale)+'#download',homeImageLite[order.indexOf(locale)]]);
+  assert.deepEqual(exactLinks[2].slice(0,2),['text-link','#products']);
   assert.ok(html.includes('shop-profit-lite-release-110.png'));assert.ok(!html.includes('shop-profit-lite.png'));
   assert.ok(html.includes('$14.27'));assert.ok(html.includes('42.9')||html.includes('42,9'));assert.ok(html.includes('15%')||html.includes('15 %'));
   assert.equal(urls(html).length,0,'home should not duplicate storefront tracking');
@@ -46,4 +53,10 @@ test('four localized purchase intros prioritize exactly one Lite and one Pro lin
    const scope=html.indexOf('class="purchase-note"'),cta=html.indexOf('class="primary-store"');assert.ok(scope>=0&&scope<cta);
   }
  }
+});
+
+test('related-tools heading can wrap on mobile rather than force localized homepages wider',()=>{
+ const css=fs.readFileSync(new URL('../src/site.css',import.meta.url),'utf8');
+ assert.match(css,/@media\(max-width:760px\)\{\.related-section \.section-heading\{flex-wrap:wrap;align-items:start;gap:8px\}\.related-section \.section-heading>span\{white-space:normal;overflow-wrap:anywhere;max-width:100%\}\.related-section \.section-heading h2\{min-width:0;overflow-wrap:anywhere\}\}/);
+ for(const locale of locales)assert.ok(renderHome(products,locale).includes('<section class="related-section" id="related"><div class="section-heading">'));
 });

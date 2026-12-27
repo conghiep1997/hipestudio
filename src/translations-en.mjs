@@ -408,7 +408,7 @@ Object.assign(english, {
   "Tính giá bán đúng mục tiêu. Chuẩn bị ảnh nhanh.": "Price for your target margin. Prepare images faster.",
   "Công cụ tải về cho shop nhỏ và người bán độc lập. Thử bản Lite trước, rồi chọn Pro khi cần xử lý nhiều dữ liệu.": "Downloadable tools for small shops and independent sellers. Try Lite first, then choose Pro when you need to handle more data.",
   "Thử Shop Profit Lite miễn phí": "Try Shop Profit Lite free",
-  "Xem Image Batch Kit": "Explore Image Batch Kit",
+  "Thử Image Batch Lite · Trả tùy ý": "Try Image Batch Lite · Pay what you want",
   "Giá bán tối thiểu": "minimum selling price",
   "Mục tiêu 15% · giảm tối đa 42.9%": "15% target · maximum discount 42.9%",
   "Bảng Excel Lite thực tế, dữ liệu mẫu USD với mục tiêu biên 15%.": "Actual Lite Excel workbook, USD sample data with a 15% target margin.",
