@@ -387,5 +387,77 @@
     "role": "showcase-video",
     "sha256": "3a2e28ff55e6cc644f942e089477fca0c0c75a83bf13f7d49d497c84957ce94c",
     "publishable": false
+  },
+  {
+    "file": "shop-profit-lite-release-110.png",
+    "source": "Hipe Studio verified release demo Lite-after.png",
+    "basis": "Actual product output, synthetic sample",
+    "sharing": "Synthetic example; no customer data",
+    "sha256": "a7377512f3e070156faf7cac2ca8a1a6f1ff0c6faa64d3af8778bb6a24817404",
+    "publishable": true
+  },
+  {
+    "file": "shop-profit-pro-guard-110.png",
+    "source": "Hipe Studio verified release demo Pro-demo-guard.png",
+    "basis": "Actual product output, synthetic sample",
+    "sharing": "Synthetic example; no customer data",
+    "sha256": "973aed956b875f22ce6d19323518dfe6582333e846aede1722c8934284992e1b",
+    "publishable": true
+  },
+  {
+    "file": "shop-profit-pro-dashboard-110.png",
+    "source": "Hipe Studio verified release demo Pro-demo-dashboard.png",
+    "basis": "Actual product output, synthetic sample",
+    "sharing": "Synthetic example; no customer data",
+    "sha256": "af83fa514db7faf7553035b454aaa7bbe04ad80bb3bfb2c35062eb2e466b7c18",
+    "publishable": true
+  },
+  {
+    "file": "image-kit-lite-release-130.png",
+    "source": "Hipe Studio verified release demo seller-demo-lite-1600.png",
+    "basis": "Actual product output, synthetic sample",
+    "sharing": "Synthetic example; no customer data",
+    "sha256": "dddbdadd0d13cf686e87370747c5fac36473567663aa59a9879ee122c23133fc",
+    "publishable": true
+  },
+  {
+    "file": "image-kit-pro-release-130.png",
+    "source": "Hipe Studio verified release demo seller-demo-pro-1600.png",
+    "basis": "Actual product output, synthetic sample",
+    "sharing": "Synthetic example; no customer data",
+    "sha256": "4dc1021f188e571d4b40846600c8233fff0fc15a281f266424ef4b039542c76e",
+    "publishable": true
+  },
+  {
+    "file": "playbook-lite-release-110.png",
+    "source": "Hipe Studio verified release demo demo-lite-overview.png",
+    "basis": "Actual product output, synthetic sample",
+    "sharing": "Synthetic example; no customer data",
+    "sha256": "e93c7fa09ec28eade447dbafb277fb30e4896f6d7054995bc434accbcdcf57c9",
+    "publishable": true
+  },
+  {
+    "file": "playbook-pro-release-110.png",
+    "source": "Hipe Studio verified release demo demo-pro-overview.png",
+    "basis": "Actual product output, synthetic sample",
+    "sharing": "Synthetic example; no customer data",
+    "sha256": "976e2c9b2b465ad9e314db65fc44b58e1cb575a2c0209ed5c68035b160727ab3",
+    "publishable": true
+  },
+  {
+    "file": "indie-lite-release-110.png",
+    "source": "Hipe Studio verified release demo lite-desktop.png",
+    "basis": "Actual product planner, dated directory records",
+    "sharing": "Public directory examples; no customer data",
+    "sha256": "0ae0b5e765b947abfd8d0cf2256acf2c573b9d09ebb994951de1eae83af6a630",
+    "publishable": true
+  },
+  {
+    "file": "indie-pro-release-110.png",
+    "source": "Hipe Studio verified release demo pro-desktop.png",
+    "basis": "Actual product planner, dated directory records",
+    "sharing": "Public directory examples; no customer data",
+    "sha256": "445dd6ff49825e01c4043b84d7bab89271df0b7f933c463f8d4b07f9a4d0584b",
+    "publishable": true
   }
 ]

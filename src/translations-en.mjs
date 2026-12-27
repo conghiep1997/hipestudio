@@ -340,4 +340,52 @@ Trả tùy ý trên itch.io|Pay what you want on itch.io
 Tải miễn phí trên Payhip|Download free on Payhip
 Đổi kích thước và tên ảnh hàng loạt; chạy cục bộ trên Windows x64.|Resize and rename images in batches; runs locally on Windows x64.
 Ứng dụng portable Windows x64 với GUI và CLI; tệp EXE chưa ký số. Bản tải itch.io đã được kiểm thử; gói tải từ nền tảng khác và media đang được xác minh.|Portable Windows x64 application with GUI and CLI; EXE files are unsigned. The itch.io downloads have been tested; other storefront downloads and media are still being verified.
+Ứng dụng portable Windows x64 với GUI và CLI; tệp EXE chưa ký số. Các gói tải từ itch.io, Gumroad và Payhip đã được xác minh; media đang được chuẩn bị.|Portable Windows x64 application with GUI and CLI; EXE files are unsigned. Downloads from itch.io, Gumroad and Payhip have been verified; media are being prepared.
+Bộ starter kỹ thuật Python 3.12+ và SQLite; có mã nguồn, tài liệu và kiểm thử dữ liệu giả lập. Chỉ có điểm nối Checkout kiểm thử; không tích hợp Stripe thật, xác thực, email hoặc giao hàng trực tiếp. Cần tự triển khai.|Python 3.12+ and SQLite developer starter with source code, documentation and synthetic tests. Test Checkout seam only; no real Stripe, authentication, email or live delivery integration. You must implement those yourself.
+Ba workflow n8n chưa kích hoạt, nhập được vào n8n và đã kiểm thử bằng mock. Chưa xác minh RSS, Google Sheets hoặc model trực tiếp; không tự đăng bài. Cần thông tin xác thực và có thể phát sinh phí dịch vụ.|Three inactive n8n workflows, imported into n8n and tested using mocks. Live RSS, Google Sheets and model integrations have not been verified; no autopublishing. Requires your own credentials and services may incur fees.
+Starter n8n trích xuất hóa đơn và biên nhận từ ảnh JPEG/PNG tối đa 5 MB.|n8n starter for extracting invoices and receipts from JPEG/PNG images up to 5 MB.
+Một workflow JSON chưa kích hoạt, chạy thủ công; nhập thử trong n8n và kiểm thử mock JavaScript. Cần model và Google Sheets riêng; chạy tuần tự để kiểm tra trùng và duyệt thủ công. Chưa xác minh OCR hoặc Google Sheets trực tiếp.|One inactive, manually run JSON workflow; imported into n8n and tested with JavaScript mocks. Requires your own model and Google Sheets; run sequentially for duplicate checking and manual review. Live OCR and Google Sheets have not been verified.
 `.trim().split('\n').map((line) => line.split('|')));
+
+Object.assign(english, {
+  "Đã xác minh gói tải": "Download packages verified",
+  "Shop Profit Calculator – Chốt giá bán không lỗ": "Shop Profit Calculator – Price products to avoid losses",
+  "Lite giúp tìm giá bán tối thiểu và mức giảm tối đa theo biên mục tiêu. Pro giúp phát hiện SKU lỗ hoặc dưới mục tiêu trong tối đa 50 SKU.": "Lite finds the minimum selling price and maximum discount for your target margin. Pro flags loss-making or below-target SKUs across up to 50 SKUs.",
+  "Bảng tính Excel; Pro có kịch bản cho từng SKU và nhập thủ công dữ liệu CSV đã nhóm. Không tự đồng bộ phí sàn hay tính thuế. Mẫu tương tác chạy trong trình duyệt và không lưu dữ liệu.": "Excel workbooks; Pro includes scenarios for any SKU and manual import of grouped CSV data. No live fee sync or tax calculation. The interactive demo runs in your browser and stores no data.",
+  "Product Image Batch Kit – Chuẩn bị ảnh sản phẩm hàng loạt": "Product Image Batch Kit – Prepare product images in bulk",
+  "Lite xem trước kích thước và dung lượng ảnh. Pro lưu công thức xử lý cục bộ có thể chỉnh sửa, crop, pad, fit, giới hạn dung lượng và đặt tên theo SKU.": "Lite previews image dimensions and file size. Pro saves editable local recipes, crop, pad, fit, file-size caps and SKU-based naming.",
+  "Ứng dụng portable Windows x64 với GUI và CLI; tệp EXE chưa ký số. Kết quả dung lượng phụ thuộc ảnh đầu vào, không bảo đảm đạt giới hạn hoặc được sàn chấp nhận.": "Portable Windows x64 application with GUI and CLI. EXE files are unsigned. Output size depends on the input image; meeting a limit or marketplace acceptance is not guaranteed.",
+  "Kết quả thực tế với dữ liệu giả lập": "Actual results using synthetic data",
+  "Lite: giá tối thiểu 14.27 và giảm tối đa 42.9% ở mục tiêu 15%.": "Lite: minimum price 14.27 and maximum discount 42.9% at a 15% target.",
+  "Pro: doanh số 480, lợi nhuận đóng góp 111; 1 SKU lỗ, 2 SKU dưới mục tiêu.": "Pro: sales 480, contribution profit 111; 1 loss-making SKU, 2 below target.",
+  "Lite: ảnh mẫu 2400 × 1600, 158.4 KiB thành 1200 × 800, 34.5 KiB.": "Lite: sample image 2400 × 1600, 158.4 KiB to 1200 × 800, 34.5 KiB.",
+  "Pro: ảnh mẫu 2048 × 2048, 115.1 KiB với giới hạn thử nghiệm 300 KiB.": "Pro: sample image 2048 × 2048, 115.1 KiB with a 300 KiB test cap.",
+  "Xem ảnh kết quả": "View result images"
+});
+
+Object.assign(english, {
+  "Product Listing AI Playbook – Soạn nội dung bán hàng từ dữ kiện thật": "Product Listing AI Playbook – Draft listings from real product facts",
+  "Lite: một brief factual, tiêu đề, mô tả, FAQ và kiểm tra khẳng định. Duyệt thủ công, sao chép hoặc xuất TXT.": "Lite: one factual brief, title, description, FAQ and claim audit. Manual review, copy or TXT export.",
+  "Pro: tối đa 100 dòng mỗi phiên, chỉnh thiết lập Etsy, Shopify, Gumroad và General; nhập/xuất brief CSV UTF-8, xuất prompt CSV và trạng thái duyệt thủ công. Không tích hợp AI hoặc model trực tiếp.": "Pro: up to 100 rows per session, editable Etsy, Shopify, Gumroad and General settings; UTF-8 CSV brief import/export, prompt CSV export and human review status. No live AI or model integration.",
+  "Lite: dữ liệu mẫu và các mục cần duyệt trước khi đăng.": "Lite: sample facts and items to review before publishing.",
+  "Pro: bảng mẫu xử lý nhiều brief và trạng thái duyệt.": "Pro: sample table for multiple briefs and review status."
+});
+
+Object.assign(english, {
+  "File Excel tính lợi nhuận và giá bán": "Excel Profit Margin Calculator for Sellers",
+  "Đổi kích thước và tên ảnh hàng loạt trên Windows": "Batch Image Resize and Rename for Windows",
+  "Tạo prompt đăng bán và kiểm tra nội dung": "Product Listing Prompt Builder for Sellers",
+  "Excel tính giá bán tối thiểu, mức giảm tối đa và biên mục tiêu. Pro kiểm tra lãi lỗ tối đa 50 SKU; tải Lite miễn phí.": "Excel calculator for minimum prices, maximum discounts and target margins. Pro reviews profit and loss across up to 50 SKUs; download Lite free.",
+  "Công cụ Windows x64 chạy cục bộ để xem kích thước, đổi tên và xử lý ảnh hàng loạt. Pro hỗ trợ công thức xử lý và đặt tên SKU.": "Local Windows x64 tool to preview dimensions, rename and process images in bulk. Pro adds editable recipes and SKU naming.",
+  "Tạo prompt đăng bán từ dữ kiện thật, kiểm tra khẳng định và xuất TXT. Pro xử lý tối đa 100 brief mỗi phiên bằng CSV; không gọi AI.": "Draft product listing prompts from real facts, audit claims and export TXT. Pro handles up to 100 briefs per session with CSV; no live AI.",
+  "Lite: một bản mô tả dựa trên dữ kiện thật, tiêu đề, mô tả, FAQ và kiểm tra khẳng định. Duyệt thủ công, sao chép hoặc xuất TXT.": "Lite: one factual brief, title, description, FAQ and claim audit. Manual review, copy or TXT export.",
+  "Indie Launch Directory – Tìm nơi giới thiệu sản phẩm": "Indie Launch Directory – Find places to launch",
+  "Danh mục 64 nơi giới thiệu sản phẩm indie": "64 Indie Product Launch Destinations",
+  "Lite miễn phí có 10 điểm đến: 7 đã kiểm tra lại ngày 27/12/2026, 3 là dữ liệu ngày 13–14/12/2026. Pro có 64 điểm đến, gồm 16 đã kiểm tra ngày 27/12 (12 chỉnh sửa, 4 bổ sung) và 48 dữ liệu ngày 13–14/12.": "Free Lite includes 10 destinations: 7 rechecked on 27 Dec 2026, 3 from the 13–14 Dec 2026 snapshot. Pro has 64 destinations, including 16 checked on 27 Dec (12 corrected, 4 added) and 48 from 13–14 Dec.",
+  "Pro: 24 miễn phí, 4 trả phí, 2 có điều kiện và 34 chưa rõ phí. Planner offline lọc theo đối tượng, phí, độ phù hợp, ưu tiên, bằng chứng và trạng thái; nhập/xuất CSV tiến độ. Cần tự kiểm tra lại phí và yêu cầu trước khi gửi. Không bảo đảm gửi thành công, được duyệt hoặc có traffic.": "Pro: 24 free, 4 paid, 2 conditional and 34 unknown fees. Offline planner filters by audience, fee, fit, priority, evidence and status; import/export progress CSV. Recheck fees and requirements before submitting. No submission, acceptance or traffic guarantee.",
+  "Lite miễn phí: 10 điểm đến; Pro 64 điểm đến và bộ lọc offline kèm CSV tiến độ. Dữ liệu ghi rõ ngày kiểm tra, không bảo đảm traffic.": "Free Lite: 10 launch destinations. Pro: 64 destinations and an offline planner with progress CSV. Dated evidence; no traffic guarantee.",
+  "Ảnh planner Lite với 10 điểm đến.": "Lite planner view with 10 destinations.",
+  "Ảnh planner Pro với 64 điểm đến và bộ lọc.": "Pro planner view with 64 destinations and filters.",
+  "Ảnh thực tế của planner": "Actual planner screenshots",
+  "Shop Profit Calculator – Tính giá bán theo biên lợi nhuận": "Shop Profit Calculator – Price products for your target margin"
+});

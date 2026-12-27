@@ -95,7 +95,7 @@ test('English lead form uses English errors and confirmation', () => {
 });
 
 test('verified store buttons retain destinations and pending Lite pages have no external buttons', () => {
-  const gatedSlugs = ['n8n-content-research-pack','digital-download-starter'];
+  const gatedSlugs = ['table-to-csv-extension','freelancer-delivery-os','creator-desk-sfx','reelday-studio','dev-local-utility-kit'];
   for (const locale of ['en', 'vi']) {
     for (const product of products) {
       const html = renderProduct(product, locale);

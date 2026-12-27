@@ -2,12 +2,12 @@
   {
     "slug": "shop-profit-calculator",
     "name": "Shop Profit Calculator",
-    "group": "Sản phẩm đang duyệt",
-    "stage": "Đang xác minh giao Lite và media thao tác",
+    "group": "Sản phẩm có sẵn",
+    "stage": "Đã xác minh gói tải",
     "visibility": "public",
     "utmCampaign": "sku01-shop-profit",
-    "summary": "Tính lợi nhuận sau phí sàn, chi phí, quảng cáo và hoàn tiền trước khi chốt giá bán.",
-    "body": "Mẫu tương tác bên dưới tính ở trình duyệt và không lưu dữ liệu.",
+    "summary": "Lite giúp tìm giá bán tối thiểu và mức giảm tối đa theo biên mục tiêu. Pro giúp phát hiện SKU lỗ hoặc dưới mục tiêu trong tối đa 50 SKU.",
+    "body": "Bảng tính Excel; Pro có kịch bản cho từng SKU và nhập thủ công dữ liệu CSV đã nhóm. Không tự đồng bộ phí sàn hay tính thuế. Mẫu tương tác chạy trong trình duyệt và không lưu dữ liệu.",
     "media": [
       "shop-profit-lite.png"
     ],
@@ -38,7 +38,33 @@
         "url": "https://payhip.com/b/jlFhD",
         "label": "Lite · Tải miễn phí trên Payhip"
       }
-    ]
+    ],
+    "seoTitle": "File Excel tính lợi nhuận và giá bán",
+    "headline": "Shop Profit Calculator – Tính giá bán theo biên lợi nhuận",
+    "demoTitle": "Kết quả thực tế với dữ liệu giả lập",
+    "example": [
+      "Lite: giá tối thiểu 14.27 và giảm tối đa 42.9% ở mục tiêu 15%.",
+      "Pro: doanh số 480, lợi nhuận đóng góp 111; 1 SKU lỗ, 2 SKU dưới mục tiêu."
+    ],
+    "verifiedRelease": true,
+    "showcaseMedia": {
+      "label": "Kết quả thực tế với dữ liệu giả lập",
+      "images": [
+        {
+          "file": "shop-profit-lite-release-110.png",
+          "alt": "Lite: giá tối thiểu 14.27 và giảm tối đa 42.9% ở mục tiêu 15%."
+        },
+        {
+          "file": "shop-profit-pro-guard-110.png",
+          "alt": "Pro: doanh số 480, lợi nhuận đóng góp 111; 1 SKU lỗ, 2 SKU dưới mục tiêu."
+        },
+        {
+          "file": "shop-profit-pro-dashboard-110.png",
+          "alt": "Pro: doanh số 480, lợi nhuận đóng góp 111; 1 SKU lỗ, 2 SKU dưới mục tiêu."
+        }
+      ]
+    },
+    "metaDescription": "Excel tính giá bán tối thiểu, mức giảm tối đa và biên mục tiêu. Pro kiểm tra lãi lỗ tối đa 50 SKU; tải Lite miễn phí."
   },
   {
     "slug": "irregular-income-budget-2027",
@@ -68,11 +94,11 @@
   {
     "slug": "product-listing-ai-playbook",
     "name": "Product Listing AI Playbook",
-    "group": "Sản phẩm đang duyệt",
-    "stage": "Đang xác minh giao Lite và media thao tác",
+    "group": "Sản phẩm có sẵn",
+    "stage": "Đã xác minh gói tải",
     "visibility": "public",
-    "summary": "Biến bản mô tả sản phẩm thành nội dung đăng bán, rồi kiểm tra các khẳng định trước khi đăng.",
-    "body": "Điền thông tin sản phẩm để soạn prompt đăng bán và danh sách khẳng định cần kiểm tra. Bản xem trước dùng mẫu có sẵn, không gọi AI hay gửi dữ liệu.",
+    "summary": "Lite: một bản mô tả dựa trên dữ kiện thật, tiêu đề, mô tả, FAQ và kiểm tra khẳng định. Duyệt thủ công, sao chép hoặc xuất TXT.",
+    "body": "Pro: tối đa 100 dòng mỗi phiên, chỉnh thiết lập Etsy, Shopify, Gumroad và General; nhập/xuất brief CSV UTF-8, xuất prompt CSV và trạng thái duyệt thủ công. Không tích hợp AI hoặc model trực tiếp.",
     "demoTitle": "Mô tả → nội dung → kiểm tra khẳng định",
     "example": [
       "Đầu vào: tệp PDF tĩnh, không chỉnh sửa, 12 trang lập kế hoạch tuần; khổ A4 và US Letter.",
@@ -91,6 +117,10 @@
         "label": "Pro · Mua trên Payhip"
       },
       {
+        "url": "https://whop.com/niche-forgeh/e-commerce-product-listing-ai-prompt-playbook/",
+        "label": "Pro · Mua trên Whop"
+      },
+      {
         "url": "https://hipestudiovn.gumroad.com/l/product-listing-ai-playbook-lite",
         "label": "Lite · Tải miễn phí trên Gumroad"
       },
@@ -102,19 +132,35 @@
         "url": "https://hipe-studio.itch.io/product-listing-ai-playbook-lite-v101",
         "label": "Lite · Tải miễn phí trên itch.io"
       }
-    ]
+    ],
+    "seoTitle": "Tạo prompt đăng bán và kiểm tra nội dung",
+    "headline": "Product Listing AI Playbook – Soạn nội dung bán hàng từ dữ kiện thật",
+    "verifiedRelease": true,
+    "showcaseMedia": {
+      "label": "Kết quả thực tế với dữ liệu giả lập",
+      "images": [
+        {
+          "file": "playbook-lite-release-110.png",
+          "alt": "Lite: dữ liệu mẫu và các mục cần duyệt trước khi đăng."
+        },
+        {
+          "file": "playbook-pro-release-110.png",
+          "alt": "Pro: bảng mẫu xử lý nhiều brief và trạng thái duyệt."
+        }
+      ]
+    },
+    "metaDescription": "Tạo prompt đăng bán từ dữ kiện thật, kiểm tra khẳng định và xuất TXT. Pro xử lý tối đa 100 brief mỗi phiên bằng CSV; không gọi AI."
   },
   {
     "slug": "product-image-batch-kit",
     "name": "Product Image Batch Kit",
-    "group": "Sản phẩm đang duyệt",
-    "stage": "Đang xác minh gói giao và media",
+    "group": "Sản phẩm có sẵn",
+    "stage": "Đã xác minh gói tải",
     "visibility": "public",
     "utmCampaign": "sku03-image-batch",
-    "summary": "Đổi kích thước và tên ảnh hàng loạt; chạy cục bộ trên Windows x64.",
-    "body": "Ứng dụng portable Windows x64 với GUI và CLI; tệp EXE chưa ký số. Bản tải itch.io đã được kiểm thử; gói tải từ nền tảng khác và media đang được xác minh.",
+    "summary": "Lite xem trước kích thước và dung lượng ảnh. Pro lưu công thức xử lý cục bộ có thể chỉnh sửa, crop, pad, fit, giới hạn dung lượng và đặt tên theo SKU.",
+    "body": "Ứng dụng portable Windows x64 với GUI và CLI; tệp EXE chưa ký số. Kết quả dung lượng phụ thuộc ảnh đầu vào, không bảo đảm đạt giới hạn hoặc được sàn chấp nhận.",
     "media": [],
-    "listingOnly": true,
     "storeLinks": [
       {
         "url": "https://hipe-studio.itch.io/product-image-batch-kit-pro",
@@ -123,24 +169,71 @@
       {
         "url": "https://hipe-studio.itch.io/product-image-batch-kit-lite",
         "label": "Lite · Trả tùy ý trên itch.io"
+      },
+      {
+        "url": "https://hipestudiovn.gumroad.com/l/product-image-batch-kit-pro",
+        "label": "Pro · Mua trên Gumroad"
+      },
+      {
+        "url": "https://payhip.com/b/UDgIH",
+        "label": "Pro · Mua trên Payhip"
+      },
+      {
+        "url": "https://hipestudiovn.gumroad.com/l/product-image-batch-kit-lite",
+        "label": "Xem listing Lite trên Gumroad"
+      },
+      {
+        "url": "https://payhip.com/b/2lNZ1",
+        "label": "Lite · Xem listing trên Payhip"
       }
-    ]
+    ],
+    "seoTitle": "Đổi kích thước và tên ảnh hàng loạt trên Windows",
+    "headline": "Product Image Batch Kit – Chuẩn bị ảnh sản phẩm hàng loạt",
+    "demoTitle": "Kết quả thực tế với dữ liệu giả lập",
+    "example": [
+      "Lite: ảnh mẫu 2400 × 1600, 158.4 KiB thành 1200 × 800, 34.5 KiB.",
+      "Pro: ảnh mẫu 2048 × 2048, 115.1 KiB với giới hạn thử nghiệm 300 KiB."
+    ],
+    "verifiedRelease": true,
+    "showcaseMedia": {
+      "label": "Kết quả thực tế với dữ liệu giả lập",
+      "images": [
+        {
+          "file": "image-kit-lite-release-130.png",
+          "alt": "Lite: ảnh mẫu 2400 × 1600, 158.4 KiB thành 1200 × 800, 34.5 KiB."
+        },
+        {
+          "file": "image-kit-pro-release-130.png",
+          "alt": "Pro: ảnh mẫu 2048 × 2048, 115.1 KiB với giới hạn thử nghiệm 300 KiB."
+        }
+      ]
+    },
+    "metaDescription": "Công cụ Windows x64 chạy cục bộ để xem kích thước, đổi tên và xử lý ảnh hàng loạt. Pro hỗ trợ công thức xử lý và đặt tên SKU."
   },
   {
     "slug": "n8n-content-research-pack",
-    "name": "n8n Content Research Pack",
+    "name": "n8n Content & Research Starter Pack",
     "group": "Sản phẩm đang duyệt",
     "stage": "Đang xác minh gói giao và media",
     "visibility": "public",
     "summary": "Thu thập RSS và gom ý tưởng thành bảng nghiên cứu có thể biên tập.",
-    "body": "Bản ghi minh họa, không phải dữ liệu nghiên cứu thực tế. Quy trình đọc nguồn tin, chuẩn hóa tiêu đề và nguồn, sau đó đưa bản tóm tắt vào bảng chờ biên tập.",
-    "demoTitle": "Một bản ghi minh họa",
-    "example": [
-      "RSS · maker.example / “Ba cách chụp sản phẩm số”",
-      "Chủ đề: hình ảnh sản phẩm",
-      "Trạng thái: chờ biên tập"
-    ],
-    "cta": "Xem luồng nghiên cứu"
+    "body": "Ba workflow n8n chưa kích hoạt, nhập được vào n8n và đã kiểm thử bằng mock. Chưa xác minh RSS, Google Sheets hoặc model trực tiếp; không tự đăng bài. Cần thông tin xác thực và có thể phát sinh phí dịch vụ.",
+    "listingOnly": true,
+    "media": [],
+    "storeLinks": [
+      {
+        "url": "https://hipe-studio.itch.io/n8n-content-research-automation-pack",
+        "label": "Mua trên itch.io"
+      },
+      {
+        "url": "https://hipestudiovn.gumroad.com/l/uydfu",
+        "label": "Mua trên Gumroad"
+      },
+      {
+        "url": "https://payhip.com/b/56zlX",
+        "label": "Mua trên Payhip"
+      }
+    ]
   },
   {
     "slug": "freelancer-delivery-os",
@@ -161,11 +254,11 @@
   {
     "slug": "indie-launch-directory",
     "name": "Indie Launch Directory",
-    "group": "Sản phẩm đang duyệt",
-    "stage": "Đang xác minh giao Lite và media thao tác",
+    "group": "Sản phẩm có sẵn",
+    "stage": "Đã xác minh gói tải",
     "visibility": "public",
-    "summary": "Bản Lite có 10 kênh; listing Pro giới thiệu 60 kênh.",
-    "body": "Bản Lite có 10 điểm đến. Bản Pro có 60 điểm đến theo listing riêng; khả năng nhận gói Pro vẫn đang được xác minh. Dữ liệu là snapshot cố định, nên cần kiểm tra phí, điều kiện và đường dẫn trước khi gửi.",
+    "summary": "Lite miễn phí có 10 điểm đến: 7 đã kiểm tra lại ngày 27/12/2026, 3 là dữ liệu ngày 13–14/12/2026. Pro có 64 điểm đến, gồm 16 đã kiểm tra ngày 27/12 (12 chỉnh sửa, 4 bổ sung) và 48 dữ liệu ngày 13–14/12.",
+    "body": "Pro: 24 miễn phí, 4 trả phí, 2 có điều kiện và 34 chưa rõ phí. Planner offline lọc theo đối tượng, phí, độ phù hợp, ưu tiên, bằng chứng và trạng thái; nhập/xuất CSV tiến độ. Cần tự kiểm tra lại phí và yêu cầu trước khi gửi. Không bảo đảm gửi thành công, được duyệt hoặc có traffic.",
     "demoTitle": "Các cột trong bản Lite",
     "example": [
       "name — tên kênh",
@@ -197,7 +290,24 @@
         "url": "https://hipe-studio.itch.io/indie-launch-directory-lite",
         "label": "Lite · Tải miễn phí trên itch.io"
       }
-    ]
+    ],
+    "seoTitle": "Danh mục 64 nơi giới thiệu sản phẩm indie",
+    "headline": "Indie Launch Directory – Tìm nơi giới thiệu sản phẩm",
+    "metaDescription": "Lite miễn phí: 10 điểm đến; Pro 64 điểm đến và bộ lọc offline kèm CSV tiến độ. Dữ liệu ghi rõ ngày kiểm tra, không bảo đảm traffic.",
+    "verifiedRelease": true,
+    "showcaseMedia": {
+      "label": "Ảnh thực tế của planner",
+      "images": [
+        {
+          "file": "indie-lite-release-110.png",
+          "alt": "Ảnh planner Lite với 10 điểm đến."
+        },
+        {
+          "file": "indie-pro-release-110.png",
+          "alt": "Ảnh planner Pro với 64 điểm đến và bộ lọc."
+        }
+      ]
+    }
   },
   {
     "slug": "table-to-csv-extension",
@@ -281,15 +391,19 @@
     "stage": "Đang xác minh gói giao và media",
     "visibility": "public",
     "summary": "Bộ starter kỹ thuật cho luồng giao sản phẩm số bằng Python và SQLite.",
-    "body": "Gói gồm mã nguồn, schema, tài liệu và kiểm thử cục bộ với dữ liệu mô phỏng; yêu cầu Python 3.12 trở lên. Đây không phải dịch vụ đã triển khai; tích hợp thanh toán, email, lưu trữ tệp và giao hàng cho khách chưa được nghiệm thu. Sơ đồ bên dưới chỉ minh họa trạng thái đơn.",
-    "demoTitle": "Đơn mẫu · giả lập",
-    "example": [
-      "Thanh toán hoàn tất",
-      "Đơn xác nhận",
-      "Quyền tải được cấp",
-      "Email hướng dẫn gửi"
-    ],
-    "cta": "Xem luồng giao hàng số"
+    "body": "Bộ starter kỹ thuật Python 3.12+ và SQLite; có mã nguồn, tài liệu và kiểm thử dữ liệu giả lập. Chỉ có điểm nối Checkout kiểm thử; không tích hợp Stripe thật, xác thực, email hoặc giao hàng trực tiếp. Cần tự triển khai.",
+    "listingOnly": true,
+    "media": [],
+    "storeLinks": [
+      {
+        "url": "https://hipe-studio.itch.io/digital-download-starter-kit",
+        "label": "Trả tùy ý trên itch.io"
+      },
+      {
+        "url": "https://payhip.com/b/YGKk6",
+        "label": "Mua trên Payhip"
+      }
+    ]
   },
   {
     "slug": "reelday-studio",
@@ -469,6 +583,24 @@
       {
         "url": "https://payhip.com/b/ULlca",
         "label": "Mua trên Payhip"
+      }
+    ]
+  },
+  {
+    "slug": "n8n-ai-invoice-receipt-extractor",
+    "name": "n8n AI Invoice & Receipt Extractor Starter",
+    "group": "Sản phẩm đang duyệt",
+    "stage": "Đang xác minh gói giao và media",
+    "visibility": "public",
+    "utmCampaign": "n8n-ai-invoice-receipt-extractor",
+    "summary": "Starter n8n trích xuất hóa đơn và biên nhận từ ảnh JPEG/PNG tối đa 5 MB.",
+    "body": "Một workflow JSON chưa kích hoạt, chạy thủ công; nhập thử trong n8n và kiểm thử mock JavaScript. Cần model và Google Sheets riêng; chạy tuần tự để kiểm tra trùng và duyệt thủ công. Chưa xác minh OCR hoặc Google Sheets trực tiếp.",
+    "media": [],
+    "listingOnly": true,
+    "storeLinks": [
+      {
+        "url": "https://hipe-studio.itch.io/n8n-ai-invoice-receipt-extractor-v100",
+        "label": "Mua trên itch.io"
       }
     ]
   }
