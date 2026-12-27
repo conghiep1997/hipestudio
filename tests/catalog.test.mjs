@@ -38,7 +38,9 @@ test('source catalog has twenty records and the public catalog has nineteen revi
   assert.equal(new Set(products.map(({ slug }) => slug)).size, 20);
   assert.equal(publicProducts.length, 19);
   assert.equal(products[0].stage, 'Đã xác minh gói tải');
-  assert.equal(products[1].stage, "Gói tải cửa hàng đã xác minh");
+  assert.equal(products[1].stage, "Phiên bản mới đã lưu tại cửa hàng · chờ xác minh tải lại");
+  assert.equal(products[1].sellerPackageVerifiedVersion, "1.0.1");
+  assert.equal(products[1].sellerPackageListedVersion, "1.0.2");
   const concepts = products.filter(({ group }) => group === 'Concept đang phát triển');
   assert.equal(concepts.length, 2);
   assert.equal(products.find(({ slug }) => slug === 'product-listing-ai-playbook').stage, "Đã xác minh gói tải");
@@ -168,13 +170,10 @@ test('retired versioned artwork is not linked by any page', () => {
 test('new listing-only routes expose qualified storefronts without unapproved media or false demo links', () => {
   const expected = {
     'laser-3d-quote-calculator': ['https://hipe-studio.itch.io/laser-3d-print-quote-calculator','https://hipestudiovn.gumroad.com/l/laser-3d-print-quote-calculator','https://payhip.com/b/wLUso'],
-    'reseller-profit-tax-tracker': ['https://hipe-studio.itch.io/2027-reseller-profit-schedule-c-tax-tracker-v123','https://hipestudiovn.gumroad.com/l/jappep','https://payhip.com/b/vDd9W'],
     'bulk-link-opener-tab-scraper': ['https://hipe-studio.itch.io/bulk-link-opener-tab-scraper-v112','https://payhip.com/b/ULlca'],
     'digital-download-starter': ['https://hipe-studio.itch.io/digital-download-starter-kit','https://payhip.com/b/YGKk6'],
     'n8n-content-research-pack': ['https://hipe-studio.itch.io/n8n-content-research-automation-pack','https://hipestudiovn.gumroad.com/l/uydfu','https://payhip.com/b/56zlX'],
     'n8n-ai-invoice-receipt-extractor': ['https://hipe-studio.itch.io/n8n-ai-invoice-receipt-extractor-v100'],
-    'marketplace-profit-calculator': ['https://hipe-studio.itch.io/marketplace-profit-fee-calculator-v100','https://payhip.com/b/qHWio'],
-    'shopify-net-profit-calculator': ['https://hipe-studio.itch.io/shopify-true-net-profit-mer-calculator-v100','https://payhip.com/b/vuiae'],
   };
   assert.deepEqual(products.filter(p => p.listingOnly).map(p => p.slug).sort(), Object.keys(expected).sort());
   for (const [slug, urls] of Object.entries(expected)) {

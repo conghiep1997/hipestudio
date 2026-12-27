@@ -70,15 +70,11 @@
     "slug": "irregular-income-budget-2027",
     "name": "Irregular Income Budget & Cash-Flow Buffer",
     "group": "Sản phẩm có sẵn",
-    "stage": "Gói tải cửa hàng đã xác minh",
+    "stage": "Phiên bản mới đã lưu tại cửa hàng · chờ xác minh tải lại",
     "visibility": "public",
-    "summary": "Lập ngân sách theo thu nhập thất thường và theo dõi khoản dự phòng an toàn.",
-    "body": "Quy trình xem đi theo đúng thứ tự trong bảng tính: bắt đầu với cấu hình, ghi giao dịch, rồi đọc Dashboard. Số liệu hiển thị là mẫu duyệt; chú ý safe-to-spend và reserve runway. Gói gồm bảng tính Excel, hướng dẫn nhập thủ công vào Google Sheets và PDF điền được. Ảnh quy trình là mẫu duyệt trước đó; chưa có video thao tác. Đã đối chiếu SHA-256 khi tải từ tài khoản người bán; chưa kiểm thử giao tệp sau khi khách mua.",
-    "media": [
-      "budget-start-here.png",
-      "budget-transactions.png",
-      "budget-dashboard.png"
-    ],
+    "summary": "Ghi thu nhập thất thường, số tiền đã nhận và các cam kết chưa trả đến ngày đã chọn để lập kế hoạch.",
+    "body": "Gói gồm bảng tính Excel, hướng dẫn nhập thủ công vào Google Sheets và PDF điền được. Sheets có thể khác biểu đồ và định dạng tiền tệ có điều kiện. Không kết nối ngân hàng, không bảo đảm tài chính hay thuế; đây là ước tính theo ngày, không phải số dư ngân hàng. Phiên bản mới đã lưu tại các cửa hàng; chưa đối chiếu SHA-256 bản tải lại của tất cả cửa hàng. Chưa kiểm thử giao tệp sau khi khách mua.",
+    "media": [],
     "cta": "Xem quy trình lập ngân sách",
     "storeLinks": [
       {
@@ -91,7 +87,22 @@
       }
     ],
     "sellerPackageVerifiedVersion": "1.0.1",
-    "sellerPackageVerification": "owner-download-sha256"
+    "sellerPackageVerification": "owner-download-sha256",
+    "marketingCover": true,
+    "showcaseMedia": {
+      "label": "Ảnh bìa tiếp thị · ví dụ giả lập",
+      "images": [
+        {
+          "file": "irregular-budget-cover-102.png",
+          "alt": "Ảnh bìa tiếp thị trích kết quả thực từ mẫu USD giả lập ngày 28/02/2027: $925 tiền ghi nhận, $600 cam kết chưa trả, $325 còn lại, $250 dự phòng riêng và $500 trích tùy chọn. Không phải ảnh giao diện đầy đủ."
+        }
+      ]
+    },
+    "sellerPackageListedVersion": "1.0.2",
+    "sellerPackageCandidateSha256": "13051584e43953bd9224e831c240c8e124b59e95d099bd8f8a5722dea44a021d",
+    "sellerPackageListedVerification": "seller-listing-saved-redownload-incomplete",
+    "sellerPackageRedownloadVerifiedStorefronts": [],
+    "purchaseRequirement": "Excel hoặc nhập thủ công vào Sheets · ước tính theo ngày, không phải số dư ngân hàng hay bảo đảm tài chính."
   },
   {
     "slug": "product-listing-ai-playbook",
@@ -476,13 +487,12 @@
     "slug": "reseller-profit-tax-tracker",
     "name": "Reseller Profit & Inventory Tracker",
     "group": "Sản phẩm có sẵn",
-    "stage": "Gói tải cửa hàng đã xác minh · chưa có demo thao tác",
+    "stage": "Phiên bản mới đã lưu tại cửa hàng · chờ xác minh tải lại",
     "visibility": "public",
     "utmCampaign": "reseller-profit-tax-tracker",
-    "summary": "Theo dõi tồn kho, chi phí và lợi nhuận bán lại.",
-    "body": "Theo dõi giá vốn, phí và lợi nhuận bán lại ở trình duyệt, chạy offline. Không tự tính thuế. Đã đối chiếu SHA-256 khi tải từ tài khoản người bán; chưa kiểm thử giao tệp sau khi khách mua.",
+    "summary": "Nhập lô hàng, đơn nhiều SKU, phí và chi phí năm bằng biểu mẫu offline; theo dõi tồn kho và lợi nhuận.",
+    "body": "Sổ USD cục bộ trong trình duyệt, lưu và nhập JSON thủ công; giữ CLI Python. Ví dụ giả lập: nhận $55, lợi nhuận ước tính $21.20; thêm $3 phí, còn $18.20. Không nhập CSV, đồng bộ cửa hàng hay khai thuế. Phiên bản mới đã lưu tại các cửa hàng; chưa đối chiếu SHA-256 bản tải lại của tất cả cửa hàng. Chưa kiểm thử giao tệp sau khi khách mua.",
     "media": [],
-    "listingOnly": true,
     "storeLinks": [
       {
         "url": "https://hipe-studio.itch.io/2027-reseller-profit-schedule-c-tax-tracker-v123",
@@ -498,7 +508,24 @@
       }
     ],
     "sellerPackageVerifiedVersion": "1.2.5",
-    "sellerPackageVerification": "owner-download-sha256"
+    "sellerPackageVerification": "owner-download-sha256",
+    "marketingCover": true,
+    "showcaseMedia": {
+      "label": "Ảnh bìa tiếp thị · ví dụ giả lập",
+      "images": [
+        {
+          "file": "reseller-inventory-cover-130.png",
+          "alt": "Ảnh bìa tiếp thị trích biểu mẫu và kết quả thực với dữ liệu USD giả lập: $55 nhận, lợi nhuận $21.20; phí tăng $3 còn $18.20. Không phải ảnh giao diện đầy đủ."
+        }
+      ]
+    },
+    "sellerPackageListedVersion": "1.3.0",
+    "sellerPackageCandidateSha256": "4afeb81acc0e4fcb1e1a15ad63aea720d8ab5eeb4c166352a419933c89d866fa",
+    "sellerPackageListedVerification": "seller-listing-saved-redownload-incomplete",
+    "sellerPackageRedownloadVerifiedStorefronts": [
+      "https://payhip.com/b/vDd9W"
+    ],
+    "purchaseRequirement": "Trình duyệt offline · chỉ USD · lưu JSON · không đồng bộ cửa hàng hay khai thuế."
   },
   {
     "slug": "home-bakery-costing-tracker",
@@ -565,13 +592,12 @@
     "slug": "marketplace-profit-calculator",
     "name": "Marketplace Profit Calculator",
     "group": "Sản phẩm có sẵn",
-    "stage": "Gói tải cửa hàng đã xác minh · chưa có demo thao tác",
+    "stage": "Phiên bản mới đã lưu tại cửa hàng · chờ xác minh tải lại",
     "visibility": "public",
     "utmCampaign": "marketplace-profit-calculator",
-    "summary": "Tính lợi nhuận và phí marketplace từ dữ liệu JSON.",
-    "body": "Python 3.10 trở lên; chạy dòng lệnh, không có GUI hay kết nối trực tiếp nền tảng. Phí chỉ minh họa, không tính thuế. Đã đối chiếu SHA-256 khi tải từ tài khoản người bán; chưa kiểm thử giao tệp sau khi khách mua.",
+    "summary": "Nhập doanh số, chi phí và giả định phí; tính lợi nhuận đóng góp, biên và hòa vốn bằng biểu mẫu cục bộ.",
+    "body": "Python 3.10 trở lên có Tk để dùng GUI offline; giữ CLI hiện có. Một loại tiền tệ và một kỳ; mở/lưu JSON và xuất kết quả JSON/CSV cục bộ. Mẫu phí TikTok Shop, Shopee, Etsy có thể sửa, chỉ minh họa, không phải phí hiện hành. Ví dụ giả lập: lợi nhuận đóng góp 451.00, biên 45.1%. Không kết nối API, đối soát hay tính thuế. Phiên bản mới đã lưu tại các cửa hàng; chưa đối chiếu SHA-256 bản tải lại của tất cả cửa hàng. Chưa kiểm thử giao tệp sau khi khách mua.",
     "media": [],
-    "listingOnly": true,
     "storeLinks": [
       {
         "url": "https://hipe-studio.itch.io/marketplace-profit-fee-calculator-v100",
@@ -583,19 +609,33 @@
       }
     ],
     "sellerPackageVerifiedVersion": "1.1.4",
-    "sellerPackageVerification": "owner-download-sha256"
+    "sellerPackageVerification": "owner-download-sha256",
+    "marketingCover": true,
+    "showcaseMedia": {
+      "label": "Ảnh bìa tiếp thị · ví dụ giả lập",
+      "images": [
+        {
+          "file": "marketplace-profit-cover-120.png",
+          "alt": "Ảnh bìa tiếp thị trích giao diện Tk thực với dữ liệu giả lập: lợi nhuận đóng góp 451.00, biên 45.1%, hòa vốn 2 đơn vị. Không phải ảnh giao diện đầy đủ."
+        }
+      ]
+    },
+    "sellerPackageListedVersion": "1.2.0",
+    "sellerPackageCandidateSha256": "3d5da63a695adcbac83b73ed66f8882982382f854a0b0a55967624de2bc331ad",
+    "sellerPackageListedVerification": "seller-listing-saved-redownload-incomplete",
+    "sellerPackageRedownloadVerifiedStorefronts": [],
+    "purchaseRequirement": "GUI offline cần Python 3.10+ có Tk · phí minh họa · không API trực tiếp hay tính thuế."
   },
   {
     "slug": "shopify-net-profit-calculator",
     "name": "Shopify Net Profit Calculator",
     "group": "Sản phẩm có sẵn",
-    "stage": "Gói tải cửa hàng đã xác minh · chưa có demo thao tác",
+    "stage": "Phiên bản mới đã lưu tại cửa hàng · chờ xác minh tải lại",
     "visibility": "public",
     "utmCampaign": "shopify-net-profit-calculator",
-    "summary": "Tính lợi nhuận ròng, MER và ROAS từ dữ liệu JSON.",
-    "body": "Python 3.10 trở lên; chạy dòng lệnh, không có GUI hay kết nối trực tiếp nền tảng. Phí chỉ minh họa, không tính thuế. Đã đối chiếu SHA-256 khi tải từ tài khoản người bán; chưa kiểm thử giao tệp sau khi khách mua.",
+    "summary": "So sánh lợi nhuận, biên, MER, ROAS và giới hạn chi quảng cáo mô phỏng giữa dữ liệu cơ sở và kịch bản giả định.",
+    "body": "Python 3.10 trở lên có Tk để dùng GUI offline; giữ CLI hiện có. Mở/lưu JSON và xuất kết quả JSON/CSV cục bộ. Ví dụ giả lập: lợi nhuận cơ sở 2605.00, kịch bản chi phí kết hợp 855.00. Giới hạn chi quảng cáo giả định giữ doanh số và chi phí ngoài quảng cáo cố định, không phải khuyến nghị chi tiêu. Không kết nối cửa hàng, API, tính thuế hay dự báo. Phiên bản mới đã lưu tại các cửa hàng; chưa đối chiếu SHA-256 bản tải lại của tất cả cửa hàng. Chưa kiểm thử giao tệp sau khi khách mua.",
     "media": [],
-    "listingOnly": true,
     "storeLinks": [
       {
         "url": "https://hipe-studio.itch.io/shopify-true-net-profit-mer-calculator-v100",
@@ -607,7 +647,22 @@
       }
     ],
     "sellerPackageVerifiedVersion": "1.1.4",
-    "sellerPackageVerification": "owner-download-sha256"
+    "sellerPackageVerification": "owner-download-sha256",
+    "marketingCover": true,
+    "showcaseMedia": {
+      "label": "Ảnh bìa tiếp thị · ví dụ giả lập",
+      "images": [
+        {
+          "file": "shopify-net-profit-cover-120.png",
+          "alt": "Ảnh bìa tiếp thị trích giao diện Tk thực với dữ liệu giả lập: lợi nhuận cơ sở 2605.00, kịch bản kết hợp 855.00. Không phải ảnh giao diện đầy đủ."
+        }
+      ]
+    },
+    "sellerPackageListedVersion": "1.2.0",
+    "sellerPackageCandidateSha256": "106898bb4eff7c829748c801fb9f3844804dc6b447423ca42acfbdd871f3aeed",
+    "sellerPackageListedVerification": "seller-listing-saved-redownload-incomplete",
+    "sellerPackageRedownloadVerifiedStorefronts": [],
+    "purchaseRequirement": "GUI offline cần Python 3.10+ có Tk · không kết nối cửa hàng · kịch bản không phải dự báo hay khuyến nghị chi tiêu."
   },
   {
     "slug": "bulk-link-opener-tab-scraper",
