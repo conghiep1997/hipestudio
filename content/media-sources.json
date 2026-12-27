@@ -459,5 +459,13 @@
     "sharing": "Public directory examples; no customer data",
     "sha256": "445dd6ff49825e01c4043b84d7bab89271df0b7f933c463f8d4b07f9a4d0584b",
     "publishable": true
+  },
+  {
+    "file": "bakery-costing-cover-130.png",
+    "source": "Hipe Studio v1.3.0 seller marketing cover, verified owner-approved artifact",
+    "basis": "Marketing cover with actual fictional USD calculator output excerpt; not a full interface screenshot",
+    "sharing": "Fictional example only; no customer data",
+    "sha256": "bbb5e17f8a5a982fc99be30f7e10bc3731ced830a31843aba4d87050e8d97df7",
+    "publishable": true
   }
 ]

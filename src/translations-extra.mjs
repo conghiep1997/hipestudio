@@ -3616,3 +3616,79 @@ const tableSnapApprovalTranslations = {
   }
 };
 for (const [locale, messages] of Object.entries(tableSnapApprovalTranslations)) Object.assign(translations[locale], messages);
+
+const bakery130Translations = {
+  "es": {
+    "Tính giá vốn mẻ bánh và giá mục tiêu theo số đặt hoặc toàn bộ số nướng; theo dõi đơn có ngày và danh sách nguyên liệu.": "Calcula el coste del lote y el precio objetivo según los pedidos o todas las unidades horneadas; controla pedidos con fecha y lista de ingredientes.",
+    "Công cụ offline trong trình duyệt, một loại tiền tệ đã chọn, lưu và nhập JSON thủ công. Mẫu USD giả lập: đặt 18, nướng 24, tổng chi phí $22.60; mục tiêu biên 35% cho giá mục tiêu $1.94 mỗi món nếu chỉ bán 18 món đã đặt, hoặc $1.45 mỗi món nếu bán hết 24 món. Không gồm chi phí chung, phí, thuế hay giao hàng; không bảo đảm biên lợi nhuận thực tế.": "Herramienta offline en el navegador, una moneda elegida, guardado e importación manual de JSON. Ejemplo USD ficticio: 18 pedidos, 24 horneados, coste total $22.60; objetivo de margen 35%: $1.94 por unidad si solo se venden las 18 pedidas, o $1.45 solo si se venden las 24. Excluye gastos generales, comisiones, impuestos y entrega; margen real no garantizado.",
+    "Công cụ tính giá vốn và giá bán bánh tại nhà": "Calculadora de costes y precios para repostería casera",
+    "Home Bakery Costing – Báo giá theo số đơn đặt": "Home Bakery Costing – Presupuesta según la cantidad pedida",
+    "Ảnh bìa tiếp thị · ví dụ giả lập": "Portada promocional · ejemplo ficticio",
+    "Xem ảnh bìa và ví dụ": "Ver portada y ejemplo",
+    "Ảnh bìa tiếp thị với kết quả tính thực tế từ dữ liệu USD giả lập: 18 đặt, 24 nướng, chi phí $22.60; $1.94 nếu chỉ bán 18, $1.45 chỉ nếu bán hết 24, mục tiêu 35%. Không phải ảnh giao diện đầy đủ.": "Portada promocional con resultados de cálculo reales usando datos USD ficticios: 18 pedidos, 24 horneados, coste $22.60; $1.94 si solo se venden 18, $1.45 solo si se venden las 24, objetivo 35%. No es una captura completa de interfaz."
+  },
+  "pt": {
+    "Tính giá vốn mẻ bánh và giá mục tiêu theo số đặt hoặc toàn bộ số nướng; theo dõi đơn có ngày và danh sách nguyên liệu.": "Calcule o custo do lote e o preço-alvo pelo pedido ou todas as unidades assadas; acompanhe pedidos com data e lista de ingredientes.",
+    "Công cụ offline trong trình duyệt, một loại tiền tệ đã chọn, lưu và nhập JSON thủ công. Mẫu USD giả lập: đặt 18, nướng 24, tổng chi phí $22.60; mục tiêu biên 35% cho giá mục tiêu $1.94 mỗi món nếu chỉ bán 18 món đã đặt, hoặc $1.45 mỗi món nếu bán hết 24 món. Không gồm chi phí chung, phí, thuế hay giao hàng; không bảo đảm biên lợi nhuận thực tế.": "Ferramenta offline no navegador, uma moeda escolhida, salvar e importar JSON manualmente. Exemplo USD fictício: 18 encomendadas, 24 assadas, custo total $22.60; margem-alvo de 35% resulta em $1.94 por unidade se só 18 forem vendidas, ou $1.45 apenas se todas as 24 forem vendidas. Exclui despesas gerais, taxas, impostos e entrega; margem real não garantida.",
+    "Công cụ tính giá vốn và giá bán bánh tại nhà": "Calculadora de custo e preço para confeitaria caseira",
+    "Home Bakery Costing – Báo giá theo số đơn đặt": "Home Bakery Costing – Defina o preço pela quantidade encomendada",
+    "Ảnh bìa tiếp thị · ví dụ giả lập": "Capa promocional · exemplo fictício",
+    "Xem ảnh bìa và ví dụ": "Ver capa e exemplo",
+    "Ảnh bìa tiếp thị với kết quả tính thực tế từ dữ liệu USD giả lập: 18 đặt, 24 nướng, chi phí $22.60; $1.94 nếu chỉ bán 18, $1.45 chỉ nếu bán hết 24, mục tiêu 35%. Không phải ảnh giao diện đầy đủ.": "Capa promocional com resultados reais de cálculo usando dados USD fictícios: 18 encomendadas, 24 assadas, custo $22.60; $1.94 se só 18 forem vendidas, $1.45 apenas se todas as 24 forem vendidas, meta 35%. Não é uma captura completa da interface."
+  },
+  "fr": {
+    "Tính giá vốn mẻ bánh và giá mục tiêu theo số đặt hoặc toàn bộ số nướng; theo dõi đơn có ngày và danh sách nguyên liệu.": "Calculez le coût du lot et le prix cible selon la quantité commandée ou toute la fournée ; suivez les commandes datées et la liste des ingrédients.",
+    "Công cụ offline trong trình duyệt, một loại tiền tệ đã chọn, lưu và nhập JSON thủ công. Mẫu USD giả lập: đặt 18, nướng 24, tổng chi phí $22.60; mục tiêu biên 35% cho giá mục tiêu $1.94 mỗi món nếu chỉ bán 18 món đã đặt, hoặc $1.45 mỗi món nếu bán hết 24 món. Không gồm chi phí chung, phí, thuế hay giao hàng; không bảo đảm biên lợi nhuận thực tế.": "Outil hors ligne dans le navigateur, une devise choisie, sauvegarde et import JSON manuels. Exemple USD fictif : 18 commandés, 24 cuits, coût total $22.60 ; marge cible 35 % : $1.94 par unité si seules les 18 commandées sont vendues, ou $1.45 uniquement si les 24 sont vendues. Hors frais généraux, commissions, taxes et livraison ; marge réelle non garantie.",
+    "Công cụ tính giá vốn và giá bán bánh tại nhà": "Calculateur de coûts et prix pour pâtisserie maison",
+    "Home Bakery Costing – Báo giá theo số đơn đặt": "Home Bakery Costing – Fixer le prix selon la quantité commandée",
+    "Ảnh bìa tiếp thị · ví dụ giả lập": "Visuel promotionnel · exemple fictif",
+    "Xem ảnh bìa và ví dụ": "Voir le visuel et l’exemple",
+    "Ảnh bìa tiếp thị với kết quả tính thực tế từ dữ liệu USD giả lập: 18 đặt, 24 nướng, chi phí $22.60; $1.94 nếu chỉ bán 18, $1.45 chỉ nếu bán hết 24, mục tiêu 35%. Không phải ảnh giao diện đầy đủ.": "Visuel promotionnel avec résultats réels sur données USD fictives : 18 commandés, 24 cuits, coût $22.60 ; $1.94 si seuls 18 sont vendus, $1.45 uniquement si les 24 sont vendus, objectif 35 %. Ce n’est pas une capture complète de l’interface."
+  },
+  "de": {
+    "Tính giá vốn mẻ bánh và giá mục tiêu theo số đặt hoặc toàn bộ số nướng; theo dõi đơn có ngày và danh sách nguyên liệu.": "Chargenkosten und Zielpreis für die bestellte Menge oder alle gebackenen Stücke berechnen; datierte Bestellungen und Zutaten-Einkaufsliste verfolgen.",
+    "Công cụ offline trong trình duyệt, một loại tiền tệ đã chọn, lưu và nhập JSON thủ công. Mẫu USD giả lập: đặt 18, nướng 24, tổng chi phí $22.60; mục tiêu biên 35% cho giá mục tiêu $1.94 mỗi món nếu chỉ bán 18 món đã đặt, hoặc $1.45 mỗi món nếu bán hết 24 món. Không gồm chi phí chung, phí, thuế hay giao hàng; không bảo đảm biên lợi nhuận thực tế.": "Offline-Browsertool, eine gewählte Währung, JSON manuell speichern und importieren. Fiktives USD-Beispiel: 18 bestellt, 24 gebacken, Kosten $22.60; Zielmarge 35% ergibt $1.94 je Stück, wenn nur die 18 bestellten verkauft werden, oder $1.45 nur wenn alle 24 verkauft werden. Ohne Gemeinkosten, Gebühren, Steuern und Lieferung; tatsächliche Marge nicht garantiert.",
+    "Công cụ tính giá vốn và giá bán bánh tại nhà": "Kalkulator für Kosten und Zielpreise der Heimbäckerei",
+    "Home Bakery Costing – Báo giá theo số đơn đặt": "Home Bakery Costing – Angebote nach Bestellmenge kalkulieren",
+    "Ảnh bìa tiếp thị · ví dụ giả lập": "Marketing-Cover · fiktives Beispiel",
+    "Xem ảnh bìa và ví dụ": "Cover und Beispiel ansehen",
+    "Ảnh bìa tiếp thị với kết quả tính thực tế từ dữ liệu USD giả lập: 18 đặt, 24 nướng, chi phí $22.60; $1.94 nếu chỉ bán 18, $1.45 chỉ nếu bán hết 24, mục tiêu 35%. Không phải ảnh giao diện đầy đủ.": "Marketing-Cover mit tatsächlichen Berechnungsergebnissen aus fiktiven USD-Daten: 18 bestellt, 24 gebacken, Kosten $22.60; $1.94 wenn nur 18 verkauft werden, $1.45 nur wenn alle 24 verkauft werden, Ziel 35%. Kein vollständiger Oberflächen-Screenshot."
+  },
+  "ja": {
+    "Tính giá vốn mẻ bánh và giá mục tiêu theo số đặt hoặc toàn bộ số nướng; theo dõi đơn có ngày và danh sách nguyên liệu.": "注文数または全焼成数に応じたバッチ原価と目標価格を計算。日付付き注文と材料の買い物リストを管理。",
+    "Công cụ offline trong trình duyệt, một loại tiền tệ đã chọn, lưu và nhập JSON thủ công. Mẫu USD giả lập: đặt 18, nướng 24, tổng chi phí $22.60; mục tiêu biên 35% cho giá mục tiêu $1.94 mỗi món nếu chỉ bán 18 món đã đặt, hoặc $1.45 mỗi món nếu bán hết 24 món. Không gồm chi phí chung, phí, thuế hay giao hàng; không bảo đảm biên lợi nhuận thực tế.": "ブラウザーでオフライン動作、選択した1通貨、JSON手動保存・取り込み。架空USD例：18個注文、24個焼成、合計原価$22.60。目標利益率35%の場合、注文分18個のみ販売なら1個$1.94、24個すべて販売する場合のみ$1.45。間接費、手数料、税、配送は含まず、実際の利益率は保証しません。",
+    "Công cụ tính giá vốn và giá bán bánh tại nhà": "家庭製菓の原価・目標価格計算ツール",
+    "Home Bakery Costing – Báo giá theo số đơn đặt": "Home Bakery Costing – 注文数に合わせて価格設定",
+    "Ảnh bìa tiếp thị · ví dụ giả lập": "販促カバー · 架空例",
+    "Xem ảnh bìa và ví dụ": "カバーと例を見る",
+    "Ảnh bìa tiếp thị với kết quả tính thực tế từ dữ liệu USD giả lập: 18 đặt, 24 nướng, chi phí $22.60; $1.94 nếu chỉ bán 18, $1.45 chỉ nếu bán hết 24, mục tiêu 35%. Không phải ảnh giao diện đầy đủ.": "架空USDデータの実計算結果を載せた販促カバー：18個注文、24個焼成、原価$22.60、目標35%。18個のみ販売なら$1.94、24個完売の場合のみ$1.45。画面全体のスクリーンショットではありません。"
+  },
+  "ko": {
+    "Tính giá vốn mẻ bánh và giá mục tiêu theo số đặt hoặc toàn bộ số nướng; theo dõi đơn có ngày và danh sách nguyên liệu.": "주문 수량 또는 전체 구운 수량에 따른 배치 원가와 목표 가격을 계산하고 날짜별 주문 및 재료 목록을 관리합니다.",
+    "Công cụ offline trong trình duyệt, một loại tiền tệ đã chọn, lưu và nhập JSON thủ công. Mẫu USD giả lập: đặt 18, nướng 24, tổng chi phí $22.60; mục tiêu biên 35% cho giá mục tiêu $1.94 mỗi món nếu chỉ bán 18 món đã đặt, hoặc $1.45 mỗi món nếu bán hết 24 món. Không gồm chi phí chung, phí, thuế hay giao hàng; không bảo đảm biên lợi nhuận thực tế.": "오프라인 브라우저 도구, 선택 통화 1개, JSON 수동 저장 및 가져오기. 가상 USD 예시: 18개 주문, 24개 굽기, 총 비용 $22.60. 목표 마진 35%에서 주문한 18개만 판매되면 개당 $1.94, 24개 모두 판매될 때만 $1.45. 간접비, 수수료, 세금, 배송비 제외. 실제 마진 보장 없음.",
+    "Công cụ tính giá vốn và giá bán bánh tại nhà": "홈 베이커리 원가 및 목표 가격 계산기",
+    "Home Bakery Costing – Báo giá theo số đơn đặt": "Home Bakery Costing – 주문 수량에 맞는 가격 계산",
+    "Ảnh bìa tiếp thị · ví dụ giả lập": "마케팅 표지 · 가상 예시",
+    "Xem ảnh bìa và ví dụ": "표지 및 예시 보기",
+    "Ảnh bìa tiếp thị với kết quả tính thực tế từ dữ liệu USD giả lập: 18 đặt, 24 nướng, chi phí $22.60; $1.94 nếu chỉ bán 18, $1.45 chỉ nếu bán hết 24, mục tiêu 35%. Không phải ảnh giao diện đầy đủ.": "가상 USD 데이터의 실제 계산 결과가 포함된 마케팅 표지: 18개 주문, 24개 굽기, 비용 $22.60, 목표 35%. 18개만 판매 시 $1.94, 24개 모두 판매 시에만 $1.45. 전체 인터페이스 스크린샷이 아닙니다."
+  },
+  "zh-CN": {
+    "Tính giá vốn mẻ bánh và giá mục tiêu theo số đặt hoặc toàn bộ số nướng; theo dõi đơn có ngày và danh sách nguyên liệu.": "按订购数量或全部烘焙数量计算批次成本和目标价格；跟踪带日期的订单和原料采购清单。",
+    "Công cụ offline trong trình duyệt, một loại tiền tệ đã chọn, lưu và nhập JSON thủ công. Mẫu USD giả lập: đặt 18, nướng 24, tổng chi phí $22.60; mục tiêu biên 35% cho giá mục tiêu $1.94 mỗi món nếu chỉ bán 18 món đã đặt, hoặc $1.45 mỗi món nếu bán hết 24 món. Không gồm chi phí chung, phí, thuế hay giao hàng; không bảo đảm biên lợi nhuận thực tế.": "离线浏览器工具，单一自选货币，手动保存和导入 JSON。虚构美元样例：订购 18 份、实际烘焙 24 份、总成本 $22.60；目标利润率 35%，仅售出已订购的 18 份时目标单价 $1.94，只有全部 24 份售出时才为 $1.45。不含间接费用、平台费、税和配送费，不保证实际利润率。",
+    "Công cụ tính giá vốn và giá bán bánh tại nhà": "家庭烘焙成本与目标售价计算器",
+    "Home Bakery Costing – Báo giá theo số đơn đặt": "Home Bakery Costing – 按订购数量报价",
+    "Ảnh bìa tiếp thị · ví dụ giả lập": "营销封面 · 虚构样例",
+    "Xem ảnh bìa và ví dụ": "查看封面和样例",
+    "Ảnh bìa tiếp thị với kết quả tính thực tế từ dữ liệu USD giả lập: 18 đặt, 24 nướng, chi phí $22.60; $1.94 nếu chỉ bán 18, $1.45 chỉ nếu bán hết 24, mục tiêu 35%. Không phải ảnh giao diện đầy đủ.": "营销封面展示虚构美元数据的实际计算结果：订购 18 份、烘焙 24 份、成本 $22.60、目标 35%。仅售出 18 份时为 $1.94，仅全部 24 份售出时为 $1.45。并非完整界面截图。"
+  },
+  "hi": {
+    "Tính giá vốn mẻ bánh và giá mục tiêu theo số đặt hoặc toàn bộ số nướng; theo dõi đơn có ngày và danh sách nguyên liệu.": "ऑर्डर की गई या कुल बेक की गई मात्रा के लिए बैच लागत और लक्ष्य मूल्य निकालें; तारीख वाले ऑर्डर और सामग्री सूची ट्रैक करें।",
+    "Công cụ offline trong trình duyệt, một loại tiền tệ đã chọn, lưu và nhập JSON thủ công. Mẫu USD giả lập: đặt 18, nướng 24, tổng chi phí $22.60; mục tiêu biên 35% cho giá mục tiêu $1.94 mỗi món nếu chỉ bán 18 món đã đặt, hoặc $1.45 mỗi món nếu bán hết 24 món. Không gồm chi phí chung, phí, thuế hay giao hàng; không bảo đảm biên lợi nhuận thực tế.": "ऑफलाइन ब्राउज़र टूल, एक चुनी हुई मुद्रा, मैन्युअल JSON सेव और आयात। काल्पनिक USD उदाहरण: 18 ऑर्डर, 24 बेक, कुल लागत $22.60; 35% लक्ष्य मार्जिन पर केवल 18 ऑर्डर वाली इकाइयाँ बिकें तो प्रति इकाई $1.94, या केवल सभी 24 बिकें तो $1.45। ओवरहेड, शुल्क, कर और डिलीवरी शामिल नहीं; वास्तविक मार्जिन की गारंटी नहीं।",
+    "Công cụ tính giá vốn và giá bán bánh tại nhà": "होम बेकरी लागत और लक्ष्य मूल्य कैलकुलेटर",
+    "Home Bakery Costing – Báo giá theo số đơn đặt": "Home Bakery Costing – ऑर्डर मात्रा के अनुसार कोट बनाएं",
+    "Ảnh bìa tiếp thị · ví dụ giả lập": "मार्केटिंग कवर · काल्पनिक उदाहरण",
+    "Xem ảnh bìa và ví dụ": "कवर और उदाहरण देखें",
+    "Ảnh bìa tiếp thị với kết quả tính thực tế từ dữ liệu USD giả lập: 18 đặt, 24 nướng, chi phí $22.60; $1.94 nếu chỉ bán 18, $1.45 chỉ nếu bán hết 24, mục tiêu 35%. Không phải ảnh giao diện đầy đủ.": "काल्पनिक USD डेटा के वास्तविक गणना परिणाम वाला मार्केटिंग कवर: 18 ऑर्डर, 24 बेक, लागत $22.60, लक्ष्य 35%। केवल 18 बिकें तो $1.94, केवल सभी 24 बिकें तो $1.45। पूर्ण इंटरफ़ेस स्क्रीनशॉट नहीं।"
+  }
+};
+for (const [locale, messages] of Object.entries(bakery130Translations)) Object.assign(translations[locale], messages);

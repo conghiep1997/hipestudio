@@ -436,3 +436,13 @@ Object.assign(english, {
   "Gói tải cửa hàng đã xác minh · chờ phê duyệt website": "Seller package verified · website approval pending",
   "Gói tải cửa hàng đã được đối chiếu; nút mua trên website đang chờ phê duyệt triển khai.": "The seller download has been matched; the website purchase button awaits deployment approval."
 });
+
+Object.assign(english, {
+  "Tính giá vốn mẻ bánh và giá mục tiêu theo số đặt hoặc toàn bộ số nướng; theo dõi đơn có ngày và danh sách nguyên liệu.": "Calculate batch cost and target price for the ordered quantity or all baked units; track dated orders and the ingredient shopping list.",
+  "Công cụ offline trong trình duyệt, một loại tiền tệ đã chọn, lưu và nhập JSON thủ công. Mẫu USD giả lập: đặt 18, nướng 24, tổng chi phí $22.60; mục tiêu biên 35% cho giá mục tiêu $1.94 mỗi món nếu chỉ bán 18 món đã đặt, hoặc $1.45 mỗi món nếu bán hết 24 món. Không gồm chi phí chung, phí, thuế hay giao hàng; không bảo đảm biên lợi nhuận thực tế.": "Offline browser tool, one chosen currency, manual JSON save and import. Fictional USD example: 18 ordered, 24 baked, total costs $22.60; a 35% target margin gives a target price of $1.94 per unit if only the 18 ordered units sell, or $1.45 only if all 24 units sell. Excludes overhead, fees, taxes and delivery; actual margin is not guaranteed.",
+  "Công cụ tính giá vốn và giá bán bánh tại nhà": "Home Bakery Costing and Target Price Calculator",
+  "Home Bakery Costing – Báo giá theo số đơn đặt": "Home Bakery Costing – Quote for the ordered quantity",
+  "Ảnh bìa tiếp thị · ví dụ giả lập": "Marketing cover · fictional example",
+  "Xem ảnh bìa và ví dụ": "View cover and example",
+  "Ảnh bìa tiếp thị với kết quả tính thực tế từ dữ liệu USD giả lập: 18 đặt, 24 nướng, chi phí $22.60; $1.94 nếu chỉ bán 18, $1.45 chỉ nếu bán hết 24, mục tiêu 35%. Không phải ảnh giao diện đầy đủ.": "Marketing cover with actual calculation results using fictional USD data: 18 ordered, 24 baked, $22.60 cost; $1.94 if only 18 sell, $1.45 only if all 24 sell, at a 35% target. Not a full interface screenshot."
+});

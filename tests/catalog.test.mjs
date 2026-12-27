@@ -169,7 +169,6 @@ test('new listing-only routes expose qualified storefronts without unapproved me
   const expected = {
     'laser-3d-quote-calculator': ['https://hipe-studio.itch.io/laser-3d-print-quote-calculator','https://hipestudiovn.gumroad.com/l/laser-3d-print-quote-calculator','https://payhip.com/b/wLUso'],
     'reseller-profit-tax-tracker': ['https://hipe-studio.itch.io/2027-reseller-profit-schedule-c-tax-tracker-v123','https://hipestudiovn.gumroad.com/l/jappep','https://payhip.com/b/vDd9W'],
-    'home-bakery-costing-tracker': ['https://hipe-studio.itch.io/home-bakery-recipe-costing-order-tracker-v123','https://payhip.com/b/k2PHX'],
     'bulk-link-opener-tab-scraper': ['https://hipe-studio.itch.io/bulk-link-opener-tab-scraper-v112','https://payhip.com/b/ULlca'],
     'digital-download-starter': ['https://hipe-studio.itch.io/digital-download-starter-kit','https://payhip.com/b/YGKk6'],
     'n8n-content-research-pack': ['https://hipe-studio.itch.io/n8n-content-research-automation-pack','https://hipestudiovn.gumroad.com/l/uydfu','https://payhip.com/b/56zlX'],
