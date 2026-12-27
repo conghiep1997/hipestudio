@@ -3364,3 +3364,255 @@ const sellerVerifiedTranslations = {
   }
 };
 for (const [locale, messages] of Object.entries(sellerVerifiedTranslations)) Object.assign(translations[locale], messages);
+
+const firstSaleTranslations = {
+  "es": {
+    "Tính giá bán đúng mục tiêu. Chuẩn bị ảnh nhanh.": "Fija precios según tu margen. Prepara imágenes más rápido.",
+    "Công cụ tải về cho shop nhỏ và người bán độc lập. Thử bản Lite trước, rồi chọn Pro khi cần xử lý nhiều dữ liệu.": "Herramientas descargables para pequeñas tiendas y vendedores independientes. Prueba Lite y elige Pro cuando necesites más datos.",
+    "Thử Shop Profit Lite miễn phí": "Prueba Shop Profit Lite gratis",
+    "Xem Image Batch Kit": "Explora Image Batch Kit",
+    "Giá bán tối thiểu": "precio mínimo de venta",
+    "Mục tiêu 15% · giảm tối đa 42.9%": "objetivo 15% · descuento máximo 42.9%",
+    "Bảng Excel Lite thực tế, dữ liệu mẫu USD với mục tiêu biên 15%.": "Libro Excel Lite real, datos de ejemplo USD con margen objetivo del 15%.",
+    "Chọn bản tải": "Elige tu descarga",
+    "Các cửa hàng khác": "Otras tiendas",
+    "Bằng chứng từ bản Lite": "Evidencia de la edición Lite",
+    "Excel · tự nhập dữ liệu phí và chi phí; không tự tính thuế.": "Excel · introduce tus comisiones y costes; sin cálculo automático de impuestos.",
+    "Windows x64 · tệp EXE chưa ký số; không bảo đảm đạt giới hạn dung lượng.": "Windows x64 · EXE sin firma; no se garantizan límites de tamaño.",
+    "Không gọi AI trực tiếp · cần tự duyệt nội dung.": "Sin IA en directo · revisa el contenido manualmente.",
+    "Dữ liệu có ngày kiểm tra · không bảo đảm được duyệt hoặc có traffic.": "Datos fechados · sin garantía de aceptación ni tráfico.",
+    "Công cụ cho shop nhỏ và người bán online": "Herramientas para pequeñas tiendas y vendedores online",
+    "Tính biên lợi nhuận, chuẩn bị ảnh sản phẩm và tạo prompt đăng bán bằng công cụ tải về. Thử Lite trước khi chọn Pro.": "Calcula márgenes, prepara imágenes y crea prompts de producto con herramientas descargables. Prueba Lite antes de elegir Pro."
+  },
+  "pt": {
+    "Tính giá bán đúng mục tiêu. Chuẩn bị ảnh nhanh.": "Defina preços pela margem-alvo. Prepare imagens mais rápido.",
+    "Công cụ tải về cho shop nhỏ và người bán độc lập. Thử bản Lite trước, rồi chọn Pro khi cần xử lý nhiều dữ liệu.": "Ferramentas para download para pequenas lojas e vendedores independentes. Experimente Lite e escolha Pro quando precisar de mais dados.",
+    "Thử Shop Profit Lite miễn phí": "Experimente Shop Profit Lite grátis",
+    "Xem Image Batch Kit": "Explore Image Batch Kit",
+    "Giá bán tối thiểu": "preço mínimo de venda",
+    "Mục tiêu 15% · giảm tối đa 42.9%": "meta 15% · desconto máximo 42.9%",
+    "Bảng Excel Lite thực tế, dữ liệu mẫu USD với mục tiêu biên 15%.": "Planilha Excel Lite real, dados de exemplo em USD com margem-alvo de 15%.",
+    "Chọn bản tải": "Escolha seu download",
+    "Các cửa hàng khác": "Outras lojas",
+    "Bằng chứng từ bản Lite": "Evidência da versão Lite",
+    "Excel · tự nhập dữ liệu phí và chi phí; không tự tính thuế.": "Excel · insira taxas e custos; sem cálculo automático de impostos.",
+    "Windows x64 · tệp EXE chưa ký số; không bảo đảm đạt giới hạn dung lượng.": "Windows x64 · EXE sem assinatura; sem garantia de limite de tamanho.",
+    "Không gọi AI trực tiếp · cần tự duyệt nội dung.": "Sem chamadas de IA ao vivo · revise o conteúdo.",
+    "Dữ liệu có ngày kiểm tra · không bảo đảm được duyệt hoặc có traffic.": "Dados datados · sem garantia de aprovação ou tráfego.",
+    "Công cụ cho shop nhỏ và người bán online": "Ferramentas para pequenas lojas e vendedores online",
+    "Tính biên lợi nhuận, chuẩn bị ảnh sản phẩm và tạo prompt đăng bán bằng công cụ tải về. Thử Lite trước khi chọn Pro.": "Calcule margens, prepare imagens e crie prompts de anúncios com ferramentas para download. Experimente Lite antes de Pro."
+  },
+  "fr": {
+    "Tính giá bán đúng mục tiêu. Chuẩn bị ảnh nhanh.": "Fixez le prix selon votre marge. Préparez vos images plus vite.",
+    "Công cụ tải về cho shop nhỏ và người bán độc lập. Thử bản Lite trước, rồi chọn Pro khi cần xử lý nhiều dữ liệu.": "Outils téléchargeables pour petites boutiques et vendeurs indépendants. Essayez Lite, puis choisissez Pro pour traiter plus de données.",
+    "Thử Shop Profit Lite miễn phí": "Essayer Shop Profit Lite gratuitement",
+    "Xem Image Batch Kit": "Découvrir Image Batch Kit",
+    "Giá bán tối thiểu": "prix de vente minimum",
+    "Mục tiêu 15% · giảm tối đa 42.9%": "objectif 15 % · remise maximale 42,9 %",
+    "Bảng Excel Lite thực tế, dữ liệu mẫu USD với mục tiêu biên 15%.": "Classeur Excel Lite réel, données fictives en USD avec marge cible de 15 %.",
+    "Chọn bản tải": "Choisir votre téléchargement",
+    "Các cửa hàng khác": "Autres boutiques",
+    "Bằng chứng từ bản Lite": "Preuve de la version Lite",
+    "Excel · tự nhập dữ liệu phí và chi phí; không tự tính thuế.": "Excel · saisissez frais et coûts ; pas de calcul fiscal automatique.",
+    "Windows x64 · tệp EXE chưa ký số; không bảo đảm đạt giới hạn dung lượng.": "Windows x64 · EXE non signé ; limites de taille non garanties.",
+    "Không gọi AI trực tiếp · cần tự duyệt nội dung.": "Pas d’appel IA en direct · relisez le contenu vous-même.",
+    "Dữ liệu có ngày kiểm tra · không bảo đảm được duyệt hoặc có traffic.": "Données datées · aucune acceptation ni trafic garanti.",
+    "Công cụ cho shop nhỏ và người bán online": "Outils pour petites boutiques et vendeurs en ligne",
+    "Tính biên lợi nhuận, chuẩn bị ảnh sản phẩm và tạo prompt đăng bán bằng công cụ tải về. Thử Lite trước khi chọn Pro.": "Calculez les marges, préparez les images produit et créez des prompts avec des outils téléchargeables. Essayez Lite avant Pro."
+  },
+  "de": {
+    "Tính giá bán đúng mục tiêu. Chuẩn bị ảnh nhanh.": "Preise zur Zielmarge kalkulieren. Bilder schneller vorbereiten.",
+    "Công cụ tải về cho shop nhỏ và người bán độc lập. Thử bản Lite trước, rồi chọn Pro khi cần xử lý nhiều dữ liệu.": "Download-Tools für kleine Shops und unabhängige Verkäufer. Lite ausprobieren, bei mehr Daten Pro wählen.",
+    "Thử Shop Profit Lite miễn phí": "Shop Profit Lite kostenlos testen",
+    "Xem Image Batch Kit": "Image Batch Kit ansehen",
+    "Giá bán tối thiểu": "Mindestverkaufspreis",
+    "Mục tiêu 15% · giảm tối đa 42.9%": "15% Ziel · maximaler Rabatt 42,9%",
+    "Bảng Excel Lite thực tế, dữ liệu mẫu USD với mục tiêu biên 15%.": "Tatsächliche Lite-Excel-Datei, USD-Beispieldaten mit 15% Zielmarge.",
+    "Chọn bản tải": "Download auswählen",
+    "Các cửa hàng khác": "Weitere Shops",
+    "Bằng chứng từ bản Lite": "Beispiel aus der Lite-Version",
+    "Excel · tự nhập dữ liệu phí và chi phí; không tự tính thuế.": "Excel · Gebühren und Kosten selbst eingeben; keine automatische Steuerberechnung.",
+    "Windows x64 · tệp EXE chưa ký số; không bảo đảm đạt giới hạn dung lượng.": "Windows x64 · EXE ohne Signatur; Größenlimits nicht garantiert.",
+    "Không gọi AI trực tiếp · cần tự duyệt nội dung.": "Keine Live-KI-Aufrufe · Inhalte selbst prüfen.",
+    "Dữ liệu có ngày kiểm tra · không bảo đảm được duyệt hoặc có traffic.": "Datierte Belege · keine Annahme- oder Traffic-Garantie.",
+    "Công cụ cho shop nhỏ và người bán online": "Tools für kleine Shops und Online-Verkäufer",
+    "Tính biên lợi nhuận, chuẩn bị ảnh sản phẩm và tạo prompt đăng bán bằng công cụ tải về. Thử Lite trước khi chọn Pro.": "Gewinnmargen berechnen, Produktbilder vorbereiten und Angebots-Prompts erstellen. Lite vor Pro ausprobieren."
+  },
+  "ja": {
+    "Tính giá bán đúng mục tiêu. Chuẩn bị ảnh nhanh.": "目標利益率に合わせて価格設定。商品画像の準備を効率化。",
+    "Công cụ tải về cho shop nhỏ và người bán độc lập. Thử bản Lite trước, rồi chọn Pro khi cần xử lý nhiều dữ liệu.": "小規模ショップや個人販売者向けダウンロードツール。まずLiteを試し、データが増えたらProへ。",
+    "Thử Shop Profit Lite miễn phí": "Shop Profit Liteを無料で試す",
+    "Xem Image Batch Kit": "Image Batch Kitを見る",
+    "Giá bán tối thiểu": "最低販売価格",
+    "Mục tiêu 15% · giảm tối đa 42.9%": "目標15%・最大割引42.9%",
+    "Bảng Excel Lite thực tế, dữ liệu mẫu USD với mục tiêu biên 15%.": "実際のLite Excelブック、USDサンプルデータ、目標利益率15%。",
+    "Chọn bản tải": "ダウンロードを選ぶ",
+    "Các cửa hàng khác": "他のストア",
+    "Bằng chứng từ bản Lite": "Lite版の実例",
+    "Excel · tự nhập dữ liệu phí và chi phí; không tự tính thuế.": "Excel・手数料と費用は手入力、税の自動計算なし。",
+    "Windows x64 · tệp EXE chưa ký số; không bảo đảm đạt giới hạn dung lượng.": "Windows x64・EXEは署名なし。容量上限達成の保証なし。",
+    "Không gọi AI trực tiếp · cần tự duyệt nội dung.": "AI直接呼び出しなし・内容は手動レビュー。",
+    "Dữ liệu có ngày kiểm tra · không bảo đảm được duyệt hoặc có traffic.": "確認日あり・承認や流入の保証なし。",
+    "Công cụ cho shop nhỏ và người bán online": "小規模ショップとオンライン販売者向けツール",
+    "Tính biên lợi nhuận, chuẩn bị ảnh sản phẩm và tạo prompt đăng bán bằng công cụ tải về. Thử Lite trước khi chọn Pro.": "利益率計算、商品画像準備、出品プロンプト作成のダウンロードツール。Proの前にLiteを試す。"
+  },
+  "ko": {
+    "Tính giá bán đúng mục tiêu. Chuẩn bị ảnh nhanh.": "목표 마진에 맞춰 가격을 계산하고 이미지를 빠르게 준비하세요.",
+    "Công cụ tải về cho shop nhỏ và người bán độc lập. Thử bản Lite trước, rồi chọn Pro khi cần xử lý nhiều dữ liệu.": "소규모 상점과 독립 판매자를 위한 다운로드 도구입니다. Lite를 먼저 사용하고 더 많은 데이터가 필요하면 Pro를 선택하세요.",
+    "Thử Shop Profit Lite miễn phí": "Shop Profit Lite 무료 사용",
+    "Xem Image Batch Kit": "Image Batch Kit 보기",
+    "Giá bán tối thiểu": "최저 판매가",
+    "Mục tiêu 15% · giảm tối đa 42.9%": "목표 15% · 최대 할인 42.9%",
+    "Bảng Excel Lite thực tế, dữ liệu mẫu USD với mục tiêu biên 15%.": "실제 Lite Excel 통합 문서, 목표 마진 15%의 USD 예시 자료.",
+    "Chọn bản tải": "다운로드 선택",
+    "Các cửa hàng khác": "다른 스토어",
+    "Bằng chứng từ bản Lite": "Lite 버전의 실제 예시",
+    "Excel · tự nhập dữ liệu phí và chi phí; không tự tính thuế.": "Excel · 수수료와 비용 직접 입력, 세금 자동 계산 없음.",
+    "Windows x64 · tệp EXE chưa ký số; không bảo đảm đạt giới hạn dung lượng.": "Windows x64 · 서명되지 않은 EXE, 용량 한도 보장 없음.",
+    "Không gọi AI trực tiếp · cần tự duyệt nội dung.": "실시간 AI 호출 없음 · 콘텐츠 직접 검토.",
+    "Dữ liệu có ngày kiểm tra · không bảo đảm được duyệt hoặc có traffic.": "확인 날짜 명시 · 승인이나 트래픽 보장 없음.",
+    "Công cụ cho shop nhỏ và người bán online": "소규모 상점 및 온라인 판매자용 도구",
+    "Tính biên lợi nhuận, chuẩn bị ảnh sản phẩm và tạo prompt đăng bán bằng công cụ tải về. Thử Lite trước khi chọn Pro.": "다운로드 도구로 이익률 계산, 상품 이미지 준비, 판매 문구 프롬프트 작성. Lite를 먼저 써보세요."
+  },
+  "zh-CN": {
+    "Tính giá bán đúng mục tiêu. Chuẩn bị ảnh nhanh.": "按目标利润率定价。更快准备商品图片。",
+    "Công cụ tải về cho shop nhỏ và người bán độc lập. Thử bản Lite trước, rồi chọn Pro khi cần xử lý nhiều dữ liệu.": "面向小店和独立卖家的下载工具。先试 Lite，需要处理更多数据时再选 Pro。",
+    "Thử Shop Profit Lite miễn phí": "免费试用 Shop Profit Lite",
+    "Xem Image Batch Kit": "查看 Image Batch Kit",
+    "Giá bán tối thiểu": "最低售价",
+    "Mục tiêu 15% · giảm tối đa 42.9%": "目标 15% · 最大折扣 42.9%",
+    "Bảng Excel Lite thực tế, dữ liệu mẫu USD với mục tiêu biên 15%.": "实际 Lite Excel 工作簿，美元样本数据，目标利润率 15%。",
+    "Chọn bản tải": "选择下载版本",
+    "Các cửa hàng khác": "其他店铺",
+    "Bằng chứng từ bản Lite": "Lite 版实际样例",
+    "Excel · tự nhập dữ liệu phí và chi phí; không tự tính thuế.": "Excel · 自行输入费用和成本；不自动计算税费。",
+    "Windows x64 · tệp EXE chưa ký số; không bảo đảm đạt giới hạn dung lượng.": "Windows x64 · EXE 未签名；不保证达到容量上限。",
+    "Không gọi AI trực tiếp · cần tự duyệt nội dung.": "不调用实时 AI · 请自行审核内容。",
+    "Dữ liệu có ngày kiểm tra · không bảo đảm được duyệt hoặc có traffic.": "注明核查日期 · 不保证获批或流量。",
+    "Công cụ cho shop nhỏ và người bán online": "小店与在线卖家工具",
+    "Tính biên lợi nhuận, chuẩn bị ảnh sản phẩm và tạo prompt đăng bán bằng công cụ tải về. Thử Lite trước khi chọn Pro.": "使用下载工具计算利润率、准备商品图和创建上架提示词。先试 Lite，再选 Pro。"
+  },
+  "hi": {
+    "Tính giá bán đúng mục tiêu. Chuẩn bị ảnh nhanh.": "लक्ष्य मार्जिन के अनुसार कीमत तय करें। चित्र जल्दी तैयार करें।",
+    "Công cụ tải về cho shop nhỏ và người bán độc lập. Thử bản Lite trước, rồi chọn Pro khi cần xử lý nhiều dữ liệu.": "छोटी दुकानों और स्वतंत्र विक्रेताओं के लिए डाउनलोड योग्य टूल। पहले Lite आज़माएँ, फिर ज़्यादा डेटा के लिए Pro चुनें।",
+    "Thử Shop Profit Lite miễn phí": "Shop Profit Lite मुफ्त आज़माएँ",
+    "Xem Image Batch Kit": "Image Batch Kit देखें",
+    "Giá bán tối thiểu": "न्यूनतम बिक्री मूल्य",
+    "Mục tiêu 15% · giảm tối đa 42.9%": "15% लक्ष्य · अधिकतम छूट 42.9%",
+    "Bảng Excel Lite thực tế, dữ liệu mẫu USD với mục tiêu biên 15%.": "वास्तविक Lite Excel वर्कबुक, 15% लक्ष्य मार्जिन के साथ USD नमूना डेटा।",
+    "Chọn bản tải": "अपना डाउनलोड चुनें",
+    "Các cửa hàng khác": "अन्य स्टोर",
+    "Bằng chứng từ bản Lite": "Lite संस्करण का वास्तविक उदाहरण",
+    "Excel · tự nhập dữ liệu phí và chi phí; không tự tính thuế.": "Excel · शुल्क और लागत स्वयं दर्ज करें; स्वचालित कर गणना नहीं।",
+    "Windows x64 · tệp EXE chưa ký số; không bảo đảm đạt giới hạn dung lượng.": "Windows x64 · EXE असाइन नहीं; फ़ाइल आकार सीमा की गारंटी नहीं।",
+    "Không gọi AI trực tiếp · cần tự duyệt nội dung.": "लाइव AI कॉल नहीं · सामग्री स्वयं जाँचें।",
+    "Dữ liệu có ngày kiểm tra · không bảo đảm được duyệt hoặc có traffic.": "तारीख सहित प्रमाण · स्वीकृति या ट्रैफिक की गारंटी नहीं।",
+    "Công cụ cho shop nhỏ và người bán online": "छोटी दुकानों और ऑनलाइन विक्रेताओं के लिए टूल",
+    "Tính biên lợi nhuận, chuẩn bị ảnh sản phẩm và tạo prompt đăng bán bằng công cụ tải về. Thử Lite trước khi chọn Pro.": "डाउनलोड योग्य टूल से लाभ मार्जिन निकालें, उत्पाद चित्र तैयार करें और लिस्टिंग प्रॉम्प्ट बनाएँ। Pro से पहले Lite आज़माएँ।"
+  }
+};
+for (const [locale, messages] of Object.entries(firstSaleTranslations)) Object.assign(translations[locale], messages);
+
+const tableSnapTranslations = {
+  "es": {
+    "TableSnap Pro Offline – Xuất bảng HTML và ARIA": "TableSnap Pro Offline – Exporta tablas HTML y ARIA",
+    "Gói cục bộ đã kiểm thử · chờ xác minh cửa hàng": "Paquete local probado · verificación del vendedor pendiente",
+    "Tiện ích Chrome xuất bảng HTML/ARIA đã hiển thị phù hợp ra CSV, JSON, XLSX, Markdown hoặc TSV, tối đa 5.000 hàng và 100 cột.": "Extensión de Chrome para exportar tablas HTML/ARIA renderizadas compatibles a CSV, JSON, XLSX, Markdown o TSV, hasta 5.000 filas y 100 columnas.",
+    "Cài thủ công dưới dạng tiện ích đã giải nén, không có Chrome Web Store. Kiểm tra schema cục bộ; không cần khóa, thuê bao hay kết nối mạng để xử lý. Không bảo đảm hỗ trợ mọi website. Ví dụ CSV trên trang này là bản minh họa web, không phải giao diện tiện ích.": "Instalación manual como extensión sin empaquetar; no se distribuye en Chrome Web Store. Validación local del esquema; sin clave, suscripción ni red para procesar. No se garantiza compatibilidad con todos los sitios. El ejemplo CSV es una demo web, no la interfaz de la extensión.",
+    "Bản offline đã kiểm thử tự động và thao tác thanh công cụ trên Chrome; gói tải cửa hàng chưa được đối chiếu nên website chưa mở bán.": "El paquete offline superó pruebas automatizadas y captura nativa en la barra de Chrome; falta verificar la descarga del vendedor, por lo que no se habilitan compras aquí.",
+    "TableSnap Pro Offline – Tiện ích xuất bảng Chrome": "TableSnap Pro Offline – Extensión Chrome para exportar tablas"
+  },
+  "pt": {
+    "TableSnap Pro Offline – Xuất bảng HTML và ARIA": "TableSnap Pro Offline – Exporte tabelas HTML e ARIA",
+    "Gói cục bộ đã kiểm thử · chờ xác minh cửa hàng": "Pacote local testado · verificação do vendedor pendente",
+    "Tiện ích Chrome xuất bảng HTML/ARIA đã hiển thị phù hợp ra CSV, JSON, XLSX, Markdown hoặc TSV, tối đa 5.000 hàng và 100 cột.": "Extensão Chrome para exportar tabelas HTML/ARIA renderizadas compatíveis para CSV, JSON, XLSX, Markdown ou TSV, até 5.000 linhas e 100 colunas.",
+    "Cài thủ công dưới dạng tiện ích đã giải nén, không có Chrome Web Store. Kiểm tra schema cục bộ; không cần khóa, thuê bao hay kết nối mạng để xử lý. Không bảo đảm hỗ trợ mọi website. Ví dụ CSV trên trang này là bản minh họa web, không phải giao diện tiện ích.": "Instalação manual como extensão descompactada; não distribuída pela Chrome Web Store. Validação local de esquema; sem chave, assinatura ou rede para processamento. Não garante suporte a todos os sites. O exemplo CSV é uma demonstração web, não a interface da extensão.",
+    "Bản offline đã kiểm thử tự động và thao tác thanh công cụ trên Chrome; gói tải cửa hàng chưa được đối chiếu nên website chưa mở bán.": "O pacote offline passou testes automatizados e captura nativa da barra do Chrome; a verificação do download do vendedor está pendente, por isso não há compra habilitada aqui.",
+    "TableSnap Pro Offline – Tiện ích xuất bảng Chrome": "TableSnap Pro Offline – Extensão Chrome para exportar tabelas"
+  },
+  "fr": {
+    "TableSnap Pro Offline – Xuất bảng HTML và ARIA": "TableSnap Pro Offline – Exporter des tableaux HTML et ARIA",
+    "Gói cục bộ đã kiểm thử · chờ xác minh cửa hàng": "Fichier local testé · vérification vendeur en attente",
+    "Tiện ích Chrome xuất bảng HTML/ARIA đã hiển thị phù hợp ra CSV, JSON, XLSX, Markdown hoặc TSV, tối đa 5.000 hàng và 100 cột.": "Extension Chrome pour exporter les tableaux HTML/ARIA rendus compatibles en CSV, JSON, XLSX, Markdown ou TSV, jusqu’à 5 000 lignes et 100 colonnes.",
+    "Cài thủ công dưới dạng tiện ích đã giải nén, không có Chrome Web Store. Kiểm tra schema cục bộ; không cần khóa, thuê bao hay kết nối mạng để xử lý. Không bảo đảm hỗ trợ mọi website. Ví dụ CSV trên trang này là bản minh họa web, không phải giao diện tiện ích.": "Installation manuelle comme extension non empaquetée ; non distribuée via Chrome Web Store. Validation locale du schéma ; ni clé, ni abonnement, ni réseau pour le traitement. Compatibilité avec tous les sites non garantie. L’exemple CSV est une démo web, non l’interface de l’extension.",
+    "Bản offline đã kiểm thử tự động và thao tác thanh công cụ trên Chrome; gói tải cửa hàng chưa được đối chiếu nên website chưa mở bán.": "Le fichier hors ligne a passé des tests automatisés et une capture native depuis la barre Chrome ; le téléchargement vendeur reste à vérifier, donc les achats ne sont pas activés ici.",
+    "TableSnap Pro Offline – Tiện ích xuất bảng Chrome": "TableSnap Pro Offline – Extension Chrome d’export de tableaux"
+  },
+  "de": {
+    "TableSnap Pro Offline – Xuất bảng HTML và ARIA": "TableSnap Pro Offline – HTML- und ARIA-Tabellen exportieren",
+    "Gói cục bộ đã kiểm thử · chờ xác minh cửa hàng": "Lokales Paket getestet · Verkäuferprüfung ausstehend",
+    "Tiện ích Chrome xuất bảng HTML/ARIA đã hiển thị phù hợp ra CSV, JSON, XLSX, Markdown hoặc TSV, tối đa 5.000 hàng và 100 cột.": "Chrome-Erweiterung exportiert unterstützte gerenderte HTML-/ARIA-Tabellen als CSV, JSON, XLSX, Markdown oder TSV, bis zu 5.000 Zeilen und 100 Spalten.",
+    "Cài thủ công dưới dạng tiện ích đã giải nén, không có Chrome Web Store. Kiểm tra schema cục bộ; không cần khóa, thuê bao hay kết nối mạng để xử lý. Không bảo đảm hỗ trợ mọi website. Ví dụ CSV trên trang này là bản minh họa web, không phải giao diện tiện ích.": "Manuelle Installation als entpackte Erweiterung; nicht im Chrome Web Store. Lokale Schemavalidierung; kein Schlüssel, Abo oder Netzwerk für die Verarbeitung nötig. Keine Garantie für jede Website. Das CSV-Beispiel ist eine Web-Demo, nicht die Erweiterungsoberfläche.",
+    "Bản offline đã kiểm thử tự động và thao tác thanh công cụ trên Chrome; gói tải cửa hàng chưa được đối chiếu nên website chưa mở bán.": "Das Offline-Paket hat automatisierte Tests und eine native Chrome-Toolbar-Erfassung bestanden; der Verkäufer-Download ist noch nicht geprüft, daher ist der Kauf hier nicht aktiviert.",
+    "TableSnap Pro Offline – Tiện ích xuất bảng Chrome": "TableSnap Pro Offline – Chrome-Erweiterung zum Tabellenexport"
+  },
+  "ja": {
+    "TableSnap Pro Offline – Xuất bảng HTML và ARIA": "TableSnap Pro Offline – HTML・ARIAテーブルをエクスポート",
+    "Gói cục bộ đã kiểm thử · chờ xác minh cửa hàng": "ローカルパッケージ試験済み · 販売元確認待ち",
+    "Tiện ích Chrome xuất bảng HTML/ARIA đã hiển thị phù hợp ra CSV, JSON, XLSX, Markdown hoặc TSV, tối đa 5.000 hàng và 100 cột.": "Chrome拡張機能で対応する描画済みHTML/ARIAテーブルをCSV、JSON、XLSX、Markdown、TSVに出力。最大5,000行・100列。",
+    "Cài thủ công dưới dạng tiện ích đã giải nén, không có Chrome Web Store. Kiểm tra schema cục bộ; không cần khóa, thuê bao hay kết nối mạng để xử lý. Không bảo đảm hỗ trợ mọi website. Ví dụ CSV trên trang này là bản minh họa web, không phải giao diện tiện ích.": "展開した拡張機能を手動でインストール。Chrome Web Storeでの配布なし。ローカルでスキーマ検証。処理にキー、購読、ネットワークは不要。全サイトへの対応は保証しません。このCSV例はWebデモで、拡張機能の画面ではありません。",
+    "Bản offline đã kiểm thử tự động và thao tác thanh công cụ trên Chrome; gói tải cửa hàng chưa được đối chiếu nên website chưa mở bán.": "オフラインパッケージは自動テストとChromeツールバーからの実機キャプチャに合格。販売元ダウンロードの照合待ちのため、このサイトから購入できません。",
+    "TableSnap Pro Offline – Tiện ích xuất bảng Chrome": "TableSnap Pro Offline – Chromeテーブル出力拡張機能"
+  },
+  "ko": {
+    "TableSnap Pro Offline – Xuất bảng HTML và ARIA": "TableSnap Pro Offline – HTML 및 ARIA 표 내보내기",
+    "Gói cục bộ đã kiểm thử · chờ xác minh cửa hàng": "로컬 패키지 테스트 완료 · 판매자 확인 대기",
+    "Tiện ích Chrome xuất bảng HTML/ARIA đã hiển thị phù hợp ra CSV, JSON, XLSX, Markdown hoặc TSV, tối đa 5.000 hàng và 100 cột.": "Chrome 확장 프로그램으로 지원되는 렌더링된 HTML/ARIA 표를 CSV, JSON, XLSX, Markdown, TSV로 내보냅니다. 최대 5,000행, 100열.",
+    "Cài thủ công dưới dạng tiện ích đã giải nén, không có Chrome Web Store. Kiểm tra schema cục bộ; không cần khóa, thuê bao hay kết nối mạng để xử lý. Không bảo đảm hỗ trợ mọi website. Ví dụ CSV trên trang này là bản minh họa web, không phải giao diện tiện ích.": "압축을 푼 확장 프로그램을 수동 설치하며 Chrome 웹 스토어에서 배포하지 않습니다. 로컬 스키마 검증, 처리에 키·구독·네트워크 불필요. 모든 웹사이트 지원을 보장하지 않습니다. 이 CSV 예시는 웹 데모이며 확장 프로그램 화면이 아닙니다.",
+    "Bản offline đã kiểm thử tự động và thao tác thanh công cụ trên Chrome; gói tải cửa hàng chưa được đối chiếu nên website chưa mở bán.": "오프라인 패키지는 자동 테스트와 Chrome 도구 모음의 실제 캡처를 통과했습니다. 판매자 다운로드 확인 대기 중이므로 이 사이트의 구매가 비활성화되어 있습니다.",
+    "TableSnap Pro Offline – Tiện ích xuất bảng Chrome": "TableSnap Pro Offline – Chrome 표 내보내기 확장 프로그램"
+  },
+  "zh-CN": {
+    "TableSnap Pro Offline – Xuất bảng HTML và ARIA": "TableSnap Pro Offline – 导出 HTML 和 ARIA 表格",
+    "Gói cục bộ đã kiểm thử · chờ xác minh cửa hàng": "本地包已测试 · 等待卖家验证",
+    "Tiện ích Chrome xuất bảng HTML/ARIA đã hiển thị phù hợp ra CSV, JSON, XLSX, Markdown hoặc TSV, tối đa 5.000 hàng và 100 cột.": "Chrome 扩展将受支持的已渲染 HTML/ARIA 表格导出为 CSV、JSON、XLSX、Markdown 或 TSV，最多 5000 行、100 列。",
+    "Cài thủ công dưới dạng tiện ích đã giải nén, không có Chrome Web Store. Kiểm tra schema cục bộ; không cần khóa, thuê bao hay kết nối mạng để xử lý. Không bảo đảm hỗ trợ mọi website. Ví dụ CSV trên trang này là bản minh họa web, không phải giao diện tiện ích.": "手动安装已解压的扩展，不通过 Chrome 网上应用店分发。本地 schema 验证；处理无需密钥、订阅或网络。不保证支持所有网站。本页 CSV 示例为网页演示，并非扩展界面。",
+    "Bản offline đã kiểm thử tự động và thao tác thanh công cụ trên Chrome; gói tải cửa hàng chưa được đối chiếu nên website chưa mở bán.": "离线包通过自动化测试和 Chrome 工具栏原生捕获；卖家下载验证待完成，本站尚未启用购买。",
+    "TableSnap Pro Offline – Tiện ích xuất bảng Chrome": "TableSnap Pro Offline – Chrome 表格导出扩展"
+  },
+  "hi": {
+    "TableSnap Pro Offline – Xuất bảng HTML và ARIA": "TableSnap Pro Offline – HTML और ARIA तालिकाएँ निर्यात करें",
+    "Gói cục bộ đã kiểm thử · chờ xác minh cửa hàng": "स्थानीय पैकेज परीक्षित · विक्रेता सत्यापन लंबित",
+    "Tiện ích Chrome xuất bảng HTML/ARIA đã hiển thị phù hợp ra CSV, JSON, XLSX, Markdown hoặc TSV, tối đa 5.000 hàng và 100 cột.": "Chrome एक्सटेंशन समर्थित रेंडर की गई HTML/ARIA तालिकाएँ CSV, JSON, XLSX, Markdown या TSV में निर्यात करता है, अधिकतम 5,000 पंक्तियाँ और 100 कॉलम।",
+    "Cài thủ công dưới dạng tiện ích đã giải nén, không có Chrome Web Store. Kiểm tra schema cục bộ; không cần khóa, thuê bao hay kết nối mạng để xử lý. Không bảo đảm hỗ trợ mọi website. Ví dụ CSV trên trang này là bản minh họa web, không phải giao diện tiện ích.": "अनपैक्ड एक्सटेंशन को मैन्युअल इंस्टॉल करें; Chrome Web Store पर वितरित नहीं। स्थानीय स्कीमा सत्यापन; प्रोसेसिंग के लिए कुंजी, सदस्यता या नेटवर्क नहीं। हर वेबसाइट के समर्थन की गारंटी नहीं। यहाँ CSV उदाहरण वेब डेमो है, एक्सटेंशन इंटरफ़ेस नहीं।",
+    "Bản offline đã kiểm thử tự động và thao tác thanh công cụ trên Chrome; gói tải cửa hàng chưa được đối chiếu nên website chưa mở bán.": "ऑफलाइन पैकेज ने स्वचालित परीक्षण और Chrome टूलबार से वास्तविक कैप्चर पास किया; विक्रेता डाउनलोड सत्यापन लंबित है, इसलिए इस साइट पर खरीद सक्षम नहीं है।",
+    "TableSnap Pro Offline – Tiện ích xuất bảng Chrome": "TableSnap Pro Offline – Chrome तालिका निर्यात एक्सटेंशन"
+  }
+};
+for (const [locale, messages] of Object.entries(tableSnapTranslations)) Object.assign(translations[locale], messages);
+
+const tableSnapApprovalTranslations = {
+  "es": {
+    "Gói tải cửa hàng đã xác minh · chờ phê duyệt website": "Paquete del vendedor verificado · aprobación web pendiente",
+    "Gói tải cửa hàng đã được đối chiếu; nút mua trên website đang chờ phê duyệt triển khai.": "La descarga del vendedor coincide; el botón de compra del sitio espera aprobación de publicación."
+  },
+  "pt": {
+    "Gói tải cửa hàng đã xác minh · chờ phê duyệt website": "Pacote do vendedor verificado · aprovação do site pendente",
+    "Gói tải cửa hàng đã được đối chiếu; nút mua trên website đang chờ phê duyệt triển khai.": "O download do vendedor foi conferido; o botão de compra do site aguarda aprovação de publicação."
+  },
+  "fr": {
+    "Gói tải cửa hàng đã xác minh · chờ phê duyệt website": "Fichier vendeur vérifié · publication web en attente",
+    "Gói tải cửa hàng đã được đối chiếu; nút mua trên website đang chờ phê duyệt triển khai.": "Le téléchargement vendeur correspond ; le bouton d’achat du site attend l’approbation de publication."
+  },
+  "de": {
+    "Gói tải cửa hàng đã xác minh · chờ phê duyệt website": "Verkäuferpaket geprüft · Website-Freigabe ausstehend",
+    "Gói tải cửa hàng đã được đối chiếu; nút mua trên website đang chờ phê duyệt triển khai.": "Der Verkäufer-Download stimmt überein; der Kaufbutton der Website wartet auf Freigabe."
+  },
+  "ja": {
+    "Gói tải cửa hàng đã xác minh · chờ phê duyệt website": "販売元配布パッケージ確認済み · サイト公開承認待ち",
+    "Gói tải cửa hàng đã được đối chiếu; nút mua trên website đang chờ phê duyệt triển khai.": "販売元ダウンロードを照合済み。サイトの購入ボタンは公開承認待ち。"
+  },
+  "ko": {
+    "Gói tải cửa hàng đã xác minh · chờ phê duyệt website": "판매자 패키지 확인 완료 · 웹사이트 승인 대기",
+    "Gói tải cửa hàng đã được đối chiếu; nút mua trên website đang chờ phê duyệt triển khai.": "판매자 다운로드 일치 확인. 웹사이트 구매 버튼은 배포 승인 대기 중입니다."
+  },
+  "zh-CN": {
+    "Gói tải cửa hàng đã xác minh · chờ phê duyệt website": "卖家下载包已验证 · 等待网站发布批准",
+    "Gói tải cửa hàng đã được đối chiếu; nút mua trên website đang chờ phê duyệt triển khai.": "卖家下载包已匹配；网站购买按钮等待部署批准。"
+  },
+  "hi": {
+    "Gói tải cửa hàng đã xác minh · chờ phê duyệt website": "विक्रेता पैकेज सत्यापित · वेबसाइट अनुमोदन लंबित",
+    "Gói tải cửa hàng đã được đối chiếu; nút mua trên website đang chờ phê duyệt triển khai.": "विक्रेता डाउनलोड का मिलान हुआ; वेबसाइट खरीद बटन तैनाती अनुमोदन की प्रतीक्षा कर रहा है।"
+  }
+};
+for (const [locale, messages] of Object.entries(tableSnapApprovalTranslations)) Object.assign(translations[locale], messages);

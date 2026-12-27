@@ -403,3 +403,36 @@ Object.assign(english, {
   "Chỉ thu thập URL, không thu thập nội dung trang. Không có analytics, backend, tải lên dữ liệu hoặc lưu lịch sử URL.": "Collects URLs only, not page content. No analytics, backend, data upload or saved URL history.",
   "Ba workflow n8n mẫu cho nghiên cứu RSS, tóm tắt và bản nháp cần duyệt.": "Three n8n starter workflows for RSS research, summaries and drafts requiring review."
 });
+
+Object.assign(english, {
+  "Tính giá bán đúng mục tiêu. Chuẩn bị ảnh nhanh.": "Price for your target margin. Prepare images faster.",
+  "Công cụ tải về cho shop nhỏ và người bán độc lập. Thử bản Lite trước, rồi chọn Pro khi cần xử lý nhiều dữ liệu.": "Downloadable tools for small shops and independent sellers. Try Lite first, then choose Pro when you need to handle more data.",
+  "Thử Shop Profit Lite miễn phí": "Try Shop Profit Lite free",
+  "Xem Image Batch Kit": "Explore Image Batch Kit",
+  "Giá bán tối thiểu": "minimum selling price",
+  "Mục tiêu 15% · giảm tối đa 42.9%": "15% target · maximum discount 42.9%",
+  "Bảng Excel Lite thực tế, dữ liệu mẫu USD với mục tiêu biên 15%.": "Actual Lite Excel workbook, USD sample data with a 15% target margin.",
+  "Chọn bản tải": "Choose your download",
+  "Các cửa hàng khác": "Other storefronts",
+  "Bằng chứng từ bản Lite": "Evidence from the Lite edition",
+  "Excel · tự nhập dữ liệu phí và chi phí; không tự tính thuế.": "Excel · enter fees and costs yourself; no automatic tax calculation.",
+  "Windows x64 · tệp EXE chưa ký số; không bảo đảm đạt giới hạn dung lượng.": "Windows x64 · unsigned EXE; file-size limits are not guaranteed.",
+  "Không gọi AI trực tiếp · cần tự duyệt nội dung.": "No live AI calls · review content yourself.",
+  "Dữ liệu có ngày kiểm tra · không bảo đảm được duyệt hoặc có traffic.": "Dated evidence · no acceptance or traffic guarantee.",
+  "Công cụ cho shop nhỏ và người bán online": "Tools for Small Shops and Online Sellers",
+  "Tính biên lợi nhuận, chuẩn bị ảnh sản phẩm và tạo prompt đăng bán bằng công cụ tải về. Thử Lite trước khi chọn Pro.": "Calculate profit margins, prepare product images and build listing prompts with downloadable tools. Try Lite before choosing Pro."
+});
+
+Object.assign(english, {
+  "TableSnap Pro Offline – Xuất bảng HTML và ARIA": "TableSnap Pro Offline – Export HTML and ARIA tables",
+  "Gói cục bộ đã kiểm thử · chờ xác minh cửa hàng": "Local package tested · seller verification pending",
+  "Tiện ích Chrome xuất bảng HTML/ARIA đã hiển thị phù hợp ra CSV, JSON, XLSX, Markdown hoặc TSV, tối đa 5.000 hàng và 100 cột.": "Chrome extension exports supported rendered HTML/ARIA tables to CSV, JSON, XLSX, Markdown or TSV, up to 5,000 rows and 100 columns.",
+  "Cài thủ công dưới dạng tiện ích đã giải nén, không có Chrome Web Store. Kiểm tra schema cục bộ; không cần khóa, thuê bao hay kết nối mạng để xử lý. Không bảo đảm hỗ trợ mọi website. Ví dụ CSV trên trang này là bản minh họa web, không phải giao diện tiện ích.": "Install manually as an unpacked extension; not distributed through the Chrome Web Store. Local schema validation; no key, subscription or network required for processing. Not guaranteed to support every website. The CSV example on this page is a web demo, not the extension interface.",
+  "Bản offline đã kiểm thử tự động và thao tác thanh công cụ trên Chrome; gói tải cửa hàng chưa được đối chiếu nên website chưa mở bán.": "The offline package passed automated tests and native Chrome toolbar capture; seller-download verification is pending, so purchases are not enabled on this site.",
+  "TableSnap Pro Offline – Tiện ích xuất bảng Chrome": "TableSnap Pro Offline – Chrome table export extension"
+});
+
+Object.assign(english, {
+  "Gói tải cửa hàng đã xác minh · chờ phê duyệt website": "Seller package verified · website approval pending",
+  "Gói tải cửa hàng đã được đối chiếu; nút mua trên website đang chờ phê duyệt triển khai.": "The seller download has been matched; the website purchase button awaits deployment approval."
+});

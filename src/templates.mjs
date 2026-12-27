@@ -1,6 +1,7 @@
 import { iconSamples } from './icon-samples.mjs';
 import { csvDemo, playbookDemo } from './product-demo-templates.mjs';
 import { localizePage } from './i18n.mjs';
+import { resolveTableSnapRelease } from './tablesnap-release.mjs';
 const esc = (value = '') => String(value).replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;').replaceAll('"', '&quot;').replaceAll("'", '&#39;');
 const href = (slug) => `/products/${encodeURIComponent(slug)}/`;
 const stageClass = (stage) => stage.startsWith('Concept') ? 'concept' : stage.startsWith('Ứng dụng cục bộ') ? 'local' : 'review';
@@ -25,14 +26,14 @@ function home(products) {
   const available = rest.filter((product) => ['Sản phẩm có sẵn', 'Sản phẩm đang duyệt'].includes(product.group) && product.slug !== 'product-image-batch-kit');
   const concepts = rest.filter((product) => product.group === 'Concept đang phát triển');
   const related = rest.filter((product) => product.group === 'Công cụ liên quan');
-  return layout('Công cụ số cho người làm độc lập', `<section class="home-intro"><h1>Công cụ nhỏ, việc làm rõ ràng.</h1><div class="intro-content"><p class="lede">Sản phẩm số giúp người làm độc lập hiểu tiền, chuẩn bị nội dung và hoàn tất công việc thường ngày.</p><a class="button button-light" href="#products">Khám phá sản phẩm</a><p class="creator-link"><a class="text-link" href="/napper-chill/" hreflang="vi">Napper Chill (VI)</a></p></div></section>
+  return layout("Công cụ cho shop nhỏ và người bán online", `<section class="home-intro first-sale-hero"><div class="home-hero-copy"><h1>Tính giá bán đúng mục tiêu. Chuẩn bị ảnh nhanh.</h1><div class="intro-content"><p class="lede">Công cụ tải về cho shop nhỏ và người bán độc lập. Thử bản Lite trước, rồi chọn Pro khi cần xử lý nhiều dữ liệu.</p><div class="home-actions"><a class="button button-light" href="${href(shop.slug)}#download">Thử Shop Profit Lite miễn phí</a><a class="text-link" href="${href(imageKit.slug)}#download">Xem Image Batch Kit</a><a class="text-link" href="#products">Khám phá sản phẩm</a></div><p class="creator-link"><a class="text-link" href="/napper-chill/" hreflang="vi">Napper Chill (VI)</a></p></div></div><figure class="home-hero-proof"><div class="hero-result"><strong>$14.27</strong><span>Giá bán tối thiểu<br>Mục tiêu 15% · giảm tối đa 42.9%</span></div>${img('shop-profit-lite-release-110.png',"Bảng Excel Lite thực tế, dữ liệu mẫu USD với mục tiêu biên 15%.",'hero-image')}<figcaption>Bảng Excel Lite thực tế, dữ liệu mẫu USD với mục tiêu biên 15%.</figcaption></figure></section>
   <section class="featured" id="products" aria-labelledby="featured-title"><h2 class="visually-hidden" id="featured-title">Sản phẩm</h2>
-    <article class="feature-shop"><div class="feature-copy"><h3><a href="${href(shop.slug)}">Shop Profit Calculator</a></h3><div class="feature-meta">${badge(shop.stage)}<span>Số liệu mẫu từ bảng tính</span></div><p>${esc(shop.summary)}</p><div class="hero-result"><strong>$118.00</strong><span>lợi nhuận sau chi phí<br>47.2% biên · hòa vốn 2 đơn vị</span></div><a class="button button-light" href="${href(shop.slug)}#demo">Thử với số liệu mẫu</a></div><div class="feature-visual"><div class="mobile-crop shop-crop" aria-hidden="true"><img src="/media/shop-profit-lite.png" alt="" width="1170" height="624"></div>${img('shop-profit-lite.png','Ảnh Excel thật của Shop Profit Calculator Lite','hero-image')}<p class="image-caption">Bản Lite · ảnh xuất trực tiếp từ Excel</p></div></article>
+    <article class="feature-shop"><div class="feature-copy"><h3><a href="${href(shop.slug)}">Shop Profit Calculator</a></h3><div class="feature-meta">${badge(shop.stage)}<span>Số liệu mẫu từ bảng tính</span></div><p>${esc(shop.summary)}</p><div class="home-feature-actions"><a class="button button-light" href="${href(shop.slug)}#download">Thử Shop Profit Lite miễn phí</a><a class="text-link" href="${href(shop.slug)}#demo">Thử với số liệu mẫu</a></div></div><div class="feature-visual">${img('shop-profit-pro-dashboard-110.png',shop.showcaseMedia.images.find(entry=>entry.file==='shop-profit-pro-dashboard-110.png').alt,'hero-image')}<p class="image-caption">${esc(shop.showcaseMedia.images.find(entry=>entry.file==='shop-profit-pro-dashboard-110.png').alt)}</p></div></article>
     <article class="feature-budget"><div class="budget-heading"><h3><a href="${href(budget.slug)}">${esc(budget.name)}</a></h3><div class="feature-meta">${badge(budget.stage)}</div><p>${esc(budget.summary)}</p><a class="text-link" href="${href(budget.slug)}#walkthrough">Xem quy trình lập ngân sách</a></div><div class="budget-strip">${['budget-start-here.png','budget-transactions.png','budget-dashboard.png'].map((file,index)=>`<a class="budget-thumb" href="${href(budget.slug)}#step-${index+1}"><span>0${index+1}</span><img src="/media/${file}" alt="" width="${dimensions[file][0]}" height="${dimensions[file][1]}" loading="lazy"><small>${['Start Here','Transactions','Dashboard'][index]}</small></a>`).join('')}</div></article>
     ${imageKit || available.length ? `<div class="catalog-list">${imageKit ? card(imageKit) : ''}${available.map(card).join('')}</div>` : ''}
   </section>
   <section class="concept-section" id="concepts"><div class="section-heading"><h2>Ý tưởng và concept</h2><span>${concepts.length} ý tưởng đang phát triển</span></div><div class="catalog-list">${concepts.map(card).join('')}</div></section>
-  <section class="related-section" id="related"><div class="section-heading"><h2>Công cụ liên quan</h2><span>Chạy trên máy cá nhân</span></div><div class="related-feature"><div><h3><a href="${href(related[0].slug)}">ReelDay Studio</a></h3><div class="feature-meta">${badge(related[0].stage)}<span>Video studio</span></div><p>${esc(related[0].summary)} Sơ đồ bên cạnh minh họa luồng sử dụng.</p><a class="text-link" href="${href(related[0].slug)}">Xem quy trình dựng video</a></div><div class="reelday-flow" aria-label="Luồng ReelDay minh họa"><p>Luồng minh họa</p><ol><li><strong>Tạo tác vụ</strong><span>Nhập chủ đề</span></li><li><strong>Dựng video</strong><span>Theo dõi tiến trình</span></li><li><strong>Nhận MP4</strong><span>Xem và duyệt</span></li></ol></div></div></section>`, '', products.length, "Sản phẩm số giúp người làm độc lập hiểu tiền, chuẩn bị nội dung và hoàn tất công việc thường ngày.");
+  <section class="related-section" id="related"><div class="section-heading"><h2>Công cụ liên quan</h2><span>Chạy trên máy cá nhân</span></div><div class="related-feature"><div><h3><a href="${href(related[0].slug)}">ReelDay Studio</a></h3><div class="feature-meta">${badge(related[0].stage)}<span>Video studio</span></div><p>${esc(related[0].summary)} Sơ đồ bên cạnh minh họa luồng sử dụng.</p><a class="text-link" href="${href(related[0].slug)}">Xem quy trình dựng video</a></div><div class="reelday-flow" aria-label="Luồng ReelDay minh họa"><p>Luồng minh họa</p><ol><li><strong>Tạo tác vụ</strong><span>Nhập chủ đề</span></li><li><strong>Dựng video</strong><span>Theo dõi tiến trình</span></li><li><strong>Nhận MP4</strong><span>Xem và duyệt</span></li></ol></div></div></section>`, '', products.length, "Tính biên lợi nhuận, chuẩn bị ảnh sản phẩm và tạo prompt đăng bán bằng công cụ tải về. Thử Lite trước khi chọn Pro.");
 }
 
 function demoForm() {
@@ -55,6 +56,44 @@ function showcaseMediaSection(product) {
   return `<section class="showcase-media" id="showcase-media" aria-labelledby="showcase-media-title"><div class="section-heading"><h2 id="showcase-media-title">${heading}</h2><span>${subheading}</span></div><div class="showcase-media-grid${media.video ? '' : ' showcase-media-grid-images-only'}">${video}<div class="showcase-media-images">${images}</div></div></section>`;
 }
 
+const priorityPurchaseSpecs = {
+  "shop-profit-calculator": {
+    "lite": "https://hipe-studio.itch.io/shop-profit-calculator-lite",
+    "pro": "https://hipe-studio.itch.io/shop-profit-calculator-pro",
+    "image": "shop-profit-lite-release-110.png",
+    "note": "Excel · tự nhập dữ liệu phí và chi phí; không tự tính thuế."
+  },
+  "product-image-batch-kit": {
+    "lite": "https://hipe-studio.itch.io/product-image-batch-kit-lite",
+    "pro": "https://hipe-studio.itch.io/product-image-batch-kit-pro",
+    "image": "image-kit-lite-release-130.png",
+    "note": "Windows x64 · tệp EXE chưa ký số; không bảo đảm đạt giới hạn dung lượng."
+  },
+  "product-listing-ai-playbook": {
+    "lite": "https://hipe-studio.itch.io/product-listing-ai-playbook-lite-v101",
+    "pro": "https://hipestudiovn.gumroad.com/l/product-listing-ai-playbook-pro",
+    "image": "playbook-lite-release-110.png",
+    "note": "Không gọi AI trực tiếp · cần tự duyệt nội dung."
+  },
+  "indie-launch-directory": {
+    "lite": "https://hipe-studio.itch.io/indie-launch-directory-lite",
+    "pro": "https://hipe-studio.itch.io/indie-launch-directory-pro",
+    "image": "indie-lite-release-110.png",
+    "note": "Dữ liệu có ngày kiểm tra · không bảo đảm được duyệt hoặc có traffic."
+  }
+};
+const storeButton=(product,{url,label})=>`<a class="button" href="${esc(trackedUrl(url, product.utmCampaign || product.slug))}" target="_blank" rel="noopener noreferrer">${esc(label)}</a>`;
+function priorityPurchase(product) {
+  const spec=priorityPurchaseSpecs[product.slug];
+  if(!product.verifiedRelease || !spec) return null;
+  const lite=product.storeLinks.find(link=>link.url===spec.lite),pro=product.storeLinks.find(link=>link.url===spec.pro);
+  const proof=product.showcaseMedia?.images?.find(entry=>entry.file===spec.image);
+  if(!lite||!pro||!proof) throw Error('Missing verified purchase priority evidence: '+product.slug);
+  const other=product.storeLinks.filter(link=>link!==lite&&link!==pro);
+  const actions=`<section class="priority-actions" id="download" aria-label="Chọn bản tải"><p class="purchase-note">${esc(spec.note)}</p><div class="priority-main"><div class="primary-store">${storeButton(product,lite)}</div><div class="secondary-store">${storeButton(product,pro)}</div></div><details class="other-stores"><summary>Các cửa hàng khác</summary><div class="other-store-links">${other.map(link=>storeButton(product,link)).join(' ')}</div></details></section>`;
+  return {actions, proof: `<figure class="purchase-proof"><p class="proof-kicker">Bằng chứng từ bản Lite</p>${img(proof.file,proof.alt,'hero-image')}<figcaption>${esc(proof.alt)}</figcaption></figure>`};
+}
+
 function productPage(product, productCount = 12) {
   let content = '';
   if (product.demoKind === 'shop-profit') content = demoForm();
@@ -72,11 +111,16 @@ function productPage(product, productCount = 12) {
   const backLabel = isConcept ? '← Về danh mục concept' : product.group === 'Công cụ liên quan' ? '← Về công cụ liên quan' : '← Về danh mục sản phẩm';
   const finalHref = isConcept ? '/#products' : '/#concepts';
   const finalLabel = isConcept ? 'Xem sản phẩm đang duyệt' : 'Mở một concept';
-  const buyLink = (product.storeLinks || []).map(({ url, label }) => `<a class="button" href="${esc(trackedUrl(url, product.utmCampaign || product.slug))}" target="_blank" rel="noopener noreferrer">${esc(label)}</a>`).join(' ');
-  return layout(product.seoTitle || product.name, `<div class="product-page"><a class="back-link" href="${backHref}">${backLabel}</a><section class="product-intro"><h1>${esc(product.headline || product.name)}</h1><div class="feature-meta">${badge(product.stage)}${isConcept ? '' : `<span>${esc(product.group)}</span>`}</div><p class="lede">${esc(product.summary)}</p>${product.body?.trim() ? `<p class="product-body">${esc(product.body)}</p>` : ''}${buyLink}${product.verifiedRelease && product.slug === 'product-image-batch-kit' ? '<a class="button button-light" href="#showcase-media">Xem ảnh kết quả</a>' : product.demoKind==='shop-profit'?'<a class="button button-light" href="#demo">Thử với số liệu mẫu</a>':product.slug==='irregular-income-budget-2027'?'<a class="button button-light" href="#walkthrough">Xem quy trình lập ngân sách</a>':product.cta?`<a class="button button-light" href="#${product.slug === 'product-image-batch-kit' ? 'input-example' : product.slug === 'reelday-studio' ? 'reelday-flow' : 'example'}">${esc(product.cta)}</a>`:''}</section>${content}<nav class="product-pagination" aria-label="Điều hướng sản phẩm"><a href="/">← Trang chủ</a><a href="${finalHref}">${finalLabel}</a></nav></div>`, '', productCount, product.metaDescription || product.summary);
+  const buyLink = (product.storeLinks || []).map(link=>storeButton(product,link)).join(' ');
+  const purchase = priorityPurchase(product);
+  const demoLink = product.verifiedRelease && product.slug === 'product-image-batch-kit' ? '<a class="button button-light" href="#showcase-media">Xem ảnh kết quả</a>' : product.demoKind==='shop-profit'?'<a class="button button-light" href="#demo">Thử với số liệu mẫu</a>':product.slug==='irregular-income-budget-2027'?'<a class="button button-light" href="#walkthrough">Xem quy trình lập ngân sách</a>':product.cta?`<a class="button button-light" href="#${product.slug === 'product-image-batch-kit' ? 'input-example' : product.slug === 'reelday-studio' ? 'reelday-flow' : 'example'}">${esc(product.cta)}</a>`:'';
+  const headerCopy=`<h1>${esc(product.headline || product.name)}</h1><div class="feature-meta">${badge(product.stage)}${isConcept ? '' : `<span>${esc(product.group)}</span>`}</div><p class="lede">${esc(product.summary)}</p>`;
+  const bodyCopy=product.body?.trim()?`<p class="product-body">${esc(product.body)}</p>`:'';
+  const intro=purchase?`<section class="product-intro priority-intro"><div class="purchase-copy">${headerCopy}${purchase.actions}</div>${purchase.proof}<div class="purchase-details">${bodyCopy}${demoLink.replace('class="button button-light"','class="text-link"')}</div></section>`:`<section class="product-intro">${headerCopy}${bodyCopy}${buyLink}${demoLink}</section>`;
+  return layout(product.seoTitle || product.name, `<div class="product-page"><a class="back-link" href="${backHref}">${backLabel}</a>${intro}${content}<nav class="product-pagination" aria-label="Điều hướng sản phẩm"><a href="/">← Trang chủ</a><a href="${finalHref}">${finalLabel}</a></nav></div>`, '', productCount, product.metaDescription || product.summary);
 }
 
-export function renderHome(products, locale = 'en', origin) { return localizePage(home(products), locale, '/', origin); }
-export function renderProduct(product, locale = 'en', origin, productCount = 12) { return product ? localizePage(productPage(product, productCount), locale, href(product.slug), origin) : renderNotFound(locale, origin); }
+export function renderHome(products, locale = 'en', origin) { return localizePage(home(products.map(resolveTableSnapRelease)), locale, '/', origin); }
+export function renderProduct(product, locale = 'en', origin, productCount = 12) { return product ? localizePage(productPage(resolveTableSnapRelease(product), productCount), locale, href(product.slug), origin) : renderNotFound(locale, origin); }
 export function renderNotFound(locale = 'en', origin) { return localizePage(layout('Không tìm thấy trang', `<section class="not-found"><h1>Trang này chưa có trong danh mục.</h1><p class="not-found-code">404 · Không tìm thấy</p><p>Địa chỉ có thể đã thay đổi hoặc chưa được thêm vào bản duyệt.</p><a class="button button-light" href="/">Về trang chủ Hipe Studio</a></section>`), locale, '/', origin, false); }
 

@@ -2,6 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 import { selectPublicMedia, selectPublicProducts } from '../src/public-catalog.mjs';
+import { isTableSnapSellerReady } from '../src/tablesnap-release.mjs';
 
 const products = JSON.parse(await readFile(new URL('../content/fixtures/products.json', import.meta.url), 'utf8'));
 const manifest = JSON.parse(await readFile(new URL('../content/media-sources.json', import.meta.url), 'utf8'));
@@ -24,10 +25,11 @@ test('public Pro and verified Lite CTA destinations are exact; HOLD products hav
   for (const slug of ['table-to-csv-extension','freelancer-delivery-os','creator-desk-sfx','reelday-studio','dev-local-utility-kit']) {
     const product = products.find((entry) => entry.slug === slug);
     assert.deepEqual(product.storeLinks || [], [], slug);
+    if (isTableSnapSellerReady(product)) continue;
     assert.doesNotMatch(renderProduct(product), /https:\/\/(?:payhip\.com|hipestudiovn\.gumroad\.com|hipe-studio\.itch\.io)\//);
   }
   const csv = products.find(({ slug }) => slug === 'table-to-csv-extension');
-  assert.equal(csv.stage, 'Concept');
+  assert.equal(csv.stage, "Gói cục bộ đã kiểm thử · chờ xác minh cửa hàng");
   assert.deepEqual(csv.storeLinks || [], []);
 });
 
@@ -38,7 +40,7 @@ test('source catalog has twenty records and the public catalog has nineteen revi
   assert.equal(products[0].stage, 'Đã xác minh gói tải');
   assert.equal(products[1].stage, "Gói tải cửa hàng đã xác minh");
   const concepts = products.filter(({ group }) => group === 'Concept đang phát triển');
-  assert.equal(concepts.length, 3);
+  assert.equal(concepts.length, 2);
   assert.equal(products.find(({ slug }) => slug === 'product-listing-ai-playbook').stage, "Đã xác minh gói tải");
   assert.ok(concepts.every(({ stage }) => stage === 'Concept'));
   assert.ok(concepts.every(({ example, table }) => example?.length || table?.length));
@@ -51,7 +53,7 @@ test('HOLD delivery review pages have no external store links', () => {
   const slugs = ['table-to-csv-extension','freelancer-delivery-os','creator-desk-sfx','reelday-studio','dev-local-utility-kit'];
   for (const slug of slugs) {
     const product = products.find((entry) => entry.slug === slug);
-    assert.ok(['Concept', 'Candidate cục bộ', 'Ứng dụng cục bộ · media thao tác đang chờ duyệt'].includes(product.stage), slug);
+    assert.ok(['Concept', 'Candidate cục bộ', 'Ứng dụng cục bộ · media thao tác đang chờ duyệt', "Gói cục bộ đã kiểm thử · chờ xác minh cửa hàng"].includes(product.stage), slug);
     assert.deepEqual(product.storeLinks || [], [], `${slug}: unverified Lite listing CTA remains`);
   }
 });

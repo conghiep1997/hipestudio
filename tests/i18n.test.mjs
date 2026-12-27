@@ -5,6 +5,7 @@ import { renderHome, renderProduct, renderNotFound } from '../src/templates.mjs'
 import { translate, siteOrigin, locales, localeNames, localePath } from '../src/i18n.mjs';
 import { buildPrompt } from '../src/product-demos.mjs';
 import { initProductPage } from '../src/product-page.mjs';
+import { isTableSnapSellerReady } from '../src/tablesnap-release.mjs';
 
 const products = JSON.parse(await readFile(new URL('../content/fixtures/products.json', import.meta.url), 'utf8'));
 const vietnamese = /[ĂăĐđĨĩŨũƠơƯư\u1ea0-\u1ef9]/u;
@@ -99,7 +100,7 @@ test('verified store buttons retain destinations and pending Lite pages have no 
   for (const locale of ['en', 'vi']) {
     for (const product of products) {
       const html = renderProduct(product, locale);
-      if (gatedSlugs.includes(product.slug)) {
+      if (gatedSlugs.includes(product.slug) && !isTableSnapSellerReady(product)) {
         assert.doesNotMatch(html, /<a class="button" href="https?:\/\//, `${product.slug}: external button remains`);
       }
       for (const link of product.storeLinks || []) {

@@ -315,12 +315,12 @@
   },
   {
     "slug": "table-to-csv-extension",
-    "name": "Table to CSV Extension",
-    "group": "Concept đang phát triển",
-    "stage": "Concept",
+    "name": "TableSnap Pro Offline",
+    "group": "Sản phẩm đang duyệt",
+    "stage": "Gói cục bộ đã kiểm thử · chờ xác minh cửa hàng",
     "visibility": "public",
-    "summary": "Chuyển bảng HTML đang xem thành CSV có thể tải về.",
-    "body": "Thử chọn cột từ bảng HTML mẫu, xem và sao chép CSV ngay trong trình duyệt. Ô có thể bị hiểu là công thức được thêm dấu nháy đơn trước khi xuất.",
+    "summary": "Tiện ích Chrome xuất bảng HTML/ARIA đã hiển thị phù hợp ra CSV, JSON, XLSX, Markdown hoặc TSV, tối đa 5.000 hàng và 100 cột.",
+    "body": "Cài thủ công dưới dạng tiện ích đã giải nén, không có Chrome Web Store. Kiểm tra schema cục bộ; không cần khóa, thuê bao hay kết nối mạng để xử lý. Không bảo đảm hỗ trợ mọi website. Ví dụ CSV trên trang này là bản minh họa web, không phải giao diện tiện ích.",
     "demoTitle": "Bảng HTML · dữ liệu minh họa",
     "table": [
       [
@@ -344,7 +344,22 @@
         "Mẫu kiểm tra công thức"
       ]
     ],
-    "cta": "Xem ví dụ xuất CSV"
+    "cta": "Xem ví dụ xuất CSV",
+    "headline": "TableSnap Pro Offline – Xuất bảng HTML và ARIA",
+    "seoTitle": "TableSnap Pro Offline – Tiện ích xuất bảng Chrome",
+    "tableSnapRelease": {
+      "qualifiedVersion": "1.0.5",
+      "qualifiedFile": "TableSnap_Pro_Offline_v1.0.5.zip",
+      "qualifiedBytes": 77899,
+      "qualifiedSha256": "ac446f60b1708fd0eca01fad315ea52e743ee0059a5a2511e2f4963c5b62f5a1",
+      "sellerDownloadVersion": "1.0.5",
+      "sellerDownloadBytes": 77899,
+      "sellerDownloadSha256": "ac446f60b1708fd0eca01fad315ea52e743ee0059a5a2511e2f4963c5b62f5a1",
+      "sellerListingVerified": true,
+      "publishAuthorized": true,
+      "sellerUrl": "https://payhip.com/b/LRxzE",
+      "nominalPriceUsd": 12
+    }
   },
   {
     "slug": "commerce-outline-icons",

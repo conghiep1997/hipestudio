@@ -1,0 +1,49 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import {renderHome,renderProduct} from '../src/templates.mjs';
+import {locales,localePath} from '../src/i18n.mjs';
+import {resolveTableSnapRelease} from '../src/tablesnap-release.mjs';
+const products=JSON.parse(fs.readFileSync(new URL('../content/fixtures/products.json',import.meta.url)));
+const specs={
+ 'shop-profit-calculator':{lite:'https://hipe-studio.itch.io/shop-profit-calculator-lite',pro:'https://hipe-studio.itch.io/shop-profit-calculator-pro',proof:'shop-profit-lite-release-110.png'},
+ 'product-image-batch-kit':{lite:'https://hipe-studio.itch.io/product-image-batch-kit-lite',pro:'https://hipe-studio.itch.io/product-image-batch-kit-pro',proof:'image-kit-lite-release-130.png'},
+ 'product-listing-ai-playbook':{lite:'https://hipe-studio.itch.io/product-listing-ai-playbook-lite-v101',pro:'https://hipestudiovn.gumroad.com/l/product-listing-ai-playbook-pro',proof:'playbook-lite-release-110.png'},
+ 'indie-launch-directory':{lite:'https://hipe-studio.itch.io/indie-launch-directory-lite',pro:'https://hipe-studio.itch.io/indie-launch-directory-pro',proof:'indie-lite-release-110.png'}
+};
+const priorityLabel=['Chọn bản tải','Choose your download','Elige tu descarga','Escolha seu download','Choisir votre téléchargement','Download auswählen','ダウンロードを選ぶ','다운로드 선택','选择下载版本','अपना डाउनलोड चुनें'];
+const otherLabel=['Các cửa hàng khác','Other storefronts','Otras tiendas','Outras lojas','Autres boutiques','Weitere Shops','他のストア','다른 스토어','其他店铺','अन्य स्टोर'];
+const order=['vi','en','es','pt','fr','de','ja','ko','zh-CN','hi'];
+const urls=html=>[...html.matchAll(/href="([^"]*utm_source=hipe-showcase[^"]*)"/g)].map(x=>new URL(x[1].replaceAll('&amp;','&')));
+test('homepage sends visitors to one concrete Lite path and shows the verified pricing example',()=>{
+ for(const locale of locales){
+  const html=renderHome(products,locale);
+  assert.ok(html.includes(`href="${localePath('/products/shop-profit-calculator/',locale)}#download"`));
+  assert.ok(html.includes(`href="${localePath('/products/product-image-batch-kit/',locale)}#download"`));
+  assert.ok(html.includes('shop-profit-lite-release-110.png'));assert.ok(!html.includes('shop-profit-lite.png'));
+  assert.ok(html.includes('$14.27'));assert.ok(html.includes('42.9')||html.includes('42,9'));assert.ok(html.includes('15%')||html.includes('15 %'));
+  assert.equal(urls(html).length,0,'home should not duplicate storefront tracking');
+ }
+});
+test('four localized purchase intros prioritize exactly one Lite and one Pro link, preserve all verified store destinations and place proof before demos',()=>{
+ for(const p of products.filter(x=>x.visibility==='public')){
+  for(const locale of locales){
+   const html=renderProduct(p,locale);
+   const actual=urls(html);const expected=(resolveTableSnapRelease(p).storeLinks||[]).map(x=>x.url).sort();
+   assert.deepEqual(actual.map(x=>x.origin+x.pathname).sort(),expected,p.slug+': '+locale);
+   for(const u of actual){assert.equal(u.searchParams.get('utm_source'),'hipe-showcase');assert.equal(u.searchParams.get('utm_medium'),'web');assert.equal(u.searchParams.get('utm_campaign'),p.utmCampaign||p.slug);}
+   if(!specs[p.slug]){assert.ok(!html.includes('class="priority-intro"'));continue;}
+   const spec=specs[p.slug],i=order.indexOf(locale);
+   assert.ok(html.includes('id="download"'));assert.ok(html.includes(priorityLabel[i]));assert.ok(html.includes(otherLabel[i]));
+   assert.equal(actual[0].origin+actual[0].pathname,spec.lite);
+   assert.equal(actual[1].origin+actual[1].pathname,spec.pro);
+   assert.ok(html.includes('<div class="primary-store"><a class="button"'));
+   assert.ok(html.includes('<div class="secondary-store"><a class="button"'));
+   const collapsed=html.match(/<details class="other-stores">[\s\S]*?<\/details>/)?.[0];
+   assert.ok(collapsed);assert.equal(urls(collapsed).length,p.storeLinks.length-2);
+   const intro=html.match(/<section class="product-intro priority-intro">[\s\S]*?<\/figure>/)?.[0];
+   assert.ok(intro);assert.ok(intro.includes(spec.proof));assert.ok(intro.includes('<figcaption>'));assert.ok(html.indexOf('class="purchase-proof"')<html.indexOf('class="purchase-details"'), 'proof appears before detailed copy in reading order');
+   const scope=html.indexOf('class="purchase-note"'),cta=html.indexOf('class="primary-store"');assert.ok(scope>=0&&scope<cta);
+  }
+ }
+});
