@@ -1,5 +1,6 @@
 import { english } from './translations-en.mjs';
 import { translations } from './translations-extra.mjs';
+import { serviceTranslations } from './service-copy.mjs';
 
 export const locales = ['en','vi','es','pt','fr','de','ja','ko','zh-CN','hi'];
 export const localeNames = {en:'English',vi:'Tiếng Việt',es:'Español',pt:'Português',fr:'Français',de:'Deutsch',ja:'日本語',ko:'한국어','zh-CN':'简体中文',hi:'हिन्दी'};
@@ -26,7 +27,7 @@ const liveMessages = {
   hi:['लाभ','मार्जिन','लागत वसूली बिंदु','अपरिभाषित','असंभव','इकाइयाँ','कॉलम चुने गए। फ़ॉर्मूला सेल अपॉस्ट्रॉफ़ी से सुरक्षित हैं।'],
 };
 export const liveMessage = (locale, index) => (liveMessages[locale] || liveMessages.en)[index];
-const dictionaries = {en:english,...translations};
+const dictionaries = Object.fromEntries(Object.entries({en:english,...translations}).map(([locale,dict]) => [locale,{...dict,...serviceTranslations[locale]}]));
 const entries = Object.fromEntries(Object.entries(dictionaries).map(([locale,dict]) => [locale,Object.entries(dict).sort(([a],[b]) => b.length-a.length)]));
 export function translate(value, locale = 'en') {
   if (locale === 'vi') return value;
@@ -40,7 +41,7 @@ export function localizePage(html, locale = 'en', pathname = '/', origin = siteO
   html = html.replace('<html lang="vi">', `<html lang="${locale}">`);
   if (locale !== 'vi') html = html.replace(/>([^<>]+)</g, (_, text) => `>${translate(text, locale)}<`)
     .replace(/\b(alt|aria-label|content|placeholder|value)="([^"]*)"/g, (_, attr, value) => `${attr}="${translate(value, locale)}"`);
-  if (locale !== 'en') html = html.replace(/href="(\/(?:products\/[^"]*|(?:#[^"]*)?))"/g, (_, path) => `href="${localePath(path, locale)}"`);
+  if (locale !== 'en') html = html.replace(/href="(\/(?:products\/[^"]*|services\/(?:#[^"]*)?|(?:#[^"]*)?))"/g, (_, path) => `href="${localePath(path, locale)}"`);
   const reviewLabel = {en:'In review',vi:'Bản duyệt',es:'En revisión',pt:'Em revisão',fr:'En cours de révision',de:'In Prüfung',ja:'レビュー中',ko:'검토 중','zh-CN':'审核中',hi:'समीक्षाधीन'}[locale];
   for (const label of ['Bản duyệt v1.0.0', 'Bản duyệt RC5']) {
     html = html.replaceAll(`>${translate(label, locale)}<`, `>${reviewLabel}<`);

@@ -1,5 +1,5 @@
 import { initShopProfitDemo } from './shop-profit-demo.mjs';
-import { tableToCsv, buildPrompt, validateLead } from './product-demos.mjs';
+import { tableToCsv, buildPrompt, validateLead, buildServiceBrief } from './product-demos.mjs';
 import { translate, liveMessage } from './i18n.mjs';
 
 export function initProductPage(doc = document, clipboard = globalThis.navigator?.clipboard) {
@@ -44,6 +44,25 @@ export function initProductPage(doc = document, clipboard = globalThis.navigator
     get('playbook-form').addEventListener('change', update);
     get('playbook-form').addEventListener('reset', () => { queueMicrotask(update); setTimeout(update, 0); });
     copy('copy-prompt', 'prompt-preview', 'prompt-status');
+    update();
+  }
+  if (get('service-fields')) {
+    const fields = ['kind', 'environment', 'problem', 'expected', 'deadline'];
+    const update = () => {
+      const values = Object.fromEntries(fields.map((field) => [field, get(`service-${field}`).value]));
+      get('service-brief').value = buildServiceBrief(values, locale);
+      get('copy-service-brief').disabled = false;
+      get('clear-service-brief').disabled = false;
+      get('service-copy-status').textContent = '';
+    };
+    get('service-fields').addEventListener('input', update);
+    get('service-fields').addEventListener('change', update);
+    get('clear-service-brief').addEventListener('click', () => {
+      fields.forEach((field) => { get(`service-${field}`).value = ''; });
+      update();
+      get('service-kind').focus();
+    });
+    copy('copy-service-brief', 'service-brief', 'service-copy-status');
     update();
   }
   if (get('lite-form')) {

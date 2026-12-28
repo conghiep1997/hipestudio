@@ -1,3 +1,5 @@
+import { serviceTranslations } from './service-copy.mjs';
+
 // Quote every cell and neutralize spreadsheet formulas, including hidden prefixes.
 export function csvCell(value) {
   let text = String(value);
@@ -40,4 +42,23 @@ export function validateLead(email, consent) {
   if (!value || value.length > 254 || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/u.test(value)) return { field: 'email', message: 'Nhập email hợp lệ, ví dụ ban@example.com.' };
   if (!consent) return { field: 'consent', message: 'Xác nhận bạn muốn nhận thông tin bản Lite.' };
   return null;
+}
+
+// Build plain text only. No form submission, network request, or persistence.
+export const serviceKinds = Object.freeze({
+  'excel-fix': 'Công thức / giá bán / phí Excel',
+  'csv-cleanup': 'Làm sạch CSV',
+  'report-fix': 'Tự động hóa báo cáo nhỏ',
+});
+export function buildServiceBrief(values = {}, locale = 'vi') {
+  const t = (source) => locale === 'vi' ? source : (serviceTranslations[locale] || serviceTranslations.en)[source] || source;
+  const text = (name, max) => String(values[name] ?? '').trim().slice(0, max);
+  return [
+    t('Gửi yêu cầu báo giá') + ': Custom Excel & CSV Fix',
+    t('Loại vấn đề') + ': ' + (Object.hasOwn(serviceKinds, values.kind) ? t(serviceKinds[values.kind]) : ''),
+    t('Môi trường (phiên bản Excel / hệ điều hành hoặc dấu phân cách / mã hóa CSV)') + ': ' + text('environment', 180),
+    t('Điều gì đang sai?') + ': ' + text('problem', 600),
+    t('Đầu ra mong muốn và cách kiểm tra') + ': ' + text('expected', 600),
+    t('Thời hạn mong muốn (không bắt buộc)') + ': ' + text('deadline', 120),
+  ].join('\n');
 }

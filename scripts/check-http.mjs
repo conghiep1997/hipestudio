@@ -36,6 +36,13 @@ try {
     const homeHtml = await localizedHome.text();
     assert.ok(homeHtml.includes(`<html lang="${locale}">`));
     assert.ok(homeHtml.includes('href="/hahabop/" hreflang="vi"'));
+    assert.ok(homeHtml.includes('href="' + prefix + '/services/"'));
+    const services = await fetch(address + prefix + '/services/');
+    assert.equal(services.status, 200, prefix + '/services/');
+    const serviceHtml = await services.text();
+    assert.match(serviceHtml,/Custom Excel &amp; CSV Fix/);
+    assert.match(serviceHtml,/id="service-brief"/);
+    assert.ok(serviceHtml.includes('href="https://payhip.com/HipeStudio"'));
     for (const product of products) {
       const response = await fetch(`${address}${prefix}/products/${product.slug}/`);
       assert.equal(response.status, 200, product.slug);
@@ -56,7 +63,7 @@ try {
   const origin = siteOrigin(process.env.SITE_URL || undefined);
   assert.equal(await robots.text(), 'User-agent: *\nAllow: /\nSitemap: ' + origin + '/sitemap.xml\n');
   const sitemapXml = await sitemap.text();
-  assert.equal((sitemapXml.match(/<loc>/g) || []).length, (products.length + 1) * locales.length + 1);
+  assert.equal((sitemapXml.match(/<loc>/g) || []).length, (products.length + 2) * locales.length + 1);
   assert.ok(sitemapXml.includes(`<url><loc>${origin}/hahabop/</loc></url>`));
   for (const legacy of ['/pronapper/', '/napper-chill/']) assert.ok(!sitemapXml.includes(origin + legacy), 'legacy route leaked into sitemap');
   for (const [oldPath, newPath] of [
@@ -110,7 +117,7 @@ try {
     assert.equal(response.status, 404, `${file} is excluded from the public media catalog`);
   }
   const missing = await fetch(`${address}/not-a-product/`);
-  for (const module of ['product-page.mjs', 'product-demos.mjs', 'shop-profit-demo.mjs', 'shop-profit.mjs', 'i18n.mjs', 'translations-en.mjs', 'translations-extra.mjs']) {
+  for (const module of ['product-page.mjs', 'product-demos.mjs', 'shop-profit-demo.mjs', 'shop-profit.mjs', 'i18n.mjs', 'translations-en.mjs', 'translations-extra.mjs', 'service-copy.mjs']) {
     const response = await fetch(`${address}/${module}`);
     assert.equal(response.status, 200, module);
     assert.match(response.headers.get('content-type'), /^text\/javascript/);
@@ -121,7 +128,7 @@ try {
   const missingVi = await fetch(`${address}/vi/not-a-product/`);
   assert.equal(missingVi.status, 404);
   assert.match(await missingVi.text(), /Không tìm thấy/);
-  console.log(`HTTP smoke passed: both homepages, ${products.length * locales.length} direct routes, sitemap, ${media.length} selected public media files, and localized 404s.`);
+  console.log(`HTTP smoke passed: localized homepages and services, ${products.length * locales.length} direct product routes, sitemap, ${media.length} selected public media files, and localized 404s.`);
 } finally {
   child.kill();
   if (child.exitCode === null && child.signalCode === null) await once(child, 'exit');

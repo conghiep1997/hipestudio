@@ -1,6 +1,7 @@
 import { iconSamples } from './icon-samples.mjs';
 import { csvDemo, playbookDemo } from './product-demo-templates.mjs';
 import { localizePage } from './i18n.mjs';
+import { buildServiceBrief, serviceKinds } from './product-demos.mjs';
 import { resolveTableSnapRelease } from './tablesnap-release.mjs';
 const esc = (value = '') => String(value).replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;').replaceAll('"', '&quot;').replaceAll("'", '&#39;');
 const href = (slug) => `/products/${encodeURIComponent(slug)}/`;
@@ -16,7 +17,7 @@ const trackedUrl = (baseUrl, campaign) => {
 const dimensions = { ...{"reseller-inventory-cover-130.png":[1600,900],"marketplace-profit-cover-120.png":[1280,720],"shopify-net-profit-cover-120.png":[1280,720],"irregular-budget-cover-102.png":[1600,900]}, ...{"bakery-costing-cover-130.png":[1600,900]}, ...{"indie-lite-release-110.png":[1280,900],"indie-pro-release-110.png":[1280,900]}, ...{"playbook-lite-release-110.png":[1600,1000],"playbook-pro-release-110.png":[1600,1000]}, ...{"shop-profit-lite-release-110.png":[851,780],"shop-profit-pro-guard-110.png":[1733,313],"shop-profit-pro-dashboard-110.png":[474,472],"image-kit-lite-release-130.png":[1600,980],"image-kit-pro-release-130.png":[1600,980]}, 'shop-profit-lite.png':[1170,624], 'shop-profit-pro-inputs.png':[1425,168], 'shop-profit-pro-results.png':[1429,122], 'shop-profit-scenarios.png':[1432,339], 'budget-start-here.png':[806,385], 'budget-transactions.png':[960,362], 'budget-dashboard.png':[1149,920], 'reelday-audition-v7.png':[540,1000], 'image-batch-lite.png':[1096,799], 'image-batch-pro.png':[1096,799], 'image-batch-output.png':[1100,700], 'shop-profit-pro-video-review.jpg':[960,1620], 'batch-lite-v124.png':[1082,792], 'playbook-review.jpg':[1280,960], 'indie-directory-pro-preview.png':[1280,720], 'commerce-icons-full60-overview.png':[1280,720], 'commerce-icons-full60-truck-detail.png':[1280,720], 'laser-quote-live.png':[1280,1464], 'laser-quote-focus.png':[1280,720], 'laser-quote-zoom-out.png':[1280,720], 'laser-quote-reset.png':[1280,1464], 'reseller-profit-after-sale.png':[1280,1491], 'reseller-profit-focus.png':[1280,720], 'bakery-full-preview.png':[1280,2080], 'bakery-calculation-focus.png':[1052,594], 'bakery-zoom-in-focus.png':[1280,720], 'bakery-zoom-out-overview.png':[1280,720], 'dev-utility-bytes-320.png':[320,900], 'dev-utility-bytes-1280.png':[1280,900], 'marketplace-cli-overview.png':[1280,720], 'marketplace-cli-result-focus.png':[1280,720], 'marketplace-cli-zoom-in.png':[1280,720], 'marketplace-cli-zoom-out.png':[1280,720], 'shopify-cli-overview.png':[1280,720], 'shopify-cli-result-focus.png':[1280,720], 'shopify-cli-zoom-in.png':[1280,720], 'shopify-cli-zoom-out.png':[1280,720] };
 const img = (file, alt, cls = '', actionLabel = 'Mở ảnh lớn (tab mới)') => `<a class="image-link ${cls}" href="/media/${encodeURIComponent(file)}" target="_blank" rel="noreferrer" aria-label="Mở ảnh lớn trong tab mới: ${esc(alt)}"><img src="/media/${encodeURIComponent(file)}" alt="${esc(alt)}" width="${dimensions[file][0]}" height="${dimensions[file][1]}" ${cls === 'hero-image' ? 'fetchpriority="high"' : 'loading="lazy"'}><span class="image-action" aria-hidden="true">${esc(actionLabel)}</span></a>`;
 const card = (product) => `<article class="catalog-row"><div><h3><a href="${href(product.slug)}">${esc(product.name)}</a></h3><p>${esc(product.summary)}</p>${product.showcaseMedia ? `<a class="text-link" href="${href(product.slug)}#showcase-media">${product.marketingCover ? "Xem ảnh bìa và ví dụ" : product.verifiedRelease ? "Xem ảnh kết quả" : product.showcaseMedia.video ? 'Xem ảnh và video' : 'Xem ảnh candidate'}</a>` : ''}</div><div class="row-action">${badge(product.stage)}</div></article>`;
-const header = `<header class="site-header"><a class="brand" href="/" aria-label="Hipe Studio, trang chủ"><span class="brand-mark"><img src="/media/hipe-studio.png" alt="" width="2048" height="2048"></span><span>hipe studio</span></a><nav aria-label="Điều hướng chính"><a href="/#products">Sản phẩm</a><a href="/#concepts">Concept</a><a href="/#related">Công cụ liên quan</a></nav></header>`;
+const header = `<header class="site-header"><a class="brand" href="/" aria-label="Hipe Studio, trang chủ"><span class="brand-mark"><img src="/media/hipe-studio.png" alt="" width="2048" height="2048"></span><span>hipe studio</span></a><nav aria-label="Điều hướng chính"><a href="/#products">Sản phẩm</a><a href="/#concepts">Concept</a><a href="/#related">Công cụ liên quan</a><a href="/services/">Dịch vụ</a></nav></header>`;
 const footer = (productCount) => `<footer class="site-footer"><a class="brand" href="/"><span class="brand-mark"><img src="/media/hipe-studio.png" alt="" width="2048" height="2048"></span><span>hipe studio</span></a><p>Hipe Studio · ${productCount} sản phẩm</p></footer>`;
 const layout = (title, body, extra = '', productCount = 12, description = title) => `<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#fffbf5"><meta name="description" content="${esc(description)}"><title>${esc(title)} · Hipe Studio</title><link rel="stylesheet" href="/site.css"><script type="module" src="/product-page.mjs"></script>${extra}</head><body><a class="skip-link" href="#main">Chuyển đến nội dung chính</a>${header}<main id="main">${body}</main>${footer(productCount)}</body></html>`;
 
@@ -123,7 +124,10 @@ function productPage(product, productCount = 12) {
   if (product.slug === 'product-listing-ai-playbook') content += playbookDemo();
   if (product.example && !['product-listing-ai-playbook','commerce-outline-icons'].includes(product.slug)) content += `<section class="concept-demo" id="example"><h2>${esc(product.demoTitle)}</h2><p>${product.stage === 'Concept' ? 'Minh họa giả lập' : 'Luồng mẫu'}</p><ol>${product.example.map((item)=>`<li>${esc(item)}</li>`).join('')}</ol></section>`;
   content += showcaseMediaSection(product);
-  if (product.slug === 'shop-profit-calculator' && product.verifiedRelease) content += shopProfitFaq();
+  if (product.slug === 'shop-profit-calculator' && product.verifiedRelease) {
+    content += shopProfitFaq();
+    content += '<aside class="service-callout"><p>Cần chỉnh riêng file Excel hoặc CSV?</p><a class="text-link" href="/services/">Xem dịch vụ sửa một vấn đề</a></aside>';
+  }
   const isConcept = product.group === 'Concept đang phát triển';
   const backHref = isConcept ? '/#concepts' : product.group === 'Công cụ liên quan' ? '/#related' : '/#products';
   const backLabel = isConcept ? '← Về danh mục concept' : product.group === 'Công cụ liên quan' ? '← Về công cụ liên quan' : '← Về danh mục sản phẩm';
@@ -136,6 +140,49 @@ function productPage(product, productCount = 12) {
   const bodyCopy=product.body?.trim()?`<p class="product-body">${esc(product.body)}</p>`:'';
   const intro=purchase?`<section class="product-intro priority-intro"><div class="purchase-copy">${headerCopy}${purchase.actions}</div>${purchase.proof}<div class="purchase-details">${bodyCopy}${demoLink.replace('class="button button-light"','class="text-link"')}</div></section>`:product.purchaseRequirement && buyLink ? `<section class="product-intro">${headerCopy}<p class="purchase-note business-purchase-note">${esc(product.purchaseRequirement)}</p>${buyLink}${demoLink}${bodyCopy}</section>` : `<section class="product-intro">${headerCopy}${bodyCopy}${buyLink}${demoLink}</section>`;
   return layout(product.seoTitle || product.name, `<div class="product-page"><a class="back-link" href="${backHref}">${backLabel}</a>${intro}${content}<nav class="product-pagination" aria-label="Điều hướng sản phẩm"><a href="/">← Trang chủ</a><a href="${finalHref}">${finalLabel}</a></nav></div>`, '', productCount, product.metaDescription || product.summary);
+}
+
+function servicesPage(productCount) {
+  const optionList = Object.entries(serviceKinds).map(([value,label]) => `<option value="${esc(value)}">${esc(label)}</option>`).join('');
+  return layout('Custom Excel & CSV Fix', `<div class="product-page service-page">
+    <a class="back-link" href="/#products">← Về danh mục sản phẩm</a>
+    <section class="service-intro" aria-labelledby="service-title">
+      <div><p class="service-kicker">Dịch vụ</p><h1 id="service-title">Custom Excel &amp; CSV Fix</h1><p class="service-hook">Một vấn đề Excel hoặc CSV. Một bản sửa đã kiểm thử.</p><p class="service-intro-text">Sửa một vấn đề cụ thể mà không cần làm lại toàn bộ quy trình của bạn.</p></div>
+      <aside class="service-quote"><p class="service-price">Báo giá pilot: US$25–60</p><p>Phạm vi, giá, thời gian dự kiến, đầu ra và cách nghiệm thu được thống nhất trước khi bắt đầu. Không mất phí để gửi yêu cầu báo giá.</p><a class="button button-light" href="#request-quote">Gửi yêu cầu báo giá</a></aside>
+    </section>
+    <div class="service-scope">
+      <section><h2>Phù hợp với</h2><ul><li>Một lỗi công thức, giá bán, lợi nhuận hoặc phí trong Excel.</li><li>Một tác vụ làm sạch CSV (dấu phân cách, mã hóa, cột) hoặc tự động hóa báo cáo nhỏ, chạy cục bộ.</li></ul></section>
+      <section><h2>Bạn sẽ nhận</h2><p>Bản sao workbook hoặc script đã sửa, ví dụ kiểm thử có thể lặp lại bằng dữ liệu giả lập hoặc đã ẩn thông tin, và hướng dẫn sử dụng ngắn.</p></section>
+      <section><h2>Không phù hợp với</h2><p>Xây lại toàn bộ hệ thống, kết nối live hoặc triển khai production; tư vấn thuế, kế toán hay bảng lương; bảo đảm lợi nhuận, thời hạn cố định hoặc sửa không giới hạn.</p></section>
+    </div>
+    <section class="service-request" id="request-quote" aria-labelledby="service-request-title">
+      <h2 id="service-request-title">Chuẩn bị nội dung yêu cầu</h2>
+      <p id="service-privacy" class="service-privacy">Chỉ dùng ví dụ đã ẩn thông tin hoặc giả lập. Không gửi mật khẩu, API key, dữ liệu khách hàng, ngân hàng hoặc hồ sơ riêng tư. Không cần tải tệp lên.</p>
+      <p class="service-local">Trang này chỉ tạo nội dung trong trình duyệt, không gửi hoặc lưu dữ liệu.</p>
+      <noscript><p>Nếu JavaScript tắt, sao chép mẫu bên dưới và điền trực tiếp ở Payhip.</p></noscript>
+      <div class="service-request-grid">
+        <div class="service-fields" id="service-fields" role="group" aria-labelledby="service-request-title" aria-describedby="service-privacy">
+          <div><label for="service-kind">Loại vấn đề</label><select id="service-kind" autocomplete="off"><option value="">Chọn một</option>${optionList}</select></div>
+          <div><label for="service-environment">Môi trường (phiên bản Excel / hệ điều hành hoặc dấu phân cách / mã hóa CSV)</label><input id="service-environment" type="text" maxlength="180" autocomplete="off"></div>
+          <div><label for="service-problem">Điều gì đang sai?</label><textarea id="service-problem" rows="3" maxlength="600" autocomplete="off"></textarea></div>
+          <div><label for="service-expected">Đầu ra mong muốn và cách kiểm tra</label><textarea id="service-expected" rows="3" maxlength="600" autocomplete="off"></textarea></div>
+          <div><label for="service-deadline">Thời hạn mong muốn (không bắt buộc)</label><input id="service-deadline" type="text" maxlength="120" autocomplete="off"></div>
+        </div>
+        <div class="service-output">
+          <label for="service-brief">Nội dung để sao chép</label><textarea id="service-brief" rows="12" readonly autocomplete="off">${esc(buildServiceBrief({}, 'vi'))}</textarea>
+          <div class="service-actions"><button class="button button-light" type="button" id="copy-service-brief" disabled>Sao chép nội dung yêu cầu</button><button class="button button-outline" type="button" id="clear-service-brief" disabled>Xóa nội dung</button></div>
+          <p id="service-copy-status" class="form-status" role="status" aria-live="polite"></p>
+          <p class="service-contact-note">Mở cửa hàng Hipe Studio trên Payhip, chọn Contact, dán nội dung, điền thông tin liên hệ và tự gửi. Không có thanh toán tự động.</p>
+          <a class="button" href="https://payhip.com/HipeStudio" target="_blank" rel="noopener noreferrer">Mở Hipe Studio trên Payhip</a>
+        </div>
+      </div>
+    </section>
+  </div>`, '', productCount, 'Báo giá pilot cho một vấn đề Excel hoặc CSV: US$25–60; thống nhất phạm vi và nghiệm thu trước khi làm.');
+}
+
+export function renderServices(locale = 'en', origin, productCount = 12) {
+  const html = servicesPage(productCount).replace('<a href="/services/">Dịch vụ</a>', '<a href="/services/" aria-current="page">Dịch vụ</a>');
+  return localizePage(html, locale, '/services/', origin);
 }
 
 export function renderHome(products, locale = 'en', origin) { return localizePage(home(products.map(resolveTableSnapRelease)), locale, '/', origin); }
