@@ -364,7 +364,7 @@ Object.assign(english, {
 });
 
 Object.assign(english, {
-  "Product Listing AI Playbook – Soạn nội dung bán hàng từ dữ kiện thật": "Product Listing AI Playbook – Draft listings from real product facts",
+  "Product Listing AI Playbook – Tạo prompt đăng bán từ dữ kiện thật": "Product Listing AI Playbook – Build listing prompts from real product facts",
   "Lite: một brief factual, tiêu đề, mô tả, FAQ và kiểm tra khẳng định. Duyệt thủ công, sao chép hoặc xuất TXT.": "Lite: one factual brief, title, description, FAQ and claim audit. Manual review, copy or TXT export.",
   "Pro: tối đa 100 dòng mỗi phiên, chỉnh thiết lập Etsy, Shopify, Gumroad và General; nhập/xuất brief CSV UTF-8, xuất prompt CSV và trạng thái duyệt thủ công. Không tích hợp AI hoặc model trực tiếp.": "Pro: up to 100 rows per session, editable Etsy, Shopify, Gumroad and General settings; UTF-8 CSV brief import/export, prompt CSV export and human review status. No live AI or model integration.",
   "Lite: dữ liệu mẫu và các mục cần duyệt trước khi đăng.": "Lite: sample facts and items to review before publishing.",
@@ -378,7 +378,7 @@ Object.assign(english, {
   "Excel tính giá bán tối thiểu, mức giảm tối đa và biên mục tiêu. Pro kiểm tra lãi lỗ tối đa 50 SKU; tải Lite miễn phí.": "Excel calculator for minimum prices, maximum discounts and target margins. Pro reviews profit and loss across up to 50 SKUs; download Lite free.",
   "Công cụ Windows x64 chạy cục bộ để xem kích thước, đổi tên và xử lý ảnh hàng loạt. Pro hỗ trợ công thức xử lý và đặt tên SKU.": "Local Windows x64 tool to preview dimensions, rename and process images in bulk. Pro adds editable recipes and SKU naming.",
   "Tạo prompt đăng bán từ dữ kiện thật, kiểm tra khẳng định và xuất TXT. Pro xử lý tối đa 100 brief mỗi phiên bằng CSV; không gọi AI.": "Draft product listing prompts from real facts, audit claims and export TXT. Pro handles up to 100 briefs per session with CSV; no live AI.",
-  "Lite: một bản mô tả dựa trên dữ kiện thật, tiêu đề, mô tả, FAQ và kiểm tra khẳng định. Duyệt thủ công, sao chép hoặc xuất TXT.": "Lite: one factual brief, title, description, FAQ and claim audit. Manual review, copy or TXT export.",
+  "Lite: tạo prompt từ dữ kiện bạn nhập trong một brief để hỗ trợ viết tiêu đề, mô tả, FAQ và kiểm tra khẳng định bằng trợ lý AI riêng. Sao chép hoặc xuất TXT rồi tự duyệt kết quả; không tự sinh nội dung AI hay đăng bán.": "Lite: build a prompt from one brief of facts you enter to help draft a title, description, FAQ and claim audit with your own AI assistant. Copy or export TXT, then review the output manually; it does not generate AI content or publish listings.",
   "Indie Launch Directory – Tìm nơi giới thiệu sản phẩm": "Indie Launch Directory – Find places to launch",
   "Danh mục 64 nơi giới thiệu sản phẩm indie": "64 Indie Product Launch Destinations",
   "Lite miễn phí có 10 điểm đến: 7 đã kiểm tra lại ngày 27/12/2026, 3 là dữ liệu ngày 13–14/12/2026. Pro có 64 điểm đến, gồm 16 đã kiểm tra ngày 27/12 (12 chỉnh sửa, 4 bổ sung) và 48 dữ liệu ngày 13–14/12.": "Free Lite includes 10 destinations: 7 rechecked on 27 Dec 2026, 3 from the 13–14 Dec 2026 snapshot. Pro has 64 destinations, including 16 checked on 27 Dec (12 corrected, 4 added) and 48 from 13–14 Dec.",
