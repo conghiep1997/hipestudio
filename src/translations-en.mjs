@@ -496,3 +496,8 @@ Object.assign(english, {
   "Câu hỏi trước khi tải Shop Profit": "Before downloading Shop Profit",
   "Về lựa chọn Lite và Pro": "Back to Lite and Pro options"
 });
+
+Object.assign(english, {
+  "Price Guard · dữ liệu giả lập: mục tiêu 15%; SKU-A biên 47.2%, SKU-B lỗ (−17.0%), SKU-C dưới mục tiêu (7.7%).": "Price Guard · fictional example: 15% target; SKU-A margin 47.2%, SKU-B loss (−17.0%), SKU-C below target (7.7%).",
+  "Mở bảng gốc 1733 × 313 (tab mới)": "Open original table 1733 × 313 (new tab)"
+});

@@ -101,3 +101,26 @@ test('Shop Profit purchase criteria are transparent and scoped only to this veri
  }
  assert.ok(!renderProduct({...shop,verifiedRelease:false},'en').includes('id="shop-profit-faq"'));
 });
+
+test('Price Guard original screenshot link and meaningful sample caption stay accessible across locales',()=>{
+ const shop=products.find(p=>p.slug==='shop-profit-calculator');
+ for(const locale of locales){
+  const html=renderProduct(shop,locale);
+  const guard=html.match(/<figure class="showcase-media-image shop-price-guard">[\s\S]*?<\/figure>/)?.[0];
+  assert.ok(guard,locale);
+  assert.match(guard,/href="\/media\/shop-profit-pro-guard-110\.png" target="_blank" rel="noreferrer" aria-label="[^"]*Price Guard[^"]*"/);
+  assert.match(guard,/src="\/media\/shop-profit-pro-guard-110\.png" alt="Price Guard[^"]*" width="1733" height="313"/);
+  assert.match(guard,/<span class="image-action" aria-hidden="true">[^<]*1733 × 313[^<]*<\/span>/);
+  const caption=guard.match(/<figcaption>([^<]+)<\/figcaption>/)?.[1];
+  assert.match(caption,/15\s*%/);
+  assert.match(caption,/47[.,]2\s*%/);
+  assert.match(caption,/−17[.,]0\s*%/);
+  assert.match(caption,/7[.,]7\s*%/);
+  assert.match(caption,/SKU-A/);assert.match(caption,/SKU-B/);assert.match(caption,/SKU-C/);
+  assert.equal(caption,guard.match(/alt="([^"]+)"/)[1]);
+  if(locale!=='vi')assert.ok(!guard.includes('dữ liệu giả lập'));
+ }
+ const css=fs.readFileSync(new URL('../src/site.css',import.meta.url),'utf8');
+ assert.match(css,/\.shop-price-guard \.image-action\{[^}]*min-height:44px/);
+ for(const p of products.filter(p=>p.slug!=='shop-profit-calculator'))assert.ok(!renderProduct(p,'en').includes('shop-price-guard'));
+});
