@@ -15,8 +15,8 @@ assert.deepEqual((await readdir(path.join(root, 'products'))).sort(), products.m
 assert.equal(catalog.length, 20, 'source catalog changed unexpectedly');
 assert.equal(products.length, 19, 'public catalog must contain only the 19 reviewed pages');
 assert.ok(catalog.filter(({ visibility }) => visibility !== 'public').every(({ slug }) => !products.some((product) => product.slug === slug)), 'private product leaked into the public catalog');
-for (const route of ['index.html','404.html',...products.map(({ slug }) => `products/${slug}/index.html`)]) assert.ok((await stat(path.join(root, route))).isFile(), `missing route ${route}`);
-const expected = new Set(['index.html','404.html','site.css','shop-profit.mjs','shop-profit-demo.mjs','product-page.mjs','product-demos.mjs','i18n.mjs','translations-en.mjs','translations-extra.mjs','products','hahabop','_redirects','media','assets',...locales.filter(l => l !== 'en').map(l => l.toLowerCase()),'sitemap.xml','robots.txt','googledf11d98c074555f6.html','google08c273990796fafe.html']);
+for (const route of ['index.html','404.html','services/index.html',...products.map(({ slug }) => `products/${slug}/index.html`)]) assert.ok((await stat(path.join(root, route))).isFile(), `missing route ${route}`);
+const expected = new Set(['index.html','404.html','site.css','shop-profit.mjs','shop-profit-demo.mjs','product-page.mjs','product-demos.mjs','i18n.mjs','translations-en.mjs','translations-extra.mjs','service-copy.mjs','products','services','hahabop','_redirects','media','assets',...locales.filter(l => l !== 'en').map(l => l.toLowerCase()),'sitemap.xml','robots.txt','googledf11d98c074555f6.html','google08c273990796fafe.html']);
 assert.deepEqual((await readdir(root)).sort(), [...expected].sort());
 assert.deepEqual((await readdir(path.join(root,'assets/fonts'))).sort(), ['OFL.txt','be-vietnam-pro-400-latin-ext.woff2','be-vietnam-pro-400-latin.woff2','be-vietnam-pro-700-latin-ext.woff2','be-vietnam-pro-700-latin.woff2']);
 const origin = siteOrigin(process.env.SITE_URL || undefined);
@@ -40,7 +40,7 @@ for (const [, link] of landingHtml.matchAll(/(?:href|src)="(\/[^"#]*)(?:#[^"]*)?
 const sitemap = await readFile(path.join(root, 'sitemap.xml'), 'utf8');
 const robots = await readFile(path.join(root, 'robots.txt'), 'utf8');
 assert.equal(robots, `User-agent: *\nAllow: /\nSitemap: ${origin}/sitemap.xml\n`);
-assert.equal((sitemap.match(/<loc>/g) || []).length, (products.length + 1) * locales.length + 1);
+assert.equal((sitemap.match(/<loc>/g) || []).length, (products.length + 2) * locales.length + 1);
 assert.ok(sitemap.includes(`<url><loc>${origin}/hahabop/</loc></url>`));
 for (const legacy of ['/pronapper/', '/napper-chill/']) assert.ok(!sitemap.includes(origin + legacy), 'legacy route leaked into sitemap');
 assert.match(landingHtml, /<title>HahaBop/);
@@ -65,12 +65,18 @@ assert.deepEqual(redirects, [
 ]);
 for (const locale of locales) {
   assert.deepEqual((await readdir(path.join(root, locale === 'en' ? 'products' : `${locale.toLowerCase()}/products`))).sort(), products.map(({ slug }) => slug).sort());
-  for (const route of ['/', ...products.map(({ slug }) => `/products/${slug}/`)]) {
+  for (const route of ['/', '/services/', ...products.map(({ slug }) => `/products/${slug}/`)]) {
     const localizedRoute = localePath(route, locale);
     const html = await readFile(path.join(root, localizedRoute, 'index.html'),'utf8');
     assert.ok(html.includes(`<html lang="${locale}">`));
     assert.match(html, /<title>/);
     if (route === '/') assert.ok(html.includes('href="/hahabop/" hreflang="vi"'), localizedRoute + ': missing creator hub link');
+    assert.ok(html.includes('href="' + localePath('/services/',locale) + '"'), localizedRoute + ': missing localized service navigation');
+    if (route === '/services/') {
+      assert.match(html,/id="request-quote"/);
+      assert.ok(html.includes('href="https://payhip.com/HipeStudio"'));
+      assert.doesNotMatch(html,/<form\b|type="file"|mailto:|utm_source=hipe-showcase/);
+    }
     const description = html.match(/<meta name="description" content="([^"]+)">/)?.[1];
     const title = html.match(/<title>([^<]+)<\/title>/)?.[1];
     assert.ok(description?.trim() && description !== title?.replace(/ \u00b7 Hipe Studio$/, ''), localizedRoute + ': missing distinct description');
@@ -109,4 +115,4 @@ for (const locale of locales) {
 }
 assert.match(await readFile(path.join(root,'404.html'),'utf8'),/Not found/);
 assert.match(await readFile(path.join(root,'vi/404.html'),'utf8'),/Không tìm thấy/);
-console.log(`Verified ${products.length * locales.length} product routes, localized homepages and 404s, hreflang, internal links, sitemap, and output allowlist.`);
+console.log(`Verified ${products.length * locales.length} product routes, localized homepages, services and 404s, hreflang, internal links, sitemap, and output allowlist.`);

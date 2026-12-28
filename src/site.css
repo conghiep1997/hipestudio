@@ -206,3 +206,41 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #176b
 .shop-edition-note{color:#0b1f3a;font-weight:700;font-size:14px;margin:0 0 6px}.shop-price-note{font-size:12px;line-height:1.5;color:#45586b;margin:0 0 8px;max-width:42ch}.priority-main:has(#shop-profit-pro){display:grid;grid-template-columns:minmax(0,1fr);gap:16px}.priority-main:has(#shop-profit-pro) .button{justify-self:start}.shop-faq{margin:28px 0;padding:24px;border:1px solid #d9dedc;background:#fff;color:#0b1f3a}.shop-faq h2{margin:0 0 14px;font-size:clamp(22px,3vw,30px);line-height:1.25}.shop-faq dl{margin:0 0 18px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 24px}.shop-faq dt{font-weight:700;margin-bottom:5px}.shop-faq dd{margin:0;color:#45586b;font-size:14px;line-height:1.6}.shop-faq .text-link{color:#244c70}@media(max-width:760px){.shop-faq{padding:18px}.shop-faq dl{grid-template-columns:minmax(0,1fr)}.priority-main:has(#shop-profit-pro){gap:14px}.shop-price-note{max-width:none}}
 
 .shop-price-guard .image-action{display:flex;align-items:center;min-height:44px;line-height:1.4;overflow-wrap:anywhere}.shop-price-guard figcaption{font-size:13px;line-height:1.5;overflow-wrap:anywhere}
+
+
+/* A scoped service offer, separate from the catalog purchase paths. */
+.site-header > nav:not(.language-switcher){flex-wrap:wrap}
+.site-header > nav a[aria-current="page"]{font-weight:700;text-decoration:underline;text-underline-offset:4px}
+.service-intro{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:28px;align-items:start;padding:26px 0 30px}
+.service-intro h1{font-size:clamp(34px,4.5vw,58px);line-height:1.12;letter-spacing:-.035em;margin:8px 0 14px;overflow-wrap:anywhere}
+.service-kicker{color:#244c70;font-weight:700;margin:0;font-size:14px}
+.service-hook{font-size:clamp(20px,2.5vw,26px);font-weight:700;margin:0 0 12px}
+.service-intro-text,.service-quote p,.service-scope p,.service-scope li,.service-local,.service-contact-note{color:#45586b;line-height:1.65;overflow-wrap:anywhere}
+.service-intro-text{font-size:16px;max-width:55ch;margin:0}
+.service-quote{background:#fff;border:1px solid #d9dedc;border-top:4px solid #f26a1b;padding:20px;min-width:0}
+.service-quote .service-price{font-size:21px;line-height:1.3;font-weight:700;color:#0b1f3a;margin:0 0 9px}
+.service-quote p{font-size:14px;margin:0 0 15px}
+.service-quote .button{max-width:100%;white-space:normal;text-align:center}
+.service-scope{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:0 0 28px}
+.service-scope section{background:#fff;border:1px solid #d9dedc;padding:19px;min-width:0}
+.service-scope h2{font-size:20px;margin:0 0 10px;line-height:1.35}
+.service-scope p,.service-scope li{font-size:14px;margin:0}
+.service-scope ul{margin:0;padding-inline-start:20px}.service-scope li+li{margin-top:8px}
+.service-request{border:1px solid #d9dedc;background:#fff;padding:24px;scroll-margin-top:20px}
+.service-request h2{font-size:clamp(23px,3vw,32px);line-height:1.25;margin:0 0 12px;overflow-wrap:anywhere}
+.service-privacy{font-size:14px;font-weight:650;color:#0b1f3a;background:#fff6e8;border-left:4px solid #f26a1b;padding:12px 14px;margin:0 0 10px;overflow-wrap:anywhere}
+.service-local{font-size:13px;margin:0 0 18px}
+.service-request-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;align-items:start}
+.service-fields,.service-output{min-width:0}.service-fields{display:grid;gap:14px}
+.service-request label{display:block;color:#0b1f3a;font-size:14px;font-weight:650;margin:0 0 6px;overflow-wrap:anywhere}
+.service-request input,.service-request select,.service-request textarea{display:block;width:100%;max-width:100%;min-width:0;font:inherit;font-size:14px;line-height:1.5;color:#0b1f3a;background:#fffbf5;border:1px solid #a5b2be;padding:10px 12px;min-height:44px;border-radius:3px}
+.service-request textarea{resize:vertical;min-height:90px}.service-output textarea{min-height:240px;overflow-wrap:anywhere}
+.service-request select:focus-visible,.service-request textarea:focus-visible{outline:3px solid #a74308;outline-offset:3px}
+.service-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:12px}
+.service-actions .button,.service-output>.button{max-width:100%;white-space:normal;text-align:center;cursor:pointer;min-height:44px;font-family:inherit}
+.service-actions button:disabled{cursor:not-allowed;opacity:.55}
+.service-output .form-status{margin:8px 0;min-height:20px}
+.service-contact-note{font-size:14px;margin:0 0 12px}
+.service-callout{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;border:1px solid #d9dedc;background:#fff;padding:16px 18px;margin:24px 0}
+.service-callout p{font-size:15px;font-weight:650;margin:0}.service-callout .text-link{color:#244c70;min-height:44px;display:inline-flex;align-items:center}
+@media(max-width:760px){.service-intro,.service-scope,.service-request-grid{grid-template-columns:minmax(0,1fr);gap:16px}.service-intro{padding:16px 0 24px}.service-request{padding:16px}.service-quote,.service-scope section{padding:16px}.service-actions{flex-direction:column;align-items:stretch}.service-output>.button,.service-quote .button{width:100%}.service-intro h1{font-size:clamp(28px,8vw,42px)}}
