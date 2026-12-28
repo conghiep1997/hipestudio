@@ -484,6 +484,7 @@ Object.assign(english, {
   "Lite · miễn phí · 1 SKU": "Lite · free · 1 SKU",
   "Pro · tối đa 50 SKU": "Pro · up to 50 SKUs",
   "Giá tham khảo trên Gumroad ngày 28/12/2026: $6.29 USD. Xem giá cuối tại cửa hàng.": "Reference Gumroad price on Dec 28, 2026: $6.29 USD. Check the final price at the store.",
+  "Giá tham khảo trên Whop ngày 28/12/2026: $10 USD. Xem giá cuối tại cửa hàng.": "Reference Whop price on Dec 28, 2026: $10 USD. Check the final price at the store.",
   "Shop Profit phù hợp với ai?": "Who is Shop Profit for?",
   "Lite giúp kiểm tra một SKU trước khi giảm giá. Pro so sánh tối đa 50 SKU và các kịch bản giá để phát hiện SKU lỗ hoặc dưới mục tiêu.": "Lite helps check one SKU before discounting. Pro compares up to 50 SKUs and price scenarios to identify losing or below-target SKUs.",
   "Dùng phần mềm nào?": "What software do I need?",

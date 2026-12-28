@@ -75,6 +75,9 @@ test('Shop Profit purchase criteria are transparent and scoped only to this veri
   assert.match(price,/6[.,]29/);
   assert.match(price,/2026/);
   assert.match(price,/Gumroad/);
+  const other=html.match(/<details class="other-stores">[\s\S]*?<\/details>/)?.[0];
+  assert.match(other,/shop-price-note[^>]*>[^<]*Whop[^<]*10/);
+  assert.ok(urls(other).some(u=>u.origin+u.pathname==='https://whop.com/niche-forgeh/shop-profit-margin-calculator-google-sheets-excel/'));
   const requirement=html.match(/<p class="purchase-note">([^<]+)<\/p>/)?.[1];
   assert.match(requirement,/Microsoft Excel/);assert.match(requirement,/Windows/);
   assert.match(html,/class="shop-faq" id="shop-profit-faq"/);

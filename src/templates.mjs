@@ -93,7 +93,8 @@ function priorityPurchase(product) {
   const isShop=product.slug==='shop-profit-calculator';
   const editions=isShop?'<p class="shop-edition-note">Lite · miễn phí · 1 SKU</p>':'';
   const proNote=isShop?'<p class="shop-edition-note">Pro · tối đa 50 SKU</p><p class="shop-price-note">Giá tham khảo trên Gumroad ngày 28/12/2026: $6.29 USD. Xem giá cuối tại cửa hàng.</p>':'';
-  const actions=`<section class="priority-actions" id="download" aria-label="Chọn bản tải"><p class="purchase-note">${esc(spec.note)}</p><div class="priority-main"><div class="primary-store">${editions}${storeButton(product,lite)}</div><div class="secondary-store"${isShop?' id="shop-profit-pro"':''}>${proNote}${storeButton(product,pro)}</div></div><details class="other-stores"><summary>Các cửa hàng khác</summary><div class="other-store-links">${other.map(link=>storeButton(product,link)).join(' ')}</div></details></section>`;
+  const otherNote=isShop&&other.some(link=>link.url==='https://whop.com/niche-forgeh/shop-profit-margin-calculator-google-sheets-excel/')?'<p class="shop-price-note">Giá tham khảo trên Whop ngày 28/12/2026: $10 USD. Xem giá cuối tại cửa hàng.</p>':'';
+  const actions=`<section class="priority-actions" id="download" aria-label="Chọn bản tải"><p class="purchase-note">${esc(spec.note)}</p><div class="priority-main"><div class="primary-store">${editions}${storeButton(product,lite)}</div><div class="secondary-store"${isShop?' id="shop-profit-pro"':''}>${proNote}${storeButton(product,pro)}</div></div><details class="other-stores"><summary>Các cửa hàng khác</summary>${otherNote}<div class="other-store-links">${other.map(link=>storeButton(product,link)).join(' ')}</div></details></section>`;
   return {actions, proof: `<figure class="purchase-proof"><p class="proof-kicker">Bằng chứng từ bản Lite</p>${img(proof.file,proof.alt,'hero-image')}<figcaption>${esc(proof.alt)}</figcaption></figure>`};
 }
 
