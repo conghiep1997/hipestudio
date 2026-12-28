@@ -26,9 +26,9 @@ function home(products) {
   const available = rest.filter((product) => ['Sản phẩm có sẵn', 'Sản phẩm đang duyệt'].includes(product.group) && product.slug !== 'product-image-batch-kit');
   const concepts = rest.filter((product) => product.group === 'Concept đang phát triển');
   const related = rest.filter((product) => product.group === 'Công cụ liên quan');
-  return layout("Công cụ cho shop nhỏ và người bán online", `<section class="home-intro first-sale-hero"><div class="home-hero-copy"><h1>Tính giá bán đúng mục tiêu. Chuẩn bị ảnh nhanh.</h1><div class="intro-content"><p class="lede">Công cụ tải về cho shop nhỏ và người bán độc lập. Thử bản Lite trước, rồi chọn Pro khi cần xử lý nhiều dữ liệu.</p><div class="home-actions"><a class="button button-light" href="${href(shop.slug)}#download">Thử Shop Profit Lite miễn phí</a><a class="text-link" href="${href(imageKit.slug)}#download">Thử Image Batch Lite · Trả tùy ý</a><a class="text-link" href="#products">Khám phá sản phẩm</a></div><p class="creator-link"><a class="text-link" href="/napper-chill/" hreflang="vi">Napper Chill (VI)</a></p></div></div><figure class="home-hero-proof"><div class="hero-result"><strong>$14.27</strong><span>Giá bán tối thiểu<br>Mục tiêu 15% · giảm tối đa 42.9%</span></div>${img('shop-profit-lite-release-110.png',"Bảng Excel Lite thực tế, dữ liệu mẫu USD với mục tiêu biên 15%.",'hero-image')}<figcaption>Bảng Excel Lite thực tế, dữ liệu mẫu USD với mục tiêu biên 15%.</figcaption></figure></section>
+  return layout("Công cụ cho shop nhỏ và người bán online", `<section class="home-intro first-sale-hero"><div class="home-hero-copy"><h1>Tính giá bán đúng mục tiêu. Chuẩn bị ảnh nhanh.</h1><div class="intro-content"><p class="lede">Công cụ tải về cho shop nhỏ và người bán độc lập. Thử bản Lite trước, rồi chọn Pro khi cần xử lý nhiều dữ liệu.</p><div class="home-actions"><a class="button button-light" href="${href(shop.slug)}#download">Thử Shop Profit Lite miễn phí</a><a class="text-link" href="${href(shop.slug)}#shop-profit-pro">Xem Shop Profit Pro · 50 SKU</a><a class="text-link" href="${href(imageKit.slug)}#download">Thử Image Batch Lite · Trả tùy ý</a><a class="text-link" href="#products">Khám phá sản phẩm</a></div><p class="creator-link"><a class="text-link" href="/napper-chill/" hreflang="vi">Napper Chill (VI)</a></p></div></div><figure class="home-hero-proof"><div class="hero-result"><strong>$14.27</strong><span>Giá bán tối thiểu<br>Mục tiêu 15% · giảm tối đa 42.9%</span></div>${img('shop-profit-lite-release-110.png',"Bảng Excel Lite thực tế, dữ liệu mẫu USD với mục tiêu biên 15%.",'hero-image')}<figcaption>Bảng Excel Lite thực tế, dữ liệu mẫu USD với mục tiêu biên 15%.</figcaption></figure></section>
   <section class="featured" id="products" aria-labelledby="featured-title"><h2 class="visually-hidden" id="featured-title">Sản phẩm</h2>
-    <article class="feature-shop"><div class="feature-copy"><h3><a href="${href(shop.slug)}">Shop Profit Calculator</a></h3><div class="feature-meta">${badge(shop.stage)}<span>Số liệu mẫu từ bảng tính</span></div><p>${esc(shop.summary)}</p><div class="home-feature-actions"><a class="button button-light" href="${href(shop.slug)}#download">Thử Shop Profit Lite miễn phí</a><a class="text-link" href="${href(shop.slug)}#demo">Thử với số liệu mẫu</a></div></div><div class="feature-visual">${img('shop-profit-pro-dashboard-110.png',shop.showcaseMedia.images.find(entry=>entry.file==='shop-profit-pro-dashboard-110.png').alt,'hero-image')}<p class="image-caption">${esc(shop.showcaseMedia.images.find(entry=>entry.file==='shop-profit-pro-dashboard-110.png').alt)}</p></div></article>
+    <article class="feature-shop"><div class="feature-copy"><h3><a href="${href(shop.slug)}">Shop Profit Calculator</a></h3><div class="feature-meta">${badge(shop.stage)}<span>Số liệu mẫu từ bảng tính</span></div><p>${esc(shop.summary)}</p><div class="home-feature-actions"><a class="button button-light" href="${href(shop.slug)}#download">Thử Shop Profit Lite miễn phí</a><a class="text-link" href="${href(shop.slug)}#shop-profit-pro">Xem Shop Profit Pro · 50 SKU</a><a class="text-link" href="${href(shop.slug)}#demo">Thử với số liệu mẫu</a></div></div><div class="feature-visual">${img('shop-profit-pro-dashboard-110.png',shop.showcaseMedia.images.find(entry=>entry.file==='shop-profit-pro-dashboard-110.png').alt,'hero-image')}<p class="image-caption">${esc(shop.showcaseMedia.images.find(entry=>entry.file==='shop-profit-pro-dashboard-110.png').alt)}</p></div></article>
     <article class="feature-budget"><div class="budget-heading"><h3><a href="${href(budget.slug)}">${esc(budget.name)}</a></h3><div class="feature-meta">${badge(budget.stage)}</div><p>${esc(budget.summary)}</p><a class="text-link" href="${href(budget.slug)}#walkthrough">Xem quy trình lập ngân sách</a></div><a class="budget-thumb budget-current-cover" href="${href(budget.slug)}#showcase-media"><img src="/media/${budget.showcaseMedia.images[0].file}" alt="${esc(budget.showcaseMedia.images[0].alt)}" width="${dimensions[budget.showcaseMedia.images[0].file][0]}" height="${dimensions[budget.showcaseMedia.images[0].file][1]}" loading="lazy"><small>Ảnh bìa tiếp thị · ví dụ giả lập</small></a></article>
     ${imageKit || available.length ? `<div class="catalog-list">${imageKit ? card(imageKit) : ''}${available.map(card).join('')}</div>` : ''}
   </section>
@@ -59,9 +59,9 @@ function showcaseMediaSection(product) {
 const priorityPurchaseSpecs = {
   "shop-profit-calculator": {
     "lite": "https://hipe-studio.itch.io/shop-profit-calculator-lite",
-    "pro": "https://hipe-studio.itch.io/shop-profit-calculator-pro",
+    "pro": "https://hipestudiovn.gumroad.com/l/shop-profit-calculator-pro",
     "image": "shop-profit-lite-release-110.png",
-    "note": "Excel · tự nhập dữ liệu phí và chi phí; không tự tính thuế."
+    "note": "Cần Microsoft Excel bản desktop trên Windows. Không macro; tự nhập phí và chi phí, không tính thuế."
   },
   "product-image-batch-kit": {
     "lite": "https://hipe-studio.itch.io/product-image-batch-kit-lite",
@@ -90,8 +90,21 @@ function priorityPurchase(product) {
   const proof=product.showcaseMedia?.images?.find(entry=>entry.file===spec.image);
   if(!lite||!pro||!proof) throw Error('Missing verified purchase priority evidence: '+product.slug);
   const other=product.storeLinks.filter(link=>link!==lite&&link!==pro);
-  const actions=`<section class="priority-actions" id="download" aria-label="Chọn bản tải"><p class="purchase-note">${esc(spec.note)}</p><div class="priority-main"><div class="primary-store">${storeButton(product,lite)}</div><div class="secondary-store">${storeButton(product,pro)}</div></div><details class="other-stores"><summary>Các cửa hàng khác</summary><div class="other-store-links">${other.map(link=>storeButton(product,link)).join(' ')}</div></details></section>`;
+  const isShop=product.slug==='shop-profit-calculator';
+  const editions=isShop?'<p class="shop-edition-note">Lite · miễn phí · 1 SKU</p>':'';
+  const proNote=isShop?'<p class="shop-edition-note">Pro · tối đa 50 SKU</p><p class="shop-price-note">Giá tham khảo trên Gumroad ngày 28/12/2026: $6.29 USD. Xem giá cuối tại cửa hàng.</p>':'';
+  const actions=`<section class="priority-actions" id="download" aria-label="Chọn bản tải"><p class="purchase-note">${esc(spec.note)}</p><div class="priority-main"><div class="primary-store">${editions}${storeButton(product,lite)}</div><div class="secondary-store"${isShop?' id="shop-profit-pro"':''}>${proNote}${storeButton(product,pro)}</div></div><details class="other-stores"><summary>Các cửa hàng khác</summary><div class="other-store-links">${other.map(link=>storeButton(product,link)).join(' ')}</div></details></section>`;
   return {actions, proof: `<figure class="purchase-proof"><p class="proof-kicker">Bằng chứng từ bản Lite</p>${img(proof.file,proof.alt,'hero-image')}<figcaption>${esc(proof.alt)}</figcaption></figure>`};
+}
+
+function shopProfitFaq() {
+  const items=[
+    ['Shop Profit phù hợp với ai?','Lite giúp kiểm tra một SKU trước khi giảm giá. Pro so sánh tối đa 50 SKU và các kịch bản giá để phát hiện SKU lỗ hoặc dưới mục tiêu.'],
+    ['Dùng phần mềm nào?','Giải nén tệp tải về và mở bảng XLSX bằng Microsoft Excel bản desktop trên Windows. Workbook không cần macro, tài khoản, API hoặc thuê bao riêng.'],
+    ['Có tự lấy phí và đơn hàng từ sàn không?','Không. Nhập phí và chi phí của bạn; CSV của Pro cần được nhóm theo SKU và nhập hoặc dán thủ công. Không tính thuế, tỷ giá, kế toán hoặc dòng tiền. Kết quả phụ thuộc giả định.'],
+    ['Demo và tệp tải khác nhau thế nào?','Các ảnh là kết quả thực tế từ workbook với dữ liệu giả lập. Demo trên web chỉ minh họa công thức; tệp Excel mới là sản phẩm tải về.']
+  ];
+  return `<section class="shop-faq" id="shop-profit-faq" aria-labelledby="shop-profit-faq-title"><h2 id="shop-profit-faq-title">Câu hỏi trước khi tải Shop Profit</h2><dl>${items.map(([question,answer])=>`<div><dt>${esc(question)}</dt><dd>${esc(answer)}</dd></div>`).join('')}</dl><a class="text-link" href="#download">Về lựa chọn Lite và Pro</a></section>`;
 }
 
 function productPage(product, productCount = 12) {
@@ -106,6 +119,7 @@ function productPage(product, productCount = 12) {
   if (product.slug === 'product-listing-ai-playbook') content += playbookDemo();
   if (product.example && !['product-listing-ai-playbook','commerce-outline-icons'].includes(product.slug)) content += `<section class="concept-demo" id="example"><h2>${esc(product.demoTitle)}</h2><p>${product.stage === 'Concept' ? 'Minh họa giả lập' : 'Luồng mẫu'}</p><ol>${product.example.map((item)=>`<li>${esc(item)}</li>`).join('')}</ol></section>`;
   content += showcaseMediaSection(product);
+  if (product.slug === 'shop-profit-calculator' && product.verifiedRelease) content += shopProfitFaq();
   const isConcept = product.group === 'Concept đang phát triển';
   const backHref = isConcept ? '/#concepts' : product.group === 'Công cụ liên quan' ? '/#related' : '/#products';
   const backLabel = isConcept ? '← Về danh mục concept' : product.group === 'Công cụ liên quan' ? '← Về công cụ liên quan' : '← Về danh mục sản phẩm';
