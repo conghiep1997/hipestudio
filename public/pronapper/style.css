@@ -11,17 +11,17 @@
 }
 * { box-sizing: border-box; }
 body {
-  --lavender: #d8c7ff;
+  --accent: #97451e;
   --yellow: #ffce4a;
-  --line: 1px solid #51466e;
+  --line: 1px solid #dfbd85;
   margin: auto;
   width: min(1080px, 90%);
-  background: #252139;
-  color: #f7f3e9;
+  background: #fcf3d8;
+  color: #3b2415;
   font: 16px/1.6 "Be Vietnam Pro", sans-serif;
 }
 a { color: inherit; text-decoration: none; }
-a:hover, a:focus-visible, h1 span, .brand span { color: var(--lavender); }
+a:hover, a:focus-visible, h1 span, .brand span { color: var(--accent); }
 a:focus-visible { outline: 3px solid var(--yellow); outline-offset: 4px; }
 header, .brand, .hero, nav { display: flex; align-items: center; }
 header, .hero { justify-content: space-between; }
@@ -30,9 +30,9 @@ header { padding: 22px 0; border-bottom: var(--line); }
 .brand img { border-radius: 50%; margin-right: 12px; }
 .hero { padding: clamp(48px, 6vw, 90px) 0; gap: 24px; }
 h1 { margin: 0; font-size: clamp(2rem, 4.4vw, 3.8rem); letter-spacing: -.055em; line-height: 1.18; }
-p { max-width: 490px; margin: 24px 0 30px; color: #d1cfd8; font-size: 1.1rem; }
-.cta { display: inline-flex; gap: 24px; padding: 13px 23px; background: var(--yellow); color: #252139; border-radius: 32px; font-weight: 700; }
-.cta:hover, .cta:focus-visible { background: var(--lavender); color: #252139; }
+p { max-width: 490px; margin: 24px 0 30px; color: #704a31; font-size: 1.1rem; }
+.cta { display: inline-flex; gap: 24px; padding: 13px 23px; background: var(--yellow); color: #3b2415; border-radius: 32px; font-weight: 700; }
+.cta:hover, .cta:focus-visible { background: #f7b34e; color: #3b2415; }
 .hero-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; }
 .secondary-cta { text-decoration: underline; text-underline-offset: 4px; font-weight: 600; }
 /* Display the complete identity banner; the previous mascot crop is retired. */
@@ -41,10 +41,10 @@ p { max-width: 490px; margin: 24px 0 30px; color: #d1cfd8; font-size: 1.1rem; }
 h2 { font-size: 1.4rem; letter-spacing: -.035em; }
 .tool { display: grid; grid-template-columns: 34% 1fr auto; align-items: center; gap: 20px; padding: 22px 0; border-top: var(--line); }
 .tool strong { font-size: 1.16rem; }
-.tool span, small { color: #bbb9c6; }
-.tool::after { content: "↗"; color: var(--lavender); font-size: 1.6rem; }
+.tool span, small { color: #704a31; }
+.tool::after { content: "↗"; color: var(--accent); font-size: 1.6rem; }
 footer { padding: 48px 0; }
-nav { flex-wrap: wrap; gap: 10px 26px; color: var(--lavender); margin-bottom: 24px; }
+nav { flex-wrap: wrap; gap: 10px 26px; color: var(--accent); margin-bottom: 24px; }
 nav a:hover, small a { text-decoration: underline; text-underline-offset: 4px; }
 @media (max-width: 740px) {
   header { font-size: .9rem; padding: 16px 0; }
