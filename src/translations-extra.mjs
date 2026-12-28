@@ -4076,3 +4076,39 @@ const shopFirstSaleTranslations = {
   }
 };
 for (const [locale,messages] of Object.entries(shopFirstSaleTranslations)) Object.assign(translations[locale], messages);
+
+const priceGuardAccessibilityTranslations = {
+  "es": {
+    "Price Guard · dữ liệu giả lập: mục tiêu 15%; SKU-A biên 47.2%, SKU-B lỗ (−17.0%), SKU-C dưới mục tiêu (7.7%).": "Price Guard · ejemplo ficticio: objetivo del 15%; margen de SKU-A 47,2%, pérdida de SKU-B (−17,0%), SKU-C por debajo del objetivo (7,7%).",
+    "Mở bảng gốc 1733 × 313 (tab mới)": "Abrir tabla original de 1733 × 313 (nueva pestaña)"
+  },
+  "pt": {
+    "Price Guard · dữ liệu giả lập: mục tiêu 15%; SKU-A biên 47.2%, SKU-B lỗ (−17.0%), SKU-C dưới mục tiêu (7.7%).": "Price Guard · exemplo fictício: meta de 15%; margem do SKU-A 47,2%, prejuízo no SKU-B (−17,0%), SKU-C abaixo da meta (7,7%).",
+    "Mở bảng gốc 1733 × 313 (tab mới)": "Abrir tabela original de 1733 × 313 (nova aba)"
+  },
+  "fr": {
+    "Price Guard · dữ liệu giả lập: mục tiêu 15%; SKU-A biên 47.2%, SKU-B lỗ (−17.0%), SKU-C dưới mục tiêu (7.7%).": "Price Guard · exemple fictif : objectif de 15 % ; marge du SKU-A 47,2 %, perte du SKU-B (−17,0 %), SKU-C sous l’objectif (7,7 %).",
+    "Mở bảng gốc 1733 × 313 (tab mới)": "Ouvrir le tableau original 1733 × 313 (nouvel onglet)"
+  },
+  "de": {
+    "Price Guard · dữ liệu giả lập: mục tiêu 15%; SKU-A biên 47.2%, SKU-B lỗ (−17.0%), SKU-C dưới mục tiêu (7.7%).": "Price Guard · fiktives Beispiel: Ziel 15 %; SKU-A Marge 47,2 %, SKU-B Verlust (−17,0 %), SKU-C unter dem Ziel (7,7 %).",
+    "Mở bảng gốc 1733 × 313 (tab mới)": "Originaltabelle 1733 × 313 öffnen (neuer Tab)"
+  },
+  "ja": {
+    "Price Guard · dữ liệu giả lập: mục tiêu 15%; SKU-A biên 47.2%, SKU-B lỗ (−17.0%), SKU-C dưới mục tiêu (7.7%).": "Price Guard · 架空データ例：目標15%、SKU-A 利益率47.2%、SKU-B 赤字（−17.0%）、SKU-C 目標未達（7.7%）。",
+    "Mở bảng gốc 1733 × 313 (tab mới)": "元の表1733 × 313を開く（新しいタブ）"
+  },
+  "ko": {
+    "Price Guard · dữ liệu giả lập: mục tiêu 15%; SKU-A biên 47.2%, SKU-B lỗ (−17.0%), SKU-C dưới mục tiêu (7.7%).": "Price Guard · 가상 데이터 예시: 목표 15%, SKU-A 마진 47.2%, SKU-B 손실(−17.0%), SKU-C 목표 미달(7.7%).",
+    "Mở bảng gốc 1733 × 313 (tab mới)": "원본 표 1733 × 313 열기(새 탭)"
+  },
+  "zh-CN": {
+    "Price Guard · dữ liệu giả lập: mục tiêu 15%; SKU-A biên 47.2%, SKU-B lỗ (−17.0%), SKU-C dưới mục tiêu (7.7%).": "Price Guard · 虚构数据示例：目标 15%；SKU-A 利润率 47.2%，SKU-B 亏损（−17.0%），SKU-C 低于目标（7.7%）。",
+    "Mở bảng gốc 1733 × 313 (tab mới)": "打开原始表格 1733 × 313（新标签页）"
+  },
+  "hi": {
+    "Price Guard · dữ liệu giả lập: mục tiêu 15%; SKU-A biên 47.2%, SKU-B lỗ (−17.0%), SKU-C dưới mục tiêu (7.7%).": "Price Guard · काल्पनिक उदाहरण: लक्ष्य 15%; SKU-A मार्जिन 47.2%, SKU-B घाटा (−17.0%), SKU-C लक्ष्य से कम (7.7%)।",
+    "Mở bảng gốc 1733 × 313 (tab mới)": "मूल तालिका 1733 × 313 खोलें (नया टैब)"
+  }
+};
+for (const [locale,messages] of Object.entries(priceGuardAccessibilityTranslations)) Object.assign(translations[locale], messages);
