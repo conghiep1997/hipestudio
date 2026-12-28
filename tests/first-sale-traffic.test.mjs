@@ -124,3 +124,32 @@ test('Price Guard original screenshot link and meaningful sample caption stay ac
  assert.match(css,/\.shop-price-guard \.image-action\{[^}]*min-height:44px/);
  for(const p of products.filter(p=>p.slug!=='shop-profit-calculator'))assert.ok(!renderProduct(p,'en').includes('shop-price-guard'));
 });
+
+test('Playbook Lite explicitly builds prompts for own AI, does not imply generated listings',()=>{
+ const playbook=products.find(p=>p.slug==='product-listing-ai-playbook');
+ const markers={
+  vi:['tạo prompt từ dữ kiện bạn nhập', 'trợ lý AI riêng', 'không tự sinh nội dung AI hay đăng bán','Tạo prompt đăng bán từ dữ kiện thật'],
+  en:['build a prompt from one brief', 'your own AI assistant', 'does not generate AI content or publish listings','Build listing prompts from real product facts'],
+  es:['crea un prompt', 'tu propio asistente de IA', 'no genera contenido de IA ni publica anuncios','Crea prompts para anuncios'],
+  pt:['crie um prompt', 'seu próprio assistente de IA', 'não gera conteúdo de IA nem publica anúncios','Crie prompts de anúncios'],
+  fr:['créez un prompt', 'votre propre assistant IA', 'ne génère pas de contenu IA et ne publie pas les annonces','Créer des prompts'],
+  de:['einen Prompt', 'deinem eigenen KI-Assistenten', 'erstellt keine KI-Inhalte und veröffentlicht keine Angebote','Listing-Prompts'],
+  ja:['プロンプトを作成', '自分で用意したAIアシスタント', 'AIコンテンツの自動生成や出品は行いません','出品用プロンプト作成'],
+  ko:['프롬프트를 만들어', '본인의 AI 도우미', 'AI 콘텐츠를 자동으로 생성하거나 상품을 게시하지 않습니다','판매용 프롬프트 만들기'],
+  'zh-CN':['创建提示词','你自己的 AI 助手','不自动生成 AI 内容，也不发布商品','商品文案提示词'],
+  hi:['प्रॉम्प्ट बनाएं','अपने AI सहायक','AI सामग्री स्वतः नहीं बनाता और लिस्टिंग प्रकाशित नहीं करता','लिस्टिंग प्रॉम्प्ट']
+ };
+ for(const locale of locales){
+  const home=renderHome(products,locale), detail=renderProduct(playbook,locale);
+  for(const marker of markers[locale].slice(0,3)){
+   assert.ok(home.includes(marker),locale+' home missing '+marker);
+   assert.ok(detail.includes(marker),locale+' product missing '+marker);
+  }
+  assert.ok(detail.match(/<h1>([^<]+)<\/h1>/)?.[1].includes(markers[locale][3]),locale+' misleading headline');
+  assert.ok(home.includes('TXT')&&detail.includes('TXT'),locale+' export detail lost');
+  assert.equal(playbook.storeLinks.length,6);
+  assert.equal(playbook.verifiedRelease,true);
+ }
+ assert.ok(!renderProduct(playbook,'en').includes('Draft listings from real product facts'));
+ assert.ok(!renderProduct(playbook,'vi').includes('Lite: một bản mô tả dựa trên dữ kiện thật'));
+});

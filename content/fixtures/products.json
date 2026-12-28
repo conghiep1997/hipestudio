@@ -114,7 +114,7 @@
     "group": "Sản phẩm có sẵn",
     "stage": "Đã xác minh gói tải",
     "visibility": "public",
-    "summary": "Lite: một bản mô tả dựa trên dữ kiện thật, tiêu đề, mô tả, FAQ và kiểm tra khẳng định. Duyệt thủ công, sao chép hoặc xuất TXT.",
+    "summary": "Lite: tạo prompt từ dữ kiện bạn nhập trong một brief để hỗ trợ viết tiêu đề, mô tả, FAQ và kiểm tra khẳng định bằng trợ lý AI riêng. Sao chép hoặc xuất TXT rồi tự duyệt kết quả; không tự sinh nội dung AI hay đăng bán.",
     "body": "Pro: tối đa 100 dòng mỗi phiên, chỉnh thiết lập Etsy, Shopify, Gumroad và General; nhập/xuất brief CSV UTF-8, xuất prompt CSV và trạng thái duyệt thủ công. Không tích hợp AI hoặc model trực tiếp.",
     "demoTitle": "Mô tả → nội dung → kiểm tra khẳng định",
     "example": [
@@ -151,7 +151,7 @@
       }
     ],
     "seoTitle": "Tạo prompt đăng bán và kiểm tra nội dung",
-    "headline": "Product Listing AI Playbook – Soạn nội dung bán hàng từ dữ kiện thật",
+    "headline": "Product Listing AI Playbook – Tạo prompt đăng bán từ dữ kiện thật",
     "verifiedRelease": true,
     "showcaseMedia": {
       "label": "Kết quả thực tế với dữ liệu giả lập",
