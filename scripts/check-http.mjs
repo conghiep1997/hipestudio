@@ -35,7 +35,7 @@ try {
     assert.equal(localizedHome.status, 200);
     const homeHtml = await localizedHome.text();
     assert.ok(homeHtml.includes(`<html lang="${locale}">`));
-    assert.ok(homeHtml.includes('href="/napper-chill/" hreflang="vi"'));
+    assert.ok(homeHtml.includes('href="/hahabop/" hreflang="vi"'));
     for (const product of products) {
       const response = await fetch(`${address}${prefix}/products/${product.slug}/`);
       assert.equal(response.status, 200, product.slug);
@@ -57,13 +57,23 @@ try {
   assert.equal(await robots.text(), 'User-agent: *\nAllow: /\nSitemap: ' + origin + '/sitemap.xml\n');
   const sitemapXml = await sitemap.text();
   assert.equal((sitemapXml.match(/<loc>/g) || []).length, (products.length + 1) * locales.length + 1);
-  assert.ok(sitemapXml.includes(`<url><loc>${origin}/napper-chill/</loc></url>`));
-  assert.ok(!sitemapXml.includes(origin + '/pronapper/'), 'legacy route leaked into sitemap');
+  assert.ok(sitemapXml.includes(`<url><loc>${origin}/hahabop/</loc></url>`));
+  for (const legacy of ['/pronapper/', '/napper-chill/']) assert.ok(!sitemapXml.includes(origin + legacy), 'legacy route leaked into sitemap');
   for (const [oldPath, newPath] of [
-    ['/pronapper', '/napper-chill/'], ['/pronapper/', '/napper-chill/'],
-    ['/pronapper/index.html', '/napper-chill/'], ['/pronapper/avatar.png', '/napper-chill/avatar.png'],
-    ['/pronapper/banner.png', '/napper-chill/banner.png'], ['/pronapper/style.css', '/napper-chill/style.css'],
-    ['/napper-chill', '/napper-chill/'], ['/napper-chill/index.html', '/napper-chill/'],
+    ['/pronapper', '/hahabop/'],
+    ['/pronapper/', '/hahabop/'],
+    ['/pronapper/index.html', '/hahabop/'],
+    ['/pronapper/avatar.png', '/hahabop/avatar.png'],
+    ['/pronapper/banner.png', '/hahabop/banner.png'],
+    ['/pronapper/style.css', '/hahabop/style.css'],
+    ['/napper-chill', '/hahabop/'],
+    ['/napper-chill/', '/hahabop/'],
+    ['/napper-chill/index.html', '/hahabop/'],
+    ['/napper-chill/avatar.png', '/hahabop/avatar.png'],
+    ['/napper-chill/banner.png', '/hahabop/banner.png'],
+    ['/napper-chill/style.css', '/hahabop/style.css'],
+    ['/hahabop', '/hahabop/'],
+    ['/hahabop/index.html', '/hahabop/'],
   ]) {
     const query = '?utm_source=social&utm_campaign=route-migration';
     const redirect = await fetch(address + oldPath + query, { redirect: 'manual' });
@@ -72,13 +82,15 @@ try {
     const target = await fetch(new URL(redirect.headers.get('location'), address), { redirect: 'error' });
     assert.equal(target.status, 200, oldPath + ': redirect target must be 200 without chain');
   }
-  const unrelated = await fetch(address + '/pronapper/not-a-page/', { redirect: 'manual' });
-  assert.equal(unrelated.status, 404, 'unrelated paths must not be redirected');
+  for (const route of ['/pronapper/not-a-page/', '/napper-chill/not-a-page/', '/hahabop/not-a-page/']) {
+    const unrelated = await fetch(address + route, { redirect: 'manual' });
+    assert.equal(unrelated.status, 404, 'unrelated paths must not be redirected: ' + route);
+  }
   for (const [file, type] of [['', 'text/html'], ['style.css', 'text/css'], ['avatar.png', 'image/png'], ['banner.png', 'image/png']]) {
-    const response = await fetch(address + '/napper-chill/' + file, { redirect: 'error' });
-    assert.equal(response.status, 200, '/napper-chill/' + file);
-    assert.ok(response.headers.get('content-type')?.startsWith(type), '/napper-chill/' + file);
-    assert.ok((await response.arrayBuffer()).byteLength > 0, '/napper-chill/' + file);
+    const response = await fetch(address + '/hahabop/' + file, { redirect: 'error' });
+    assert.equal(response.status, 200, '/hahabop/' + file);
+    assert.ok(response.headers.get('content-type')?.startsWith(type), '/hahabop/' + file);
+    assert.ok((await response.arrayBuffer()).byteLength > 0, '/hahabop/' + file);
   }
   const pilot = '/vi/tools/csv-validator/';
   assert.ok(!sitemapXml.includes(pilot), 'the pilot must stay out of the sitemap');
