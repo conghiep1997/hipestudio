@@ -6,7 +6,7 @@ import {locales,localePath} from '../src/i18n.mjs';
 import {resolveTableSnapRelease} from '../src/tablesnap-release.mjs';
 const products=JSON.parse(fs.readFileSync(new URL('../content/fixtures/products.json',import.meta.url)));
 const specs={
- 'shop-profit-calculator':{lite:'https://hipe-studio.itch.io/shop-profit-calculator-lite',pro:'https://hipe-studio.itch.io/shop-profit-calculator-pro',proof:'shop-profit-lite-release-110.png'},
+ 'shop-profit-calculator':{lite:'https://hipe-studio.itch.io/shop-profit-calculator-lite',pro:'https://hipestudiovn.gumroad.com/l/shop-profit-calculator-pro',proof:'shop-profit-lite-release-110.png'},
  'product-image-batch-kit':{lite:'https://hipe-studio.itch.io/product-image-batch-kit-lite',pro:'https://hipe-studio.itch.io/product-image-batch-kit-pro',proof:'image-kit-lite-release-130.png'},
  'product-listing-ai-playbook':{lite:'https://hipe-studio.itch.io/product-listing-ai-playbook-lite-v101',pro:'https://hipestudiovn.gumroad.com/l/product-listing-ai-playbook-pro',proof:'playbook-lite-release-110.png'},
  'indie-launch-directory':{lite:'https://hipe-studio.itch.io/indie-launch-directory-lite',pro:'https://hipe-studio.itch.io/indie-launch-directory-pro',proof:'indie-lite-release-110.png'}
@@ -16,17 +16,18 @@ const otherLabel=['Các cửa hàng khác','Other storefronts','Otras tiendas','
 const order=['vi','en','es','pt','fr','de','ja','ko','zh-CN','hi'];
 const homeImageLite=["Thử Image Batch Lite · Trả tùy ý", "Try Image Batch Lite · Pay what you want", "Prueba Image Batch Lite · Paga lo que quieras", "Experimente Image Batch Lite · Pague quanto quiser", "Essayer Image Batch Lite · Prix libre", "Image Batch Lite testen · Freie Preiswahl", "Image Batch Liteを試す · 支払額は自由", "Image Batch Lite 체험 · 원하는 금액 지불", "试用 Image Batch Lite · 自愿付费", "Image Batch Lite आज़माएँ · अपनी इच्छा से भुगतान"];
 const urls=html=>[...html.matchAll(/href="([^"]*utm_source=hipe-showcase[^"]*)"/g)].map(x=>new URL(x[1].replaceAll('&amp;','&')));
-test('homepage offers the free Shop Lite and pay-what-you-want Image Lite paths with verified pricing example',()=>{
+test('homepage offers Shop Lite, Shop Pro, and pay-what-you-want Image Lite paths with verified pricing example',()=>{
  for(const locale of locales){
   const html=renderHome(products,locale);
   assert.ok(html.includes(`href="${localePath('/products/shop-profit-calculator/',locale)}#download"`));
   const homeActions=html.match(/<div class="home-actions">[\s\S]*?<\/div>/)?.[0];
   assert.ok(homeActions);
   const exactLinks=[...homeActions.matchAll(/<a class="([^"]+)" href="([^"]+)">([^<]+)<\/a>/g)].map(x=>x.slice(1));
-  assert.equal(exactLinks.length,3);
+  assert.equal(exactLinks.length,4);
+  assert.deepEqual(exactLinks[1].slice(0,2),['text-link',localePath('/products/shop-profit-calculator/',locale)+'#shop-profit-pro']);
   assert.deepEqual(exactLinks[0].slice(0,2),['button button-light',localePath('/products/shop-profit-calculator/',locale)+'#download']);
-  assert.deepEqual(exactLinks[1],['text-link',localePath('/products/product-image-batch-kit/',locale)+'#download',homeImageLite[order.indexOf(locale)]]);
-  assert.deepEqual(exactLinks[2].slice(0,2),['text-link','#products']);
+  assert.deepEqual(exactLinks[2],['text-link',localePath('/products/product-image-batch-kit/',locale)+'#download',homeImageLite[order.indexOf(locale)]]);
+  assert.deepEqual(exactLinks[3].slice(0,2),['text-link','#products']);
   assert.ok(html.includes('shop-profit-lite-release-110.png'));assert.ok(!html.includes('shop-profit-lite.png'));
   assert.ok(html.includes('$14.27'));assert.ok(html.includes('42.9')||html.includes('42,9'));assert.ok(html.includes('15%')||html.includes('15 %'));
   assert.equal(urls(html).length,0,'home should not duplicate storefront tracking');
@@ -44,8 +45,13 @@ test('four localized purchase intros prioritize exactly one Lite and one Pro lin
    assert.ok(html.includes('id="download"'));assert.ok(html.includes(priorityLabel[i]));assert.ok(html.includes(otherLabel[i]));
    assert.equal(actual[0].origin+actual[0].pathname,spec.lite);
    assert.equal(actual[1].origin+actual[1].pathname,spec.pro);
-   assert.ok(html.includes('<div class="primary-store"><a class="button"'));
-   assert.ok(html.includes('<div class="secondary-store"><a class="button"'));
+   if(p.slug==='shop-profit-calculator'){
+    assert.match(html,/<div class="primary-store"><p class="shop-edition-note">[^<]+<\/p><a class="button"/);
+    assert.match(html,/<div class="secondary-store" id="shop-profit-pro"><p class="shop-edition-note">[^<]+<\/p><p class="shop-price-note">[^<]+<\/p><a class="button"/);
+   }else{
+    assert.ok(html.includes('<div class="primary-store"><a class="button"'));
+    assert.ok(html.includes('<div class="secondary-store"><a class="button"'));
+   }
    const collapsed=html.match(/<details class="other-stores">[\s\S]*?<\/details>/)?.[0];
    assert.ok(collapsed);assert.equal(urls(collapsed).length,p.storeLinks.length-2);
    const intro=html.match(/<section class="product-intro priority-intro">[\s\S]*?<\/figure>/)?.[0];
@@ -59,4 +65,39 @@ test('related-tools heading can wrap on mobile rather than force localized homep
  const css=fs.readFileSync(new URL('../src/site.css',import.meta.url),'utf8');
  assert.match(css,/@media\(max-width:760px\)\{\.related-section \.section-heading\{flex-wrap:wrap;align-items:start;gap:8px\}\.related-section \.section-heading>span\{white-space:normal;overflow-wrap:anywhere;max-width:100%\}\.related-section \.section-heading h2\{min-width:0;overflow-wrap:anywhere\}\}/);
  for(const locale of locales)assert.ok(renderHome(products,locale).includes('<section class="related-section" id="related"><div class="section-heading">'));
+});
+
+test('Shop Profit purchase criteria are transparent and scoped only to this verified release',()=>{
+ const shop=products.find(p=>p.slug==='shop-profit-calculator');
+ for(const locale of locales){
+  const html=renderProduct(shop,locale);
+  const price=html.match(/<p class="shop-price-note">([^<]+)<\/p>/)?.[1];
+  assert.match(price,/6[.,]29/);
+  assert.match(price,/2026/);
+  assert.match(price,/Gumroad/);
+  const other=html.match(/<details class="other-stores">[\s\S]*?<\/details>/)?.[0];
+  assert.match(other,/shop-price-note[^>]*>[^<]*Whop[^<]*10/);
+  assert.ok(urls(other).some(u=>u.origin+u.pathname==='https://whop.com/niche-forgeh/shop-profit-margin-calculator-google-sheets-excel/'));
+  const requirement=html.match(/<p class="purchase-note">([^<]+)<\/p>/)?.[1];
+  assert.match(requirement,/Microsoft Excel/);assert.match(requirement,/Windows/);
+  assert.match(html,/class="shop-faq" id="shop-profit-faq"/);
+  assert.equal((html.match(/<dt>/g)||[]).length,4);
+  if(locale!=='vi'){
+   assert.ok(!html.includes('Câu hỏi trước khi tải Shop Profit'));
+   assert.ok(!html.includes('Lite · miễn phí · 1 SKU'));
+  }
+ }
+ const en=renderProduct(shop,'en');
+ assert.match(en,/Lite · free · 1 SKU/);
+ assert.match(en,/Pro · up to 50 SKUs/);
+ assert.match(en,/The workbook requires no macros, account, API or separate subscription/);
+ assert.match(en,/Reference Gumroad price on Dec 28, 2026: \$6\.29 USD. Check the final price at the store/);
+ const vi=renderProduct(shop,'vi');
+ assert.match(vi,/Lite · miễn phí · 1 SKU/);
+ assert.match(vi,/Pro · tối đa 50 SKU/);
+ assert.match(vi,/Cần Microsoft Excel bản desktop trên Windows/);
+ for(const p of products.filter(p=>p.slug!=='shop-profit-calculator')){
+  assert.ok(!renderProduct(p,'en').includes('id="shop-profit-faq"'));
+ }
+ assert.ok(!renderProduct({...shop,verifiedRelease:false},'en').includes('id="shop-profit-faq"'));
 });

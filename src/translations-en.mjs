@@ -477,3 +477,22 @@ Object.assign(english, {
   "GUI offline cần Python 3.10+ có Tk · không kết nối cửa hàng · kịch bản không phải dự báo hay khuyến nghị chi tiêu.": "Offline GUI needs Python 3.10+ with Tk · no store connection · scenarios are not forecasts or spending advice.",
   "Excel hoặc nhập thủ công vào Sheets · ước tính theo ngày, không phải số dư ngân hàng hay bảo đảm tài chính.": "Excel or manual Sheets import · dated estimate, not a bank balance or financial guarantee."
 });
+
+Object.assign(english, {
+  "Xem Shop Profit Pro · 50 SKU": "Explore Shop Profit Pro · 50 SKUs",
+  "Cần Microsoft Excel bản desktop trên Windows. Không macro; tự nhập phí và chi phí, không tính thuế.": "Microsoft Excel desktop on Windows required. No macros; enter fees and costs yourself, no tax calculation.",
+  "Lite · miễn phí · 1 SKU": "Lite · free · 1 SKU",
+  "Pro · tối đa 50 SKU": "Pro · up to 50 SKUs",
+  "Giá tham khảo trên Gumroad ngày 28/12/2026: $6.29 USD. Xem giá cuối tại cửa hàng.": "Reference Gumroad price on Dec 28, 2026: $6.29 USD. Check the final price at the store.",
+  "Giá tham khảo trên Whop ngày 28/12/2026: $10 USD. Xem giá cuối tại cửa hàng.": "Reference Whop price on Dec 28, 2026: $10 USD. Check the final price at the store.",
+  "Shop Profit phù hợp với ai?": "Who is Shop Profit for?",
+  "Lite giúp kiểm tra một SKU trước khi giảm giá. Pro so sánh tối đa 50 SKU và các kịch bản giá để phát hiện SKU lỗ hoặc dưới mục tiêu.": "Lite helps check one SKU before discounting. Pro compares up to 50 SKUs and price scenarios to identify losing or below-target SKUs.",
+  "Dùng phần mềm nào?": "What software do I need?",
+  "Giải nén tệp tải về và mở bảng XLSX bằng Microsoft Excel bản desktop trên Windows. Workbook không cần macro, tài khoản, API hoặc thuê bao riêng.": "Unzip the download and open the XLSX workbook with Microsoft Excel desktop on Windows. The workbook requires no macros, account, API or separate subscription.",
+  "Có tự lấy phí và đơn hàng từ sàn không?": "Does it import fees and orders automatically?",
+  "Không. Nhập phí và chi phí của bạn; CSV của Pro cần được nhóm theo SKU và nhập hoặc dán thủ công. Không tính thuế, tỷ giá, kế toán hoặc dòng tiền. Kết quả phụ thuộc giả định.": "No. Enter your own fees and costs; Pro CSV data must be grouped by SKU and imported or pasted manually. No tax, FX, accounting or cash-flow calculations. Results depend on your assumptions.",
+  "Demo và tệp tải khác nhau thế nào?": "How does the demo differ from the download?",
+  "Các ảnh là kết quả thực tế từ workbook với dữ liệu giả lập. Demo trên web chỉ minh họa công thức; tệp Excel mới là sản phẩm tải về.": "The images show actual workbook results using fictional data. The web demo illustrates the formula only; the Excel file is the downloadable product.",
+  "Câu hỏi trước khi tải Shop Profit": "Before downloading Shop Profit",
+  "Về lựa chọn Lite và Pro": "Back to Lite and Pro options"
+});

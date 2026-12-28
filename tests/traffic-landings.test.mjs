@@ -9,7 +9,7 @@ test('verified sales landings retain marketplaces and real demos across ten loca
  for(const slug of ['shop-profit-calculator','product-image-batch-kit','product-listing-ai-playbook','indie-launch-directory']){
   const p=products.find(x=>x.slug===slug);
   assert.equal(p.verifiedRelease,true);
-  assert.equal(p.storeLinks.length,slug==='indie-launch-directory'?4:6);
+  assert.equal(p.storeLinks.length,slug==='indie-launch-directory'?4:slug==='shop-profit-calculator'?7:6);
   for(const locale of locales){
    const html=renderProduct(p,locale);
    const i=['en','es','pt','fr','de','ja','ko','zh-CN','hi'].indexOf(locale);

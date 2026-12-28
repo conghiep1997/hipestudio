@@ -11,7 +11,7 @@ const publicMedia = selectPublicMedia(publicProducts, manifest);
 
 test('public Pro and verified Lite CTA destinations are exact; HOLD products have no storefront CTAs', () => {
   const destinations = {
-    'shop-profit-calculator': ['https://hipe-studio.itch.io/shop-profit-calculator-pro', 'https://hipestudiovn.gumroad.com/l/shop-profit-calculator-pro', 'https://payhip.com/b/Pt4gU', 'https://hipe-studio.itch.io/shop-profit-calculator-lite', 'https://hipestudiovn.gumroad.com/l/shop-profit-calculator-lite', 'https://payhip.com/b/jlFhD'],
+    'shop-profit-calculator': ['https://hipe-studio.itch.io/shop-profit-calculator-pro', 'https://hipestudiovn.gumroad.com/l/shop-profit-calculator-pro', 'https://payhip.com/b/Pt4gU', 'https://whop.com/niche-forgeh/shop-profit-margin-calculator-google-sheets-excel/', 'https://hipe-studio.itch.io/shop-profit-calculator-lite', 'https://hipestudiovn.gumroad.com/l/shop-profit-calculator-lite', 'https://payhip.com/b/jlFhD'],
     'indie-launch-directory': ['https://hipe-studio.itch.io/indie-launch-directory-pro', 'https://hipestudiovn.gumroad.com/l/indie-launch-directory-60', 'https://payhip.com/b/PZeoa', 'https://hipe-studio.itch.io/indie-launch-directory-lite'],
     'product-listing-ai-playbook': ['https://hipestudiovn.gumroad.com/l/product-listing-ai-playbook-pro', 'https://payhip.com/b/WDjM8', 'https://whop.com/niche-forgeh/e-commerce-product-listing-ai-prompt-playbook/', 'https://hipestudiovn.gumroad.com/l/product-listing-ai-playbook-lite', 'https://payhip.com/b/sly1B', 'https://hipe-studio.itch.io/product-listing-ai-playbook-lite-v101'],
   };
