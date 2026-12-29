@@ -105,7 +105,9 @@
     "sellerPackageListedVersion": "1.0.2",
     "sellerPackageCandidateSha256": "13051584e43953bd9224e831c240c8e124b59e95d099bd8f8a5722dea44a021d",
     "sellerPackageListedVerification": "seller-listing-saved-redownload-incomplete",
-    "sellerPackageRedownloadVerifiedStorefronts": [],
+    "sellerPackageRedownloadVerifiedStorefronts": [
+      "https://hipestudiovn.gumroad.com/l/irregular-income-budget-2027"
+    ],
     "purchaseRequirement": "Excel hoặc nhập thủ công vào Sheets · ước tính theo ngày, không phải số dư ngân hàng hay bảo đảm tài chính."
   },
   {
@@ -527,7 +529,8 @@
     "sellerPackageCandidateSha256": "4afeb81acc0e4fcb1e1a15ad63aea720d8ab5eeb4c166352a419933c89d866fa",
     "sellerPackageListedVerification": "seller-listing-saved-redownload-incomplete",
     "sellerPackageRedownloadVerifiedStorefronts": [
-      "https://payhip.com/b/vDd9W"
+      "https://payhip.com/b/vDd9W",
+      "https://hipestudiovn.gumroad.com/l/jappep"
     ],
     "purchaseRequirement": "Trình duyệt offline · chỉ USD · lưu JSON · không đồng bộ cửa hàng hay khai thuế."
   },
