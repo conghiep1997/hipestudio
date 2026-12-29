@@ -244,3 +244,14 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #176b
 .service-callout{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;border:1px solid #d9dedc;background:#fff;padding:16px 18px;margin:24px 0}
 .service-callout p{font-size:15px;font-weight:650;margin:0}.service-callout .text-link{color:#244c70;min-height:44px;display:inline-flex;align-items:center}
 @media(max-width:760px){.service-intro,.service-scope,.service-request-grid{grid-template-columns:minmax(0,1fr);gap:16px}.service-intro{padding:16px 0 24px}.service-request{padding:16px}.service-quote,.service-scope section{padding:16px}.service-actions{flex-direction:column;align-items:stretch}.service-output>.button,.service-quote .button{width:100%}.service-intro h1{font-size:clamp(28px,8vw,42px)}}
+
+/* Static, synthetic proof for one bounded CSV correction. */
+.service-example{margin:0 0 28px;padding:24px;border:1px solid #d9dedc;background:#fff;min-width:0}
+.service-example h2{font-size:clamp(23px,3vw,32px);line-height:1.25;margin:0 0 12px;overflow-wrap:anywhere}
+.service-example p{font-size:14px;color:#45586b;line-height:1.65;margin:0 0 16px;overflow-wrap:anywhere}
+.service-example-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.service-example figure{margin:0;min-width:0;border:1px solid #d9dedc;background:#fffbf5;padding:14px}
+.service-example figcaption{font-weight:700;color:#244c70;margin:0 0 10px;overflow-wrap:anywhere}
+.service-example pre{margin:0;max-width:100%;overflow-x:auto;font-size:14px;line-height:1.6;color:#0b1f3a;direction:ltr;white-space:pre}
+.service-example .service-example-note{margin:14px 0 0}
+@media(max-width:760px){.service-example{padding:16px}.service-example-grid{grid-template-columns:minmax(0,1fr);gap:12px}.service-example figure{padding:12px}}
