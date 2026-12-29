@@ -33,7 +33,12 @@ export const serviceSource = [
   "Cần chỉnh riêng file Excel hoặc CSV?",
   "Xem dịch vụ sửa một vấn đề",
   "Báo giá pilot cho một vấn đề Excel hoặc CSV: US$25–60; thống nhất phạm vi và nghiệm thu trước khi làm.",
-  "Nếu JavaScript tắt, sao chép mẫu bên dưới và điền trực tiếp ở Payhip."
+  "Nếu JavaScript tắt, sao chép mẫu bên dưới và điền trực tiếp ở Payhip.",
+  "Ví dụ đã kiểm thử với dữ liệu giả lập",
+  "CSV trước khi sửa",
+  "CSV sau khi sửa",
+  "Chỉ xóa khoảng trắng đầu và cuối ở cột sku. Các giá trị khác, kể cả dấu phẩy trong tên và số 0 đầu chuỗi, được giữ nguyên.",
+  "Đây là ví dụ giả lập, không phải kết quả của khách hàng. Trang chỉ hiển thị ví dụ, không nhận tệp hoặc chỉnh sửa dữ liệu."
 ];
 const messages = {
   "en": [
@@ -70,7 +75,12 @@ const messages = {
     "Need a custom Excel or CSV fix?",
     "See the one-issue fix service",
     "Pilot quote for one Excel or CSV issue: US$25–60; scope and acceptance check agreed before work.",
-    "If JavaScript is off, copy the template below and fill it in directly on Payhip."
+    "If JavaScript is off, copy the template below and fill it in directly on Payhip.",
+    "Tested synthetic example",
+    "CSV before",
+    "CSV after",
+    "Only leading and trailing whitespace in the sku column is removed. Other values, including commas in names and leading zeros, are preserved.",
+    "This is a synthetic example, not a customer result. The page only displays it; it does not accept files or edit data."
   ],
   "es": [
     "Servicios",
@@ -106,7 +116,12 @@ const messages = {
     "¿Necesitas una corrección personalizada de Excel o CSV?",
     "Ver el servicio de corrección de un problema",
     "Presupuesto piloto para un problema de Excel o CSV: US$25–60; alcance y prueba acordados antes de trabajar.",
-    "Si JavaScript está desactivado, copia la plantilla de abajo y complétala directamente en Payhip."
+    "Si JavaScript está desactivado, copia la plantilla de abajo y complétala directamente en Payhip.",
+    "Ejemplo sintético probado",
+    "CSV antes",
+    "CSV después",
+    "Solo se eliminan los espacios al principio y al final de la columna sku. Se conservan los demás valores, incluidas las comas en los nombres y los ceros iniciales.",
+    "Este es un ejemplo sintético, no un resultado de un cliente. La página solo lo muestra; no acepta archivos ni edita datos."
   ],
   "pt": [
     "Serviços",
@@ -142,7 +157,12 @@ const messages = {
     "Precisa de uma correção personalizada de Excel ou CSV?",
     "Ver o serviço de correção de um problema",
     "Orçamento piloto para um problema de Excel ou CSV: US$25–60; escopo e teste combinados antes do trabalho.",
-    "Se o JavaScript estiver desativado, copie o modelo abaixo e preencha diretamente no Payhip."
+    "Se o JavaScript estiver desativado, copie o modelo abaixo e preencha diretamente no Payhip.",
+    "Exemplo sintético testado",
+    "CSV antes",
+    "CSV depois",
+    "Apenas os espaços em branco no início e no fim da coluna sku são removidos. Os demais valores, incluindo vírgulas nos nomes e zeros à esquerda, são preservados.",
+    "Este é um exemplo sintético, não um resultado de cliente. A página apenas o exibe; não aceita arquivos nem edita dados."
   ],
   "fr": [
     "Services",
@@ -178,7 +198,12 @@ const messages = {
     "Besoin d’une correction Excel ou CSV sur mesure ?",
     "Voir le service de correction d’un problème",
     "Devis pilote pour un problème Excel ou CSV : US$25–60 ; périmètre et test convenus avant le travail.",
-    "Si JavaScript est désactivé, copiez le modèle ci-dessous et complétez-le directement sur Payhip."
+    "Si JavaScript est désactivé, copiez le modèle ci-dessous et complétez-le directement sur Payhip.",
+    "Exemple synthétique testé",
+    "CSV avant",
+    "CSV après",
+    "Seuls les espaces au début et à la fin de la colonne sku sont supprimés. Les autres valeurs, y compris les virgules dans les noms et les zéros initiaux, sont conservées.",
+    "Ceci est un exemple synthétique, pas un résultat client. La page se contente de l’afficher ; elle ne reçoit aucun fichier et ne modifie pas les données."
   ],
   "de": [
     "Dienstleistungen",
@@ -214,7 +239,12 @@ const messages = {
     "Benötigst du eine individuelle Excel- oder CSV-Korrektur?",
     "Service für ein einzelnes Problem ansehen",
     "Pilotangebot für ein Excel- oder CSV-Problem: US$25–60; Umfang und Abnahme vorab vereinbaren.",
-    "Wenn JavaScript deaktiviert ist, kopiere die Vorlage unten und fülle sie direkt auf Payhip aus."
+    "Wenn JavaScript deaktiviert ist, kopiere die Vorlage unten und fülle sie direkt auf Payhip aus.",
+    "Getestetes synthetisches Beispiel",
+    "CSV vorher",
+    "CSV nachher",
+    "Nur führende und nachgestellte Leerzeichen in der Spalte sku werden entfernt. Andere Werte, einschließlich Kommas in Namen und führender Nullen, bleiben erhalten.",
+    "Dies ist ein synthetisches Beispiel, kein Kundenergebnis. Die Seite zeigt es lediglich an; sie nimmt keine Dateien an und bearbeitet keine Daten."
   ],
   "ja": [
     "サービス",
@@ -250,7 +280,12 @@ const messages = {
     "ExcelやCSVの個別修正が必要ですか？",
     "1件の問題を修正するサービスを見る",
     "ExcelまたはCSVの問題1件のパイロット見積り：US$25–60。範囲と受入テストを作業前に合意。",
-    "JavaScriptが無効の場合は、下のテンプレートをコピーしてPayhipで直接入力してください。"
+    "JavaScriptが無効の場合は、下のテンプレートをコピーしてPayhipで直接入力してください。",
+    "テスト済みの架空データ例",
+    "修正前のCSV",
+    "修正後のCSV",
+    "sku列の先頭と末尾の空白だけを削除します。名前に含まれるカンマや先頭のゼロなど、その他の値はそのまま保持します。",
+    "これは架空データの例であり、顧客の実績ではありません。このページは例を表示するだけで、ファイルの受け取りやデータの編集は行いません。"
   ],
   "ko": [
     "서비스",
@@ -286,7 +321,12 @@ const messages = {
     "Excel 또는 CSV의 맞춤 수정이 필요한가요?",
     "한 가지 문제 수정 서비스 보기",
     "Excel 또는 CSV 문제 하나의 파일럿 견적: US$25–60. 작업 전 범위와 인수 테스트 합의.",
-    "JavaScript가 꺼져 있다면 아래 양식을 복사해 Payhip에서 직접 작성하세요."
+    "JavaScript가 꺼져 있다면 아래 양식을 복사해 Payhip에서 직접 작성하세요.",
+    "테스트한 가상 데이터 예시",
+    "수정 전 CSV",
+    "수정 후 CSV",
+    "sku 열의 앞뒤 공백만 제거합니다. 이름에 포함된 쉼표와 앞자리 0 등 다른 값은 그대로 유지합니다.",
+    "고객 사례가 아닌 가상 데이터 예시입니다. 이 페이지는 예시만 표시하며 파일을 받거나 데이터를 수정하지 않습니다."
   ],
   "zh-CN": [
     "服务",
@@ -322,7 +362,12 @@ const messages = {
     "需要自定义 Excel 或 CSV 修复？",
     "查看单个问题修复服务",
     "一个 Excel 或 CSV 问题的试点报价：US$25–60；开工前约定范围和验收测试。",
-    "如果 JavaScript 已禁用，请复制下方模板并直接在 Payhip 填写。"
+    "如果 JavaScript 已禁用，请复制下方模板并直接在 Payhip 填写。",
+    "经测试的合成数据示例",
+    "修复前的 CSV",
+    "修复后的 CSV",
+    "只移除 sku 列首尾的空白字符。其他值（包括名称中的逗号和前导零）保持不变。",
+    "这是合成数据示例，并非客户成果。此页面仅展示示例，不接收文件或编辑数据。"
   ],
   "hi": [
     "सेवाएँ",
@@ -358,7 +403,12 @@ const messages = {
     "Excel या CSV में कस्टम सुधार चाहिए?",
     "एक समस्या सुधार सेवा देखें",
     "एक Excel या CSV समस्या का पायलट कोटेशन: US$25–60; काम से पहले दायरा और स्वीकार्यता परीक्षण तय करें।",
-    "JavaScript बंद होने पर नीचे का टेम्पलेट कॉपी करें और Payhip पर सीधे भरें।"
+    "JavaScript बंद होने पर नीचे का टेम्पलेट कॉपी करें और Payhip पर सीधे भरें।",
+    "परीक्षित काल्पनिक डेटा उदाहरण",
+    "बदलाव से पहले CSV",
+    "बदलाव के बाद CSV",
+    "केवल sku कॉलम के शुरू और अंत का खाली स्थान हटाया जाता है। नामों में मौजूद कॉमा और शुरुआत के शून्य सहित बाकी मान ज्यों के त्यों रहते हैं।",
+    "यह काल्पनिक उदाहरण है, किसी ग्राहक का परिणाम नहीं। पृष्ठ केवल उदाहरण दिखाता है; यह फ़ाइल नहीं लेता और डेटा संपादित नहीं करता।"
   ]
 };
 export const serviceTranslations = Object.fromEntries(Object.entries(messages).map(([locale, values]) => {

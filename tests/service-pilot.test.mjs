@@ -108,3 +108,25 @@ test('clipboard denial leaves brief selected for manual copy and local text inta
  assert.ok(h.nodes['service-brief'].value.includes('Ví dụ giả lập 3 dòng'));
  assert.match(h.nodes['service-copy-status'].textContent,/Chưa sao chép được/);
 });
+
+test('service CSV preview is a localized, static synthetic before/after proof',()=>{
+ const expectedBefore='sku,name,amount\n&quot; A &quot;,&quot; x, y &quot;,001\nB,  note ,0';
+ const expectedAfter='sku,name,amount\nA,&quot; x, y &quot;,001\nB,  note ,0';
+ for(const locale of locales){
+  const html=renderServices(locale,'https://hipestudio.xyz',products.length);
+  const match=html.match(/<section class="service-example"[^>]*>([\s\S]*?)<\/section>/);
+  assert.ok(match,locale);
+  const section=match[1],t=source=>translate(source,locale);
+  assert.ok(section.includes('<h2 id="service-example-title">'+t('Ví dụ đã kiểm thử với dữ liệu giả lập')+'</h2>'),locale);
+  assert.ok(section.includes('<figcaption>'+t('CSV trước khi sửa')+'</figcaption>'),locale);
+  assert.ok(section.includes('<figcaption>'+t('CSV sau khi sửa')+'</figcaption>'),locale);
+  assert.ok(section.includes(t('Đây là ví dụ giả lập, không phải kết quả của khách hàng. Trang chỉ hiển thị ví dụ, không nhận tệp hoặc chỉnh sửa dữ liệu.')),locale);
+  assert.ok(section.includes(t('Chỉ xóa khoảng trắng đầu và cuối ở cột sku. Các giá trị khác, kể cả dấu phẩy trong tên và số 0 đầu chuỗi, được giữ nguyên.')),locale);
+  assert.deepEqual([...section.matchAll(/<pre><code translate="no">([\s\S]*?)<\/code><\/pre>/g)].map(m=>m[1]),[expectedBefore,expectedAfter],locale);
+  assert.doesNotMatch(section,/<(?:form|input|select|textarea|button|script|iframe|a)\b|href=|src=|https?:\/\//,locale);
+  assert.ok(html.indexOf('id="service-example"')<html.indexOf('id="request-quote"'),locale);
+ }
+ const css=fs.readFileSync(new URL('../src/site.css',import.meta.url),'utf8');
+ assert.match(css,/\.service-example pre\{[^}]*overflow-x:auto/);
+ assert.match(css,/@media\(max-width:760px\)\{\.service-example\{[^}]*\}\.service-example-grid\{grid-template-columns:minmax\(0,1fr\)/);
+});

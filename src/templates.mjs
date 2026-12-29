@@ -142,6 +142,12 @@ function productPage(product, productCount = 12) {
   return layout(product.seoTitle || product.name, `<div class="product-page"><a class="back-link" href="${backHref}">${backLabel}</a>${intro}${content}<nav class="product-pagination" aria-label="Điều hướng sản phẩm"><a href="/">← Trang chủ</a><a href="${finalHref}">${finalLabel}</a></nav></div>`, '', productCount, product.metaDescription || product.summary);
 }
 
+// Synthetic fixture independently checked against the local CSV correction sample.
+const serviceCsvExample = Object.freeze({
+  before: 'sku,name,amount\n" A "," x, y ",001\nB,  note ,0',
+  after: 'sku,name,amount\nA," x, y ",001\nB,  note ,0',
+});
+
 function servicesPage(productCount) {
   const optionList = Object.entries(serviceKinds).map(([value,label]) => `<option value="${esc(value)}">${esc(label)}</option>`).join('');
   return layout('Custom Excel & CSV Fix', `<div class="product-page service-page">
@@ -155,6 +161,15 @@ function servicesPage(productCount) {
       <section><h2>Bạn sẽ nhận</h2><p>Bản sao workbook hoặc script đã sửa, ví dụ kiểm thử có thể lặp lại bằng dữ liệu giả lập hoặc đã ẩn thông tin, và hướng dẫn sử dụng ngắn.</p></section>
       <section><h2>Không phù hợp với</h2><p>Xây lại toàn bộ hệ thống, kết nối live hoặc triển khai production; tư vấn thuế, kế toán hay bảng lương; bảo đảm lợi nhuận, thời hạn cố định hoặc sửa không giới hạn.</p></section>
     </div>
+    <section class="service-example" id="service-example" aria-labelledby="service-example-title">
+      <h2 id="service-example-title">Ví dụ đã kiểm thử với dữ liệu giả lập</h2>
+      <p>Chỉ xóa khoảng trắng đầu và cuối ở cột sku. Các giá trị khác, kể cả dấu phẩy trong tên và số 0 đầu chuỗi, được giữ nguyên.</p>
+      <div class="service-example-grid">
+        <figure><figcaption>CSV trước khi sửa</figcaption><pre><code translate="no">${esc(serviceCsvExample.before)}</code></pre></figure>
+        <figure><figcaption>CSV sau khi sửa</figcaption><pre><code translate="no">${esc(serviceCsvExample.after)}</code></pre></figure>
+      </div>
+      <p class="service-example-note">Đây là ví dụ giả lập, không phải kết quả của khách hàng. Trang chỉ hiển thị ví dụ, không nhận tệp hoặc chỉnh sửa dữ liệu.</p>
+    </section>
     <section class="service-request" id="request-quote" aria-labelledby="service-request-title">
       <h2 id="service-request-title">Chuẩn bị nội dung yêu cầu</h2>
       <p id="service-privacy" class="service-privacy">Chỉ dùng ví dụ đã ẩn thông tin hoặc giả lập. Không gửi mật khẩu, API key, dữ liệu khách hàng, ngân hàng hoặc hồ sơ riêng tư. Không cần tải tệp lên.</p>
