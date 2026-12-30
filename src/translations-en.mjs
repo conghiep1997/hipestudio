@@ -107,14 +107,14 @@ Về trang chủ Hipe Studio|Return to Hipe Studio home
 Bản Lite giữ phép tính gọn trong một trang; Pro mở rộng sang danh mục và kịch bản. Ảnh là bản xuất từ bảng tính Excel thật. Mẫu tương tác bên dưới tính ở trình duyệt và không lưu dữ liệu.|Lite keeps the calculation on one page; Pro adds a product catalog and scenarios. The images come from real Excel spreadsheets. The interactive sample runs in your browser without saving data.
 Thay số để xem lợi nhuận|Change the numbers to see your profit
 Đặt lại mẫu|Reset sample
-Số liệu chỉ nằm trong trang này. Vận chuyển là tổng khoản của cả lô, không phải chi phí cho từng đơn vị. Công thức trừ phí sàn, giá vốn và các khoản chi đã nhập.|Your numbers stay on this page. Shipping is the total for the batch. The formula subtracts platform fees, product costs, and the expenses you enter.
+Số liệu chỉ nằm trong trang này. Nhập mức giảm do người bán chịu và tổng tiền vận chuyển cả lô. Demo áp dụng tỷ lệ phí biến đổi bạn nhập trên doanh thu sau giảm giá. Cơ sở tính phí thực tế tùy sàn; demo không tính thuế và không phải báo cáo đối soát thanh toán.|Your numbers stay on this page. Enter the seller-funded discount and total batch shipping. The demo applies your entered variable fee rate to sales after the discount. Actual fee bases vary by platform; this excludes tax and is not a settlement report.
 Giá và đơn hàng|Pricing and orders
 Số đơn vị|Units
 Giá niêm yết mỗi đơn vị ($)|List price per unit ($)
-Giảm giá (%)|Discount (%)
-Chi phí theo đơn vị|Per-unit costs
+Giảm giá do người bán chịu (%)|Seller-funded discount (%)
+Giá vốn và phí biến đổi|Product cost and variable fee
 Chi phí mỗi đơn vị ($)|Cost per unit ($)
-Phí sàn (%)|Platform fee (%)
+Phí sàn biến đổi (%)|Variable platform fee (%)
 Chi phí cho cả lô|Batch costs
 Phí cố định ($)|Fixed fee ($)
 Vận chuyển (tổng cho lô, $)|Shipping (batch total, $)
@@ -124,7 +124,7 @@ Lợi nhuận sau chi phí|Profit after costs
 Biên lợi nhuận|Profit margin
 Điểm hòa vốn|Break-even point
 đơn vị|units
-Theo công thức bảng tính: lợi nhuận = doanh thu sau giảm giá − phí biến đổi − chi phí đơn vị − phí cố định − vận chuyển − hoàn tiền − quảng cáo.|Spreadsheet formula: profit = sales after discounts − variable fees − unit costs − fixed fees − shipping − refunds − advertising.
+Công thức demo (làm tròn tiền đến cent): doanh thu gộp = số đơn vị × giá niêm yết mỗi đơn vị; khoản giảm = doanh thu gộp × tỷ lệ giảm do người bán chịu. Doanh thu sau giảm giá = doanh thu gộp − khoản giảm; phí biến đổi = doanh thu sau giảm giá × tỷ lệ phí nhập. Lợi nhuận ước tính = doanh thu sau giảm giá − phí biến đổi − (số đơn vị × chi phí mỗi đơn vị) − phí cố định − vận chuyển cả lô − hoàn tiền − quảng cáo.|Demo calculation (money rounded to cents): gross sales = units × list price per unit; discount = gross sales × seller-funded discount rate. Net sales = gross sales − discount; variable fee = net sales × entered fee rate. Estimated profit = net sales − variable fee − (units × unit cost) − fixed fee − batch shipping − refunds − advertising.
 Pro · mẫu giả lập: 10 đơn vị, giá $25 và chi phí đơn vị $8|Pro · sample: 10 units, $25 price, and $8 unit cost
 Pro · cùng dòng mẫu: lợi nhuận $118, biên 47.2%, hòa vốn 2 đơn vị|Pro · same sample: $118 profit, 47.2% margin, break even at 2 units
 Pro · kịch bản tính trong Excel: tăng giá lên $27.50 cho lợi nhuận $140.50; giảm giá 15% cho $84.25|Pro · Excel scenarios: raising the price to $27.50 gives $140.50 profit; a 15% discount gives $84.25
@@ -486,7 +486,7 @@ Object.assign(english, {
   "Giá tham khảo trên Gumroad ngày 28/12/2026: $6.29 USD. Xem giá cuối tại cửa hàng.": "Reference Gumroad price on Dec 28, 2026: $6.29 USD. Check the final price at the store.",
   "Giá tham khảo trên Whop ngày 28/12/2026: $10 USD. Xem giá cuối tại cửa hàng.": "Reference Whop price on Dec 28, 2026: $10 USD. Check the final price at the store.",
   "Shop Profit phù hợp với ai?": "Who is Shop Profit for?",
-  "Lite giúp kiểm tra một SKU trước khi giảm giá. Pro so sánh tối đa 50 SKU và các kịch bản giá để phát hiện SKU lỗ hoặc dưới mục tiêu.": "Lite helps check one SKU before discounting. Pro compares up to 50 SKUs and price scenarios to identify losing or below-target SKUs.",
+  "Lite giúp kiểm tra một SKU trước khi giảm giá. Pro dùng Price Guard để so sánh tối đa 50 SKU đã được nhóm trước, nhằm phát hiện SKU lỗ hoặc dưới mục tiêu.": "Lite helps check one SKU before discounting. Pro compares up to 50 already-grouped SKUs in Price Guard to identify losses and items below target.",
   "Dùng phần mềm nào?": "What software do I need?",
   "Giải nén tệp tải về và mở bảng XLSX bằng Microsoft Excel bản desktop trên Windows. Workbook không cần macro, tài khoản, API hoặc thuê bao riêng.": "Unzip the download and open the XLSX workbook with Microsoft Excel desktop on Windows. The workbook requires no macros, account, API or separate subscription.",
   "Có tự lấy phí và đơn hàng từ sàn không?": "Does it import fees and orders automatically?",

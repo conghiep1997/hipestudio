@@ -31,7 +31,7 @@ test('reviewed translations preserve brand and critical financial terms', () => 
   assert.match(translations.hi['47.2% biên · hòa vốn 2 đơn vị'], /लागत वसूली/);
   assert.match(translations.ja['Thời gian dự phòng'], /資金/);
   assert.match(translations.ko['Thời gian dự phòng'], /자금/);
-  assert.doesNotMatch(translations.ko['Số liệu chỉ nằm trong trang này. Vận chuyển là tổng khoản của cả lô, không phải chi phí cho từng đơn vị. Công thức trừ phí sàn, giá vốn và các khoản chi đã nhập.'], /전화번호/);
+  assert.doesNotMatch(translations.ko['Số liệu chỉ nằm trong trang này. Nhập mức giảm do người bán chịu và tổng tiền vận chuyển cả lô. Demo áp dụng tỷ lệ phí biến đổi bạn nhập trên doanh thu sau giảm giá. Cơ sở tính phí thực tế tùy sàn; demo không tính thuế và không phải báo cáo đối soát thanh toán.'], /전화번호/);
 });
 
  test('rendered copy hides version identifiers in every locale', () => {
