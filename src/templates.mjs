@@ -150,13 +150,33 @@ const serviceCsvExample = Object.freeze({
   after: 'sku,name,amount\nA," x, y ",001\nB,  note ,0',
 });
 
-function servicesPage(productCount) {
+function quoteActions(locale) {
+  const copy = {
+    en: {
+      quote: 'Prepare a quote request',
+      helper: 'Copy your brief and send it yourself via Payhip Contact.',
+      scope: 'One redacted catalog PDF with selectable text. Up to 4 pages, 30 rows and 8 columns. 2 days · 1 revision · No scans or OCR.',
+      link: 'View $15 PDF scope & CSV sample',
+    },
+    vi: {
+      quote: 'Soạn yêu cầu báo giá',
+      helper: 'Sao chép nội dung và tự gửi qua mục Contact trên Payhip.',
+      scope: 'Một PDF danh mục đã ẩn thông tin nhạy cảm, có thể chọn văn bản. Tối đa 4 trang, 30 dòng và 8 cột. 2 ngày · 1 lần chỉnh sửa · Không nhận bản quét hoặc OCR.',
+      link: 'Xem phạm vi gói PDF 15 USD và mẫu CSV',
+    },
+  }[locale];
+  if (!copy) return '<a class="button button-light" href="#request-quote">Gửi yêu cầu báo giá</a><a class="text-link service-pdf-link" href="#pdf-service-proof">Chuyển bảng danh mục PDF: US$15. Xem ví dụ và gói dịch vụ.</a>';
+  return `<a class="button button-light" href="#request-quote">${esc(copy.quote)}</a><p><small>${esc(copy.helper)}</small></p>
+    <div class="service-pdf-card"><a class="text-link service-pdf-link" href="#pdf-service-proof">${esc(copy.link)}</a><p>${esc(copy.scope)}</p></div>`;
+}
+
+function servicesPage(productCount, locale) {
   const optionList = Object.entries(serviceKinds).map(([value,label]) => `<option value="${esc(value)}">${esc(label)}</option>`).join('');
   return layout('Custom Excel & CSV Fix', `<div class="product-page service-page">
     <a class="back-link" href="/#products">← Về danh mục sản phẩm</a>
     <section class="service-intro" aria-labelledby="service-title">
       <div><p class="service-kicker">Dịch vụ</p><h1 id="service-title">Custom Excel &amp; CSV Fix</h1><p class="service-hook">Một vấn đề Excel hoặc CSV. Một bản sửa đã kiểm thử.</p><p class="service-intro-text">Sửa một vấn đề cụ thể mà không cần làm lại toàn bộ quy trình của bạn.</p></div>
-      <aside class="service-quote"><p class="service-price">Báo giá pilot: US$25–60</p><p>Phạm vi, giá, thời gian dự kiến, đầu ra và cách nghiệm thu được thống nhất trước khi bắt đầu. Không mất phí để gửi yêu cầu báo giá.</p><a class="button button-light" href="#request-quote">Gửi yêu cầu báo giá</a><a class="text-link service-pdf-link" href="#pdf-service-proof">Chuyển bảng danh mục PDF: US$15. Xem ví dụ và gói dịch vụ.</a></aside>
+      <aside class="service-quote"><p class="service-price">Báo giá pilot: US$25–60</p><p>Phạm vi, giá, thời gian dự kiến, đầu ra và cách nghiệm thu được thống nhất trước khi bắt đầu. Không mất phí để gửi yêu cầu báo giá.</p>${quoteActions(locale)}</aside>
     </section>
     <div class="service-scope">
       <section><h2>Phù hợp với</h2><ul><li>Một lỗi công thức, giá bán, lợi nhuận hoặc phí trong Excel.</li><li>Một tác vụ làm sạch CSV (dấu phân cách, mã hóa, cột) hoặc tự động hóa báo cáo nhỏ, chạy cục bộ.</li></ul></section>
@@ -219,7 +239,7 @@ const serviceMetadata = {
 };
 
 export function renderServices(locale = 'en', origin, productCount = 12) {
-  const html = servicesPage(productCount).replace('<a href="/services/">Dịch vụ</a>', '<a href="/services/" aria-current="page">Dịch vụ</a>');
+  const html = servicesPage(productCount, locale).replace('<a href="/services/">Dịch vụ</a>', '<a href="/services/" aria-current="page">Dịch vụ</a>');
   const localized = localizePage(html, locale, '/services/', origin);
   const [heading, summary] = serviceMetadata[locale];
   const title = esc(heading + ' · Hipe Studio'), description = esc(summary);
