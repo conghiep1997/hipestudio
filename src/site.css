@@ -259,3 +259,16 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #176b
 /* Only the synthetic n8n source-guard proof may wrap long literal URLs. */
 #n8n-source-guard{min-width:0;overflow-wrap:anywhere}
 #n8n-source-guard dl>div{min-width:0}
+
+/* Laser quote: compact static example; scoped to its single detail page. */
+#laser-quote-example{min-width:0;overflow-wrap:anywhere;margin:12px 0 16px;padding:14px 16px;background:#fff;border:1px solid #d9dedc;border-radius:8px;color:#0b1f3a;scroll-margin-top:24px}
+#laser-quote-example h2{margin:0 0 4px;font-size:clamp(17px,3vw,22px);line-height:1.25}
+#laser-quote-example .laser-proof-note{font-size:12px;line-height:1.4;color:#45586b;margin:5px 0}
+#laser-quote-example dl{margin:8px 0;display:grid;grid-template-columns:minmax(0,1fr);gap:2px}
+#laser-quote-example dl>div{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;align-items:baseline;min-width:0}
+#laser-quote-example dt{min-width:0;font-size:13px;color:#45586b}
+#laser-quote-example dd{margin:0;font-size:16px;white-space:nowrap;font-variant-numeric:tabular-nums;font-weight:700}
+#laser-quote-example .laser-proof-profit{margin-top:4px;padding-top:5px;border-top:1px solid #d9dedc}
+#laser-quote-example .laser-proof-profit dt,#laser-quote-example .laser-proof-profit dd{color:#8d3d06;font-weight:750}
+.product-intro a[href="#laser-quote-example"]{min-height:44px;margin-top:8px}
+@media(max-width:760px){.laser-quote-intro{padding-top:20px}.laser-quote-intro h1{font-size:clamp(30px,8.5vw,40px);line-height:1.12}.laser-quote-intro .lede{font-size:16px;margin-top:10px}#laser-quote-example{padding:12px;margin-top:10px}}

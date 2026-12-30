@@ -518,3 +518,14 @@ Object.assign(english, {
   "Ba workflow gốc đã được nhập và xuất trong n8n 2.50.20 ở lần kiểm thử trước; ví dụ này chỉ chạy lại Code node với dữ liệu giả lập.": "The three original workflows were imported and exported in n8n 2.50.20 during earlier QA; this example only replays a Code node with synthetic data.",
   "Chưa kiểm thử RSS, Google Sheets hoặc model trực tiếp. So khớp nguồn dẫn không chứng minh nội dung đúng; cần người kiểm duyệt.": "Live RSS, Google Sheets and model integrations have not been tested. Matching a source link does not verify the content; human review is required."
 });
+
+// Scoped Laser static quote proof; fictional figures only.
+Object.assign(english, {
+  "Ví dụ giả lập · 10 sản phẩm. Không phải giá mua công cụ, bản demo chạy trực tiếp hay thu nhập cam kết.": "Fictional example · 10 units. Not the tool’s purchase price, a live demo or promised earnings.",
+  "Tổng giá báo (đơn hàng)": "Total quoted price (order)",
+  "Giá báo mỗi sản phẩm": "Quoted price per unit",
+  "Chi phí đã nhập (đơn hàng)": "Entered costs (order)",
+  "Phí ước tính (đơn hàng)": "Estimated fees (order)",
+  "Lợi nhuận ước tính (đơn hàng)": "Estimated profit (order)",
+  "Hãy nhập chi phí và phí của chính đơn hàng; kết quả chỉ là ước tính, không bảo đảm thu nhập.": "Use your own job costs and fee inputs; results are estimates, not promised earnings."
+});

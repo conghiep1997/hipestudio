@@ -4226,3 +4226,80 @@ const n8nGuardProofTranslations = {
   }
 };
 for (const [locale,messages] of Object.entries(n8nGuardProofTranslations)) Object.assign(translations[locale], messages);
+
+// Scoped Laser static quote proof; native-language review pending.
+const laserQuoteCardTranslations = {
+  "es": {
+    "Ví dụ giả lập · 10 sản phẩm. Không phải giá mua công cụ, bản demo chạy trực tiếp hay thu nhập cam kết.": "Ejemplo ficticio · 10 unidades. No es el precio de compra de la herramienta, una demostración en directo ni una promesa de ingresos.",
+    "Tổng giá báo (đơn hàng)": "Precio total cotizado (pedido)",
+    "Giá báo mỗi sản phẩm": "Precio cotizado por unidad",
+    "Chi phí đã nhập (đơn hàng)": "Costes introducidos (pedido)",
+    "Phí ước tính (đơn hàng)": "Comisiones estimadas (pedido)",
+    "Lợi nhuận ước tính (đơn hàng)": "Beneficio estimado (pedido)",
+    "Hãy nhập chi phí và phí của chính đơn hàng; kết quả chỉ là ước tính, không bảo đảm thu nhập.": "Introduce los costes y comisiones de tu propio trabajo; los resultados son estimaciones, no ingresos garantizados."
+  },
+  "pt": {
+    "Ví dụ giả lập · 10 sản phẩm. Không phải giá mua công cụ, bản demo chạy trực tiếp hay thu nhập cam kết.": "Exemplo fictício · 10 unidades. Não é o preço de compra da ferramenta, uma demonstração ao vivo nem uma promessa de ganhos.",
+    "Tổng giá báo (đơn hàng)": "Preço total do orçamento (pedido)",
+    "Giá báo mỗi sản phẩm": "Preço orçado por unidade",
+    "Chi phí đã nhập (đơn hàng)": "Custos informados (pedido)",
+    "Phí ước tính (đơn hàng)": "Taxas estimadas (pedido)",
+    "Lợi nhuận ước tính (đơn hàng)": "Lucro estimado (pedido)",
+    "Hãy nhập chi phí và phí của chính đơn hàng; kết quả chỉ là ước tính, không bảo đảm thu nhập.": "Informe os custos e taxas do seu próprio trabalho; os resultados são estimativas, não ganhos garantidos."
+  },
+  "fr": {
+    "Ví dụ giả lập · 10 sản phẩm. Không phải giá mua công cụ, bản demo chạy trực tiếp hay thu nhập cam kết.": "Exemple fictif · 10 unités. Ce n’est ni le prix d’achat de l’outil, ni une démonstration en direct, ni une promesse de revenus.",
+    "Tổng giá báo (đơn hàng)": "Total du devis (commande)",
+    "Giá báo mỗi sản phẩm": "Prix du devis par unité",
+    "Chi phí đã nhập (đơn hàng)": "Coûts saisis (commande)",
+    "Phí ước tính (đơn hàng)": "Frais estimés (commande)",
+    "Lợi nhuận ước tính (đơn hàng)": "Bénéfice estimé (commande)",
+    "Hãy nhập chi phí và phí của chính đơn hàng; kết quả chỉ là ước tính, không bảo đảm thu nhập.": "Saisissez vos propres coûts et frais de réalisation ; les résultats sont des estimations, pas des revenus garantis."
+  },
+  "de": {
+    "Ví dụ giả lập · 10 sản phẩm. Không phải giá mua công cụ, bản demo chạy trực tiếp hay thu nhập cam kết.": "Fiktives Beispiel · 10 Stück. Kein Kaufpreis des Tools, keine Live-Demo und keine versprochenen Einnahmen.",
+    "Tổng giá báo (đơn hàng)": "Gesamter Angebotspreis (Auftrag)",
+    "Giá báo mỗi sản phẩm": "Angebotspreis pro Stück",
+    "Chi phí đã nhập (đơn hàng)": "Eingegebene Kosten (Auftrag)",
+    "Phí ước tính (đơn hàng)": "Geschätzte Gebühren (Auftrag)",
+    "Lợi nhuận ước tính (đơn hàng)": "Geschätzter Gewinn (Auftrag)",
+    "Hãy nhập chi phí và phí của chính đơn hàng; kết quả chỉ là ước tính, không bảo đảm thu nhập.": "Geben Sie die Kosten und Gebühren Ihres eigenen Auftrags ein; die Ergebnisse sind Schätzungen, keine garantierten Einnahmen."
+  },
+  "ja": {
+    "Ví dụ giả lập · 10 sản phẩm. Không phải giá mua công cụ, bản demo chạy trực tiếp hay thu nhập cam kết.": "架空の例・10個。ツールの購入価格、ライブデモ、収益の保証ではありません。",
+    "Tổng giá báo (đơn hàng)": "見積合計（注文）",
+    "Giá báo mỗi sản phẩm": "1個あたりの見積価格",
+    "Chi phí đã nhập (đơn hàng)": "入力した費用（注文）",
+    "Phí ước tính (đơn hàng)": "推定手数料（注文）",
+    "Lợi nhuận ước tính (đơn hàng)": "推定利益（注文）",
+    "Hãy nhập chi phí và phí của chính đơn hàng; kết quả chỉ là ước tính, không bảo đảm thu nhập.": "実際の案件の費用と手数料を入力してください。結果は推定値であり、収益を保証するものではありません。"
+  },
+  "ko": {
+    "Ví dụ giả lập · 10 sản phẩm. Không phải giá mua công cụ, bản demo chạy trực tiếp hay thu nhập cam kết.": "가상 예시 · 10개. 도구 구매 가격이나 실시간 데모, 수익 보장이 아닙니다.",
+    "Tổng giá báo (đơn hàng)": "총 견적 금액 (주문)",
+    "Giá báo mỗi sản phẩm": "개당 견적 금액",
+    "Chi phí đã nhập (đơn hàng)": "입력한 비용 (주문)",
+    "Phí ước tính (đơn hàng)": "예상 수수료 (주문)",
+    "Lợi nhuận ước tính (đơn hàng)": "예상 이익 (주문)",
+    "Hãy nhập chi phí và phí của chính đơn hàng; kết quả chỉ là ước tính, không bảo đảm thu nhập.": "본인의 작업 비용과 수수료를 입력하세요. 결과는 추정치이며 수익을 보장하지 않습니다."
+  },
+  "zh-CN": {
+    "Ví dụ giả lập · 10 sản phẩm. Không phải giá mua công cụ, bản demo chạy trực tiếp hay thu nhập cam kết.": "虚构示例 · 10件。并非工具购买价格、实时演示或收入承诺。",
+    "Tổng giá báo (đơn hàng)": "报价总额（订单）",
+    "Giá báo mỗi sản phẩm": "单件报价",
+    "Chi phí đã nhập (đơn hàng)": "输入的成本（订单）",
+    "Phí ước tính (đơn hàng)": "预估费用（订单）",
+    "Lợi nhuận ước tính (đơn hàng)": "预估利润（订单）",
+    "Hãy nhập chi phí và phí của chính đơn hàng; kết quả chỉ là ước tính, không bảo đảm thu nhập.": "请填写实际订单的成本和费用；结果仅为估算，不保证收入。"
+  },
+  "hi": {
+    "Ví dụ giả lập · 10 sản phẩm. Không phải giá mua công cụ, bản demo chạy trực tiếp hay thu nhập cam kết.": "काल्पनिक उदाहरण · 10 इकाइयाँ। यह टूल का खरीद मूल्य, लाइव डेमो या कमाई का वादा नहीं है।",
+    "Tổng giá báo (đơn hàng)": "कुल उद्धृत मूल्य (ऑर्डर)",
+    "Giá báo mỗi sản phẩm": "प्रति इकाई उद्धृत मूल्य",
+    "Chi phí đã nhập (đơn hàng)": "दर्ज लागत (ऑर्डर)",
+    "Phí ước tính (đơn hàng)": "अनुमानित शुल्क (ऑर्डर)",
+    "Lợi nhuận ước tính (đơn hàng)": "अनुमानित लाभ (ऑर्डर)",
+    "Hãy nhập chi phí và phí của chính đơn hàng; kết quả chỉ là ước tính, không bảo đảm thu nhập.": "अपने काम की लागत और शुल्क दर्ज करें; परिणाम अनुमान हैं, कमाई की गारंटी नहीं।"
+  }
+};
+for (const [locale,messages] of Object.entries(laserQuoteCardTranslations)) Object.assign(translations[locale], messages);

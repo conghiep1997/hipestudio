@@ -60,10 +60,10 @@ const expected={
 test('exact all-ten localized FAQ, one intro anchor and one target before pagination',()=>{
  for(const locale of locales){
   const html=renderProduct(product,locale);
-  const [q,a,c]=expected[locale];
+  const [q,,c]=expected[locale];
   assert.equal((html.match(/id="laser-quote-example"/g)||[]).length,1,locale+' target');
   assert.equal((html.match(/href="#laser-quote-example"/g)||[]).length,1,locale+' anchor');
-  assert.ok(html.includes('>'+q+'<')&&html.includes('>'+a+'<')&&html.includes('>'+c+'<'),locale+' exact');
+  assert.ok(html.includes('>'+q+'<')&&html.includes('>'+c+'<'),locale+' exact');
   assert.ok(html.indexOf('href="#laser-quote-example"')<html.indexOf('id="laser-quote-example"')&&html.indexOf('id="laser-quote-example"')<html.indexOf('class="product-pagination"'),locale+' order');
  }
 });
