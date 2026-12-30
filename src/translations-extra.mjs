@@ -4112,3 +4112,48 @@ const priceGuardAccessibilityTranslations = {
   }
 };
 for (const [locale,messages] of Object.entries(priceGuardAccessibilityTranslations)) Object.assign(translations[locale], messages);
+
+// Laser quote FAQ; machine-assisted translation, native review pending.
+const laserQuoteFaqTranslations = {
+  "es": {
+    "Giá báo cho khách có phải là lợi nhuận không?": "¿El precio cotizado es mi beneficio?",
+    "Không. Trong ví dụ giả lập báo giá 10 sản phẩm, tổng giá báo là $88.20 ($8.82 mỗi sản phẩm). Chi phí đã nhập là $52.25 và phí ước tính $9.82, còn lại $26.13 lợi nhuận ước tính. Hãy nhập chi phí và phí của chính đơn hàng; kết quả chỉ là ước tính, không bảo đảm thu nhập.": "No. En este presupuesto ficticio de 10 unidades, el total del pedido es $88.20 ($8.82 por unidad). Los costes introducidos son $52.25 y las comisiones estimadas $9.82, lo que deja un beneficio estimado de $26.13. Introduce los costes y comisiones de tu propio trabajo; los resultados son estimaciones, no ingresos garantizados.",
+    "Xem ví dụ báo giá.": "Ver el ejemplo de presupuesto."
+  },
+  "pt": {
+    "Giá báo cho khách có phải là lợi nhuận không?": "O preço do orçamento é o meu lucro?",
+    "Không. Trong ví dụ giả lập báo giá 10 sản phẩm, tổng giá báo là $88.20 ($8.82 mỗi sản phẩm). Chi phí đã nhập là $52.25 và phí ước tính $9.82, còn lại $26.13 lợi nhuận ước tính. Hãy nhập chi phí và phí của chính đơn hàng; kết quả chỉ là ước tính, không bảo đảm thu nhập.": "Não. Neste orçamento fictício de 10 unidades, o total do pedido é $88.20 ($8.82 por unidade). Os custos informados são $52.25 e as taxas estimadas são $9.82, restando $26.13 de lucro estimado. Informe os custos e taxas do seu próprio trabalho; os resultados são estimativas, não ganhos garantidos.",
+    "Xem ví dụ báo giá.": "Veja o exemplo de orçamento."
+  },
+  "fr": {
+    "Giá báo cho khách có phải là lợi nhuận không?": "Le prix du devis correspond-il à mon bénéfice ?",
+    "Không. Trong ví dụ giả lập báo giá 10 sản phẩm, tổng giá báo là $88.20 ($8.82 mỗi sản phẩm). Chi phí đã nhập là $52.25 và phí ước tính $9.82, còn lại $26.13 lợi nhuận ước tính. Hãy nhập chi phí và phí của chính đơn hàng; kết quả chỉ là ước tính, không bảo đảm thu nhập.": "Non. Dans cet exemple fictif de devis pour 10 unités, le total de la commande est de $88.20 ($8.82 par unité). Les coûts saisis sont de $52.25 et les frais estimés de $9.82, ce qui laisse un bénéfice estimé de $26.13. Saisissez vos propres coûts et frais de réalisation ; les résultats sont des estimations, pas des revenus garantis.",
+    "Xem ví dụ báo giá.": "Voir l’exemple de devis."
+  },
+  "de": {
+    "Giá báo cho khách có phải là lợi nhuận không?": "Ist der Angebotspreis mein Gewinn?",
+    "Không. Trong ví dụ giả lập báo giá 10 sản phẩm, tổng giá báo là $88.20 ($8.82 mỗi sản phẩm). Chi phí đã nhập là $52.25 và phí ước tính $9.82, còn lại $26.13 lợi nhuận ước tính. Hãy nhập chi phí và phí của chính đơn hàng; kết quả chỉ là ước tính, không bảo đảm thu nhập.": "Nein. In diesem fiktiven Angebot für 10 Stück beträgt der Auftragswert $88.20 ($8.82 pro Stück). Die eingegebenen Kosten betragen $52.25 und die geschätzten Gebühren $9.82, sodass ein geschätzter Gewinn von $26.13 verbleibt. Geben Sie die Kosten und Gebühren Ihres eigenen Auftrags ein; die Ergebnisse sind Schätzungen, keine garantierten Einnahmen.",
+    "Xem ví dụ báo giá.": "Angebotsbeispiel ansehen."
+  },
+  "ja": {
+    "Giá báo cho khách có phải là lợi nhuận không?": "見積価格が利益になるのですか？",
+    "Không. Trong ví dụ giả lập báo giá 10 sản phẩm, tổng giá báo là $88.20 ($8.82 mỗi sản phẩm). Chi phí đã nhập là $52.25 và phí ước tính $9.82, còn lại $26.13 lợi nhuận ước tính. Hãy nhập chi phí và phí của chính đơn hàng; kết quả chỉ là ước tính, không bảo đảm thu nhập.": "いいえ。この10個の架空の見積例では、注文合計は$88.20（1個あたり$8.82）です。入力した費用は$52.25、推定手数料は$9.82で、推定利益は$26.13です。実際の案件の費用と手数料を入力してください。結果は推定値であり、収益を保証するものではありません。",
+    "Xem ví dụ báo giá.": "見積例を見る。"
+  },
+  "ko": {
+    "Giá báo cho khách có phải là lợi nhuận không?": "견적 금액이 제 이익인가요?",
+    "Không. Trong ví dụ giả lập báo giá 10 sản phẩm, tổng giá báo là $88.20 ($8.82 mỗi sản phẩm). Chi phí đã nhập là $52.25 và phí ước tính $9.82, còn lại $26.13 lợi nhuận ước tính. Hãy nhập chi phí và phí của chính đơn hàng; kết quả chỉ là ước tính, không bảo đảm thu nhập.": "아닙니다. 이 가상의 10개 견적에서 주문 합계는 $88.20(개당 $8.82)입니다. 입력한 비용은 $52.25, 예상 수수료는 $9.82이며 예상 이익은 $26.13입니다. 본인의 작업 비용과 수수료를 입력하세요. 결과는 추정치이며 수익을 보장하지 않습니다.",
+    "Xem ví dụ báo giá.": "견적 예시 보기."
+  },
+  "zh-CN": {
+    "Giá báo cho khách có phải là lợi nhuận không?": "报价就是我的利润吗？",
+    "Không. Trong ví dụ giả lập báo giá 10 sản phẩm, tổng giá báo là $88.20 ($8.82 mỗi sản phẩm). Chi phí đã nhập là $52.25 và phí ước tính $9.82, còn lại $26.13 lợi nhuận ước tính. Hãy nhập chi phí và phí của chính đơn hàng; kết quả chỉ là ước tính, không bảo đảm thu nhập.": "不是。在这份虚构的10件产品报价中，订单总额为$88.20（每件$8.82）。输入的成本为$52.25，预估费用为$9.82，剩余预估利润为$26.13。请填写实际订单的成本和费用；结果仅为估算，不保证收入。",
+    "Xem ví dụ báo giá.": "查看报价示例。"
+  },
+  "hi": {
+    "Giá báo cho khách có phải là lợi nhuận không?": "क्या उद्धृत कीमत ही मेरा लाभ है?",
+    "Không. Trong ví dụ giả lập báo giá 10 sản phẩm, tổng giá báo là $88.20 ($8.82 mỗi sản phẩm). Chi phí đã nhập là $52.25 và phí ước tính $9.82, còn lại $26.13 lợi nhuận ước tính. Hãy nhập chi phí và phí của chính đơn hàng; kết quả chỉ là ước tính, không bảo đảm thu nhập.": "नहीं। 10 इकाइयों के इस काल्पनिक मूल्य-प्रस्ताव में ऑर्डर का कुल $88.20 है (प्रति इकाई $8.82)। दर्ज लागत $52.25 और अनुमानित शुल्क $9.82 हैं, जिससे $26.13 का अनुमानित लाभ बचता है। अपने काम की लागत और शुल्क दर्ज करें; परिणाम अनुमान हैं, कमाई की गारंटी नहीं।",
+    "Xem ví dụ báo giá.": "मूल्य-प्रस्ताव का उदाहरण देखें।"
+  }
+};
+for (const [locale,messages] of Object.entries(laserQuoteFaqTranslations)) Object.assign(translations[locale], messages);

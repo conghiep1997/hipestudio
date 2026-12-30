@@ -501,3 +501,10 @@ Object.assign(english, {
   "Price Guard · dữ liệu giả lập: mục tiêu 15%; SKU-A biên 47.2%, SKU-B lỗ (−17.0%), SKU-C dưới mục tiêu (7.7%).": "Price Guard · fictional example: 15% target; SKU-A margin 47.2%, SKU-B loss (−17.0%), SKU-C below target (7.7%).",
   "Mở bảng gốc 1733 × 313 (tab mới)": "Open original table 1733 × 313 (new tab)"
 });
+
+// Laser quote FAQ: fictional example; estimate only.
+Object.assign(english, {
+  "Giá báo cho khách có phải là lợi nhuận không?": "Is the quoted price my profit?",
+  "Không. Trong ví dụ giả lập báo giá 10 sản phẩm, tổng giá báo là $88.20 ($8.82 mỗi sản phẩm). Chi phí đã nhập là $52.25 và phí ước tính $9.82, còn lại $26.13 lợi nhuận ước tính. Hãy nhập chi phí và phí của chính đơn hàng; kết quả chỉ là ước tính, không bảo đảm thu nhập.": "No. In this fictional 10-unit quote, the order total is $88.20 ($8.82 each). Entered costs are $52.25 and estimated fees $9.82, leaving $26.13 estimated profit. Use your own job costs and fee inputs; results are estimates, not promised earnings.",
+  "Xem ví dụ báo giá.": "See the quote example."
+});
