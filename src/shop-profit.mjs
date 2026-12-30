@@ -52,7 +52,7 @@ export function calculateProfit(input) {
   const margin = netSales === 0 ? null : Math.round((profit / netSales) * 10000) / 10000;
   const perUnitContribution = listPrice * (1 - discountRate) * (1 - feeRate) - unitCost;
   const fixedCosts = fixedFee + shipping + refunds + adSpend;
-  const breakEvenUnits = perUnitContribution <= 0 ? null : Math.max(1, Math.ceil(fixedCosts / perUnitContribution));
+  const breakEvenUnits = perUnitContribution <= 0 ? null : fixedCosts === 0 ? 0 : Math.max(1, Math.ceil(fixedCosts / perUnitContribution));
 
   if ([grossSales, discount, netSales, variableFee, profit, margin, breakEvenUnits].some((value) => value !== null && (!Number.isFinite(value) || Math.abs(value) > Number.MAX_SAFE_INTEGER / 100))) {
     throw new ValidationError('units', 'Nhập một số hợp lệ.');

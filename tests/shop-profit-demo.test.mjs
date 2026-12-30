@@ -27,6 +27,14 @@ for (const lang of ['vi', 'en']) test(`${lang}: demo feedback clears stale resul
     elements.get('units').value='10'; elements.get('discountRate').value='100'; input();
     assert.equal(elements.get('break-even-result').textContent,'—');
     assert.match(elements.get('break-even-explanation').textContent, lang === 'en' ? /Break-even is impossible/ : /Không thể hòa vốn/);
+    for (const name of ['discountRate', 'fixedFee', 'shipping', 'refunds', 'adSpend']) elements.get(name).value = '0';
+    for (const units of ['0', '1']) {
+      elements.get('units').value = units;
+      input();
+      assert.equal(elements.get('break-even-result').textContent, lang === 'en' ? '0 units' : '0 đơn vị');
+      assert.equal(elements.get('break-even-explanation').textContent, '');
+      for (const summary of summaries) assert.match(summary.textContent, lang === 'en' ? /Break even 0 units$/ : /Hòa vốn 0 đơn vị$/);
+    }
     elements.get('reset-demo').listeners.click();
     assert.equal(elements.get('profit-result').textContent,'$118.00');
     assert.equal(elements.get('form-status').textContent, lang === 'en' ? 'Sample values reset.' : 'Đã đặt lại số liệu mẫu.');
