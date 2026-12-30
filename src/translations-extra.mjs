@@ -4157,3 +4157,72 @@ const laserQuoteFaqTranslations = {
   }
 };
 for (const [locale,messages] of Object.entries(laserQuoteFaqTranslations)) Object.assign(translations[locale], messages);
+
+// n8n negative source-guard proof; synthetic Code-node replay only.
+const n8nGuardProofTranslations = {
+  "es": {
+    "Nguồn dẫn sai, dừng trước khi tạo bản nháp": "El borrador se detiene si el enlace de origen no coincide",
+    "Nguồn gốc": "Fuente original",
+    "Nguồn của bản tóm tắt": "Fuente del resumen",
+    "Kết quả thử lại ngoại tuyến: từ chối bản nháp, không tạo dòng kết quả và không gọi model.": "Resultado de la prueba sin conexión: se rechazó el borrador, no se generó una fila de salida ni se llamó al modelo.",
+    "Ba workflow gốc đã được nhập và xuất trong n8n 2.50.20 ở lần kiểm thử trước; ví dụ này chỉ chạy lại Code node với dữ liệu giả lập.": "Los tres flujos originales se importaron y exportaron en n8n 2.50.20 en una prueba anterior; este ejemplo solo repite un nodo Code con datos ficticios.",
+    "Chưa kiểm thử RSS, Google Sheets hoặc model trực tiếp. So khớp nguồn dẫn không chứng minh nội dung đúng; cần người kiểm duyệt.": "Las integraciones reales de RSS, Google Sheets y el modelo no se han probado. Que coincida el enlace no verifica el contenido; se requiere revisión humana."
+  },
+  "pt": {
+    "Nguồn dẫn sai, dừng trước khi tạo bản nháp": "O rascunho é interrompido se o link da fonte não coincide",
+    "Nguồn gốc": "Fonte original",
+    "Nguồn của bản tóm tắt": "Fonte do resumo",
+    "Kết quả thử lại ngoại tuyến: từ chối bản nháp, không tạo dòng kết quả và không gọi model.": "Resultado da repetição offline: o rascunho foi rejeitado, nenhuma linha de saída foi emitida e o modelo não foi chamado.",
+    "Ba workflow gốc đã được nhập và xuất trong n8n 2.50.20 ở lần kiểm thử trước; ví dụ này chỉ chạy lại Code node với dữ liệu giả lập.": "Os três fluxos originais foram importados e exportados no n8n 2.50.20 em um teste anterior; este exemplo apenas repete um nó Code com dados fictícios.",
+    "Chưa kiểm thử RSS, Google Sheets hoặc model trực tiếp. So khớp nguồn dẫn không chứng minh nội dung đúng; cần người kiểm duyệt.": "As integrações reais com RSS, Google Sheets e o modelo não foram testadas. A coincidência do link não verifica o conteúdo; é necessária revisão humana."
+  },
+  "fr": {
+    "Nguồn dẫn sai, dừng trước khi tạo bản nháp": "Le brouillon est bloqué si le lien source ne correspond pas",
+    "Nguồn gốc": "Source originale",
+    "Nguồn của bản tóm tắt": "Source du résumé",
+    "Kết quả thử lại ngoại tuyến: từ chối bản nháp, không tạo dòng kết quả và không gọi model.": "Résultat du test hors ligne : brouillon rejeté, aucune ligne de sortie et aucun appel au modèle.",
+    "Ba workflow gốc đã được nhập và xuất trong n8n 2.50.20 ở lần kiểm thử trước; ví dụ này chỉ chạy lại Code node với dữ liệu giả lập.": "Les trois workflows originaux ont été importés et exportés dans n8n 2.50.20 lors d’un test précédent ; cet exemple rejoue uniquement un nœud Code avec des données fictives.",
+    "Chưa kiểm thử RSS, Google Sheets hoặc model trực tiếp. So khớp nguồn dẫn không chứng minh nội dung đúng; cần người kiểm duyệt.": "Les intégrations réelles RSS, Google Sheets et modèle n’ont pas été testées. Un lien source correspondant ne vérifie pas le contenu ; une validation humaine est requise."
+  },
+  "de": {
+    "Nguồn dẫn sai, dừng trước khi tạo bản nháp": "Der Entwurf stoppt, wenn der Quellenlink nicht übereinstimmt",
+    "Nguồn gốc": "Originalquelle",
+    "Nguồn của bản tóm tắt": "Quelle der Zusammenfassung",
+    "Kết quả thử lại ngoại tuyến: từ chối bản nháp, không tạo dòng kết quả và không gọi model.": "Offline-Testergebnis: Entwurf abgewiesen, keine Ausgabezeile erzeugt und kein Modell aufgerufen.",
+    "Ba workflow gốc đã được nhập và xuất trong n8n 2.50.20 ở lần kiểm thử trước; ví dụ này chỉ chạy lại Code node với dữ liệu giả lập.": "Die drei ursprünglichen Workflows wurden bei einem vorherigen Test in n8n 2.50.20 importiert und exportiert; dieses Beispiel wiederholt nur einen Code-Knoten mit synthetischen Daten.",
+    "Chưa kiểm thử RSS, Google Sheets hoặc model trực tiếp. So khớp nguồn dẫn không chứng minh nội dung đúng; cần người kiểm duyệt.": "Live-Integrationen mit RSS, Google Sheets und Modell wurden nicht getestet. Ein übereinstimmender Quellenlink bestätigt den Inhalt nicht; eine menschliche Prüfung ist erforderlich."
+  },
+  "ja": {
+    "Nguồn dẫn sai, dừng trước khi tạo bản nháp": "出典リンクが一致しない場合、下書きの生成を停止します",
+    "Nguồn gốc": "元の出典",
+    "Nguồn của bản tóm tắt": "要約の出典",
+    "Kết quả thử lại ngoại tuyến: từ chối bản nháp, không tạo dòng kết quả và không gọi model.": "オフラインでの再テスト結果：下書きを拒否し、出力行を生成せず、モデルも呼び出していません。",
+    "Ba workflow gốc đã được nhập và xuất trong n8n 2.50.20 ở lần kiểm thử trước; ví dụ này chỉ chạy lại Code node với dữ liệu giả lập.": "以前のテストで元の3つのワークフローをn8n 2.50.20にインポートおよびエクスポートしました。この例では架空データを使ってCodeノードのみを再実行しています。",
+    "Chưa kiểm thử RSS, Google Sheets hoặc model trực tiếp. So khớp nguồn dẫn không chứng minh nội dung đúng; cần người kiểm duyệt.": "RSS、Google Sheets、モデルとの実際の連携は未検証です。出典リンクの一致は内容の正しさを証明しません。人による確認が必要です。"
+  },
+  "ko": {
+    "Nguồn dẫn sai, dừng trước khi tạo bản nháp": "출처 링크가 일치하지 않으면 초안 생성을 중단합니다",
+    "Nguồn gốc": "원본 출처",
+    "Nguồn của bản tóm tắt": "요약 출처",
+    "Kết quả thử lại ngoại tuyến: từ chối bản nháp, không tạo dòng kết quả và không gọi model.": "오프라인 재테스트 결과: 초안을 거부했고 출력 행을 생성하지 않았으며 모델도 호출하지 않았습니다.",
+    "Ba workflow gốc đã được nhập và xuất trong n8n 2.50.20 ở lần kiểm thử trước; ví dụ này chỉ chạy lại Code node với dữ liệu giả lập.": "이전 테스트에서 원본 워크플로 3개를 n8n 2.50.20으로 가져오고 내보냈습니다. 이 예시는 가상 데이터로 Code 노드만 다시 실행합니다.",
+    "Chưa kiểm thử RSS, Google Sheets hoặc model trực tiếp. So khớp nguồn dẫn không chứng minh nội dung đúng; cần người kiểm duyệt.": "RSS, Google Sheets 및 모델의 실제 연동은 테스트하지 않았습니다. 출처 링크 일치가 내용의 정확성을 보장하지는 않으므로 사람이 검토해야 합니다."
+  },
+  "zh-CN": {
+    "Nguồn dẫn sai, dừng trước khi tạo bản nháp": "来源链接不一致时停止生成草稿",
+    "Nguồn gốc": "原始来源",
+    "Nguồn của bản tóm tắt": "摘要来源",
+    "Kết quả thử lại ngoại tuyến: từ chối bản nháp, không tạo dòng kết quả và không gọi model.": "离线复测结果：拒绝草稿，未生成输出行，也未调用模型。",
+    "Ba workflow gốc đã được nhập và xuất trong n8n 2.50.20 ở lần kiểm thử trước; ví dụ này chỉ chạy lại Code node với dữ liệu giả lập.": "此前测试已在 n8n 2.50.20 中导入并导出三个原始工作流；此示例仅使用合成数据重放 Code 节点。",
+    "Chưa kiểm thử RSS, Google Sheets hoặc model trực tiếp. So khớp nguồn dẫn không chứng minh nội dung đúng; cần người kiểm duyệt.": "尚未测试真实 RSS、Google Sheets 或模型集成。来源链接一致不代表内容正确，仍需人工审核。"
+  },
+  "hi": {
+    "Nguồn dẫn sai, dừng trước khi tạo bản nháp": "स्रोत लिंक मेल न खाने पर ड्राफ़्ट रुक जाता है",
+    "Nguồn gốc": "मूल स्रोत",
+    "Nguồn của bản tóm tắt": "सारांश का स्रोत",
+    "Kết quả thử lại ngoại tuyến: từ chối bản nháp, không tạo dòng kết quả và không gọi model.": "ऑफ़लाइन दोबारा परीक्षण का नतीजा: ड्राफ़्ट अस्वीकार हुआ, कोई आउटपुट पंक्ति नहीं बनी और मॉडल को कॉल नहीं किया गया।",
+    "Ba workflow gốc đã được nhập và xuất trong n8n 2.50.20 ở lần kiểm thử trước; ví dụ này chỉ chạy lại Code node với dữ liệu giả lập.": "पिछले परीक्षण में तीनों मूल वर्कफ़्लो n8n 2.50.20 में आयात और निर्यात किए गए थे; इस उदाहरण में केवल एक Code नोड कृत्रिम डेटा के साथ दोबारा चलाया गया है।",
+    "Chưa kiểm thử RSS, Google Sheets hoặc model trực tiếp. So khớp nguồn dẫn không chứng minh nội dung đúng; cần người kiểm duyệt.": "लाइव RSS, Google Sheets और मॉडल इंटीग्रेशन का परीक्षण नहीं हुआ है। स्रोत लिंक का मेल सामग्री की सत्यता साबित नहीं करता; मानव समीक्षा आवश्यक है।"
+  }
+};
+for (const [locale,messages] of Object.entries(n8nGuardProofTranslations)) Object.assign(translations[locale], messages);

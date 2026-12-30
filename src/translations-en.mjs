@@ -508,3 +508,13 @@ Object.assign(english, {
   "Không. Trong ví dụ giả lập báo giá 10 sản phẩm, tổng giá báo là $88.20 ($8.82 mỗi sản phẩm). Chi phí đã nhập là $52.25 và phí ước tính $9.82, còn lại $26.13 lợi nhuận ước tính. Hãy nhập chi phí và phí của chính đơn hàng; kết quả chỉ là ước tính, không bảo đảm thu nhập.": "No. In this fictional 10-unit quote, the order total is $88.20 ($8.82 each). Entered costs are $52.25 and estimated fees $9.82, leaving $26.13 estimated profit. Use your own job costs and fee inputs; results are estimates, not promised earnings.",
   "Xem ví dụ báo giá.": "See the quote example."
 });
+
+// n8n negative source-guard proof; synthetic Code-node replay only.
+Object.assign(english, {
+  "Nguồn dẫn sai, dừng trước khi tạo bản nháp": "A draft stops when its source link doesn’t match",
+  "Nguồn gốc": "Original source",
+  "Nguồn của bản tóm tắt": "Summary source",
+  "Kết quả thử lại ngoại tuyến: từ chối bản nháp, không tạo dòng kết quả và không gọi model.": "Offline replay result: the draft was rejected, no output row was emitted, and no model was called.",
+  "Ba workflow gốc đã được nhập và xuất trong n8n 2.50.20 ở lần kiểm thử trước; ví dụ này chỉ chạy lại Code node với dữ liệu giả lập.": "The three original workflows were imported and exported in n8n 2.50.20 during earlier QA; this example only replays a Code node with synthetic data.",
+  "Chưa kiểm thử RSS, Google Sheets hoặc model trực tiếp. So khớp nguồn dẫn không chứng minh nội dung đúng; cần người kiểm duyệt.": "Live RSS, Google Sheets and model integrations have not been tested. Matching a source link does not verify the content; human review is required."
+});
