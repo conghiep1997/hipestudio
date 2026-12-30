@@ -156,7 +156,7 @@ function servicesPage(productCount) {
     <a class="back-link" href="/#products">← Về danh mục sản phẩm</a>
     <section class="service-intro" aria-labelledby="service-title">
       <div><p class="service-kicker">Dịch vụ</p><h1 id="service-title">Custom Excel &amp; CSV Fix</h1><p class="service-hook">Một vấn đề Excel hoặc CSV. Một bản sửa đã kiểm thử.</p><p class="service-intro-text">Sửa một vấn đề cụ thể mà không cần làm lại toàn bộ quy trình của bạn.</p></div>
-      <aside class="service-quote"><p class="service-price">Báo giá pilot: US$25–60</p><p>Phạm vi, giá, thời gian dự kiến, đầu ra và cách nghiệm thu được thống nhất trước khi bắt đầu. Không mất phí để gửi yêu cầu báo giá.</p><a class="button button-light" href="#request-quote">Gửi yêu cầu báo giá</a></aside>
+      <aside class="service-quote"><p class="service-price">Báo giá pilot: US$25–60</p><p>Phạm vi, giá, thời gian dự kiến, đầu ra và cách nghiệm thu được thống nhất trước khi bắt đầu. Không mất phí để gửi yêu cầu báo giá.</p><a class="button button-light" href="#request-quote">Gửi yêu cầu báo giá</a><a class="text-link service-pdf-link" href="#pdf-service-proof">Chuyển bảng danh mục PDF: US$15. Xem ví dụ và gói dịch vụ.</a></aside>
     </section>
     <div class="service-scope">
       <section><h2>Phù hợp với</h2><ul><li>Một lỗi công thức, giá bán, lợi nhuận hoặc phí trong Excel.</li><li>Một tác vụ làm sạch CSV (dấu phân cách, mã hóa, cột) hoặc tự động hóa báo cáo nhỏ, chạy cục bộ.</li></ul></section>

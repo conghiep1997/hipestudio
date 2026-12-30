@@ -272,3 +272,7 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #176b
 #laser-quote-example .laser-proof-profit dt,#laser-quote-example .laser-proof-profit dd{color:#8d3d06;font-weight:750}
 .product-intro a[href="#laser-quote-example"]{min-height:44px;margin-top:8px}
 @media(max-width:760px){.laser-quote-intro{padding-top:20px}.laser-quote-intro h1{font-size:clamp(30px,8.5vw,40px);line-height:1.12}.laser-quote-intro .lede{font-size:16px;margin-top:10px}#laser-quote-example{padding:12px;margin-top:10px}}
+
+/* Service-only secondary discovery link; separate from the custom quote CTA. */
+.service-quote .service-pdf-link{display:flex;align-items:center;min-height:44px;max-width:100%;margin-top:10px;padding:6px 0;color:#244c70;line-height:1.5;overflow-wrap:anywhere}
+.service-quote .service-pdf-link:hover{color:#9a4009}
