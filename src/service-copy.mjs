@@ -38,7 +38,12 @@ export const serviceSource = [
   "CSV trước khi sửa",
   "CSV sau khi sửa",
   "Chỉ xóa khoảng trắng đầu và cuối ở cột sku. Các giá trị khác, kể cả dấu phẩy trong tên và số 0 đầu chuỗi, được giữ nguyên.",
-  "Đây là ví dụ giả lập, không phải kết quả của khách hàng. Trang chỉ hiển thị ví dụ, không nhận tệp hoặc chỉnh sửa dữ liệu."
+  "Đây là ví dụ giả lập, không phải kết quả của khách hàng. Trang chỉ hiển thị ví dụ, không nhận tệp hoặc chỉnh sửa dữ liệu.",
+  "Chuyển bảng danh mục PDF sang CSV hoặc XLSX",
+  "Ví dụ CSV giả lập, không phải kết quả khách hàng: 8 dòng đầu vào, 5 dòng được xuất, 3 dòng giữ lại để kiểm tra. Báo cáo ngoại lệ ghi rõ giá trị thiếu, mã trùng và số tiền không khớp. Ví dụ này chỉ kiểm chứng CSV, không kiểm chứng XLSX.",
+  "Gói Upwork US$15: 1 PDF đã ẩn thông tin, có văn bản chọn được; tối đa 4 trang, 30 dòng, 8 cột; 2 ngày, 1 lần sửa. Không OCR hoặc PDF dạng ảnh quét.",
+  "Cần tệp PDF bạn có quyền sử dụng, tên cột và định dạng đầu ra mong muốn, cùng quy tắc kiểm tra. Chỉ gửi tài liệu đã ẩn thông tin qua Upwork.",
+  "Xem gói PDF US$15 trên Upwork"
 ];
 const messages = {
   "en": [
@@ -80,7 +85,12 @@ const messages = {
     "CSV before",
     "CSV after",
     "Only leading and trailing whitespace in the sku column is removed. Other values, including commas in names and leading zeros, are preserved.",
-    "This is a synthetic example, not a customer result. The page only displays it; it does not accept files or edit data."
+    "This is a synthetic example, not a customer result. The page only displays it; it does not accept files or edit data.",
+    "Convert a PDF catalog table to CSV or XLSX",
+    "Synthetic CSV example, not a customer result: 8 input rows, 5 exported, 3 held for review. The exception report identifies missing values, a duplicate code and an amount mismatch. This example verifies CSV only, not XLSX.",
+    "Upwork US$15 package: 1 redacted PDF with selectable text; up to 4 pages, 30 rows and 8 columns; 2 days, 1 revision. No OCR or scanned PDFs.",
+    "Provide a PDF you have the right to use, the desired columns and output format, and validation rules. Send redacted files only through Upwork.",
+    "View the US$15 PDF package on Upwork"
   ],
   "es": [
     "Servicios",
@@ -121,7 +131,12 @@ const messages = {
     "CSV antes",
     "CSV después",
     "Solo se eliminan los espacios al principio y al final de la columna sku. Se conservan los demás valores, incluidas las comas en los nombres y los ceros iniciales.",
-    "Este es un ejemplo sintético, no un resultado de un cliente. La página solo lo muestra; no acepta archivos ni edita datos."
+    "Este es un ejemplo sintético, no un resultado de un cliente. La página solo lo muestra; no acepta archivos ni edita datos.",
+    "Convierte una tabla de catálogo PDF a CSV o XLSX",
+    "Ejemplo CSV ficticio, no de un cliente: 8 filas de entrada, 5 exportadas y 3 pendientes de revisión. El informe de excepciones identifica valores ausentes, un código duplicado y un importe que no coincide. Este ejemplo verifica solo CSV, no XLSX.",
+    "Paquete de Upwork de US$15: 1 PDF anonimizado con texto seleccionable; hasta 4 páginas, 30 filas y 8 columnas; 2 días, 1 revisión. Sin OCR ni PDF escaneados.",
+    "Proporciona un PDF que tengas derecho a usar, las columnas y el formato de salida deseados, y las reglas de validación. Envía archivos anonimizados solo a través de Upwork.",
+    "Ver el paquete PDF de US$15 en Upwork"
   ],
   "pt": [
     "Serviços",
@@ -162,7 +177,12 @@ const messages = {
     "CSV antes",
     "CSV depois",
     "Apenas os espaços em branco no início e no fim da coluna sku são removidos. Os demais valores, incluindo vírgulas nos nomes e zeros à esquerda, são preservados.",
-    "Este é um exemplo sintético, não um resultado de cliente. A página apenas o exibe; não aceita arquivos nem edita dados."
+    "Este é um exemplo sintético, não um resultado de cliente. A página apenas o exibe; não aceita arquivos nem edita dados.",
+    "Converta uma tabela de catálogo PDF para CSV ou XLSX",
+    "Exemplo CSV fictício, não de um cliente: 8 linhas de entrada, 5 exportadas e 3 retidas para revisão. O relatório de exceções identifica valores ausentes, um código duplicado e um valor divergente. Este exemplo verifica apenas CSV, não XLSX.",
+    "Pacote Upwork de US$15: 1 PDF com dados ocultados e texto selecionável; até 4 páginas, 30 linhas e 8 colunas; 2 dias, 1 revisão. Sem OCR nem PDF digitalizado.",
+    "Forneça um PDF que você tenha direito de usar, as colunas e o formato de saída desejados, e as regras de validação. Envie arquivos com dados ocultados apenas pelo Upwork.",
+    "Ver o pacote PDF de US$15 no Upwork"
   ],
   "fr": [
     "Services",
@@ -203,7 +223,12 @@ const messages = {
     "CSV avant",
     "CSV après",
     "Seuls les espaces au début et à la fin de la colonne sku sont supprimés. Les autres valeurs, y compris les virgules dans les noms et les zéros initiaux, sont conservées.",
-    "Ceci est un exemple synthétique, pas un résultat client. La page se contente de l’afficher ; elle ne reçoit aucun fichier et ne modifie pas les données."
+    "Ceci est un exemple synthétique, pas un résultat client. La page se contente de l’afficher ; elle ne reçoit aucun fichier et ne modifie pas les données.",
+    "Convertissez un tableau de catalogue PDF en CSV ou XLSX",
+    "Exemple CSV fictif, et non un résultat client : 8 lignes en entrée, 5 exportées et 3 mises en attente pour vérification. Le rapport des exceptions signale les valeurs manquantes, un code en double et un montant incohérent. Cet exemple vérifie uniquement le CSV, pas le XLSX.",
+    "Forfait Upwork à 15 US$ : 1 PDF expurgé avec texte sélectionnable ; jusqu’à 4 pages, 30 lignes et 8 colonnes ; 2 jours, 1 révision. Sans OCR ni PDF numérisé.",
+    "Fournissez un PDF que vous avez le droit d’utiliser, les colonnes et le format de sortie souhaités, ainsi que les règles de validation. Envoyez uniquement des fichiers expurgés via Upwork.",
+    "Voir le forfait PDF à 15 US$ sur Upwork"
   ],
   "de": [
     "Dienstleistungen",
@@ -244,7 +269,12 @@ const messages = {
     "CSV vorher",
     "CSV nachher",
     "Nur führende und nachgestellte Leerzeichen in der Spalte sku werden entfernt. Andere Werte, einschließlich Kommas in Namen und führender Nullen, bleiben erhalten.",
-    "Dies ist ein synthetisches Beispiel, kein Kundenergebnis. Die Seite zeigt es lediglich an; sie nimmt keine Dateien an und bearbeitet keine Daten."
+    "Dies ist ein synthetisches Beispiel, kein Kundenergebnis. Die Seite zeigt es lediglich an; sie nimmt keine Dateien an und bearbeitet keine Daten.",
+    "PDF-Katalogtabelle in CSV oder XLSX umwandeln",
+    "Fiktives CSV-Beispiel, kein Kundenergebnis: 8 Eingabezeilen, 5 exportiert, 3 zur Prüfung zurückgestellt. Der Fehlerbericht nennt fehlende Werte, einen doppelten Code und einen abweichenden Betrag. Dieses Beispiel prüft nur CSV, nicht XLSX.",
+    "Upwork-Paket für 15 US$: 1 PDF mit geschwärzten Daten und auswählbarem Text; bis zu 4 Seiten, 30 Zeilen und 8 Spalten; 2 Tage, 1 Überarbeitung. Kein OCR und keine gescannten PDFs.",
+    "Stellen Sie ein PDF bereit, das Sie verwenden dürfen, die gewünschten Spalten und das Ausgabeformat sowie die Prüfregeln. Senden Sie nur Dateien mit geschwärzten Daten über Upwork.",
+    "PDF-Paket für 15 US$ auf Upwork ansehen"
   ],
   "ja": [
     "サービス",
@@ -285,7 +315,12 @@ const messages = {
     "修正前のCSV",
     "修正後のCSV",
     "sku列の先頭と末尾の空白だけを削除します。名前に含まれるカンマや先頭のゼロなど、その他の値はそのまま保持します。",
-    "これは架空データの例であり、顧客の実績ではありません。このページは例を表示するだけで、ファイルの受け取りやデータの編集は行いません。"
+    "これは架空データの例であり、顧客の実績ではありません。このページは例を表示するだけで、ファイルの受け取りやデータの編集は行いません。",
+    "PDFカタログの表をCSVまたはXLSXに変換",
+    "顧客の成果ではなく架空のCSV例です。入力8行のうち5行を出力し、3行を確認のため保留。例外レポートには欠損値、コードの重複、金額の不一致を記録。この例で検証したのはCSVのみで、XLSXは未検証です。",
+    "Upworkの15米ドルプラン：情報を伏せた文字選択可能なPDF 1件。最大4ページ、30行、8列。2日、修正1回。OCRやスキャンPDFは対象外。",
+    "利用権限のあるPDF、希望する列と出力形式、検証ルールをご用意ください。情報を伏せたファイルはUpwork経由でのみお送りください。",
+    "Upworkで15米ドルのPDFプランを見る"
   ],
   "ko": [
     "서비스",
@@ -326,7 +361,12 @@ const messages = {
     "수정 전 CSV",
     "수정 후 CSV",
     "sku 열의 앞뒤 공백만 제거합니다. 이름에 포함된 쉼표와 앞자리 0 등 다른 값은 그대로 유지합니다.",
-    "고객 사례가 아닌 가상 데이터 예시입니다. 이 페이지는 예시만 표시하며 파일을 받거나 데이터를 수정하지 않습니다."
+    "고객 사례가 아닌 가상 데이터 예시입니다. 이 페이지는 예시만 표시하며 파일을 받거나 데이터를 수정하지 않습니다.",
+    "PDF 카탈로그 표를 CSV 또는 XLSX로 변환",
+    "고객 결과가 아닌 가상 CSV 예시입니다. 입력 8행 중 5행은 내보내고 3행은 검토를 위해 보류했습니다. 예외 보고서에 누락 값, 중복 코드, 금액 불일치를 기록했습니다. 이 예시는 CSV만 검증했으며 XLSX는 검증하지 않았습니다.",
+    "Upwork US$15 패키지: 정보를 가리고 텍스트를 선택할 수 있는 PDF 1개, 최대 4페이지, 30행, 8열, 2일, 수정 1회. OCR 및 스캔 PDF는 제외됩니다.",
+    "사용 권한이 있는 PDF, 원하는 열과 출력 형식, 검증 규칙을 준비하세요. 정보를 가린 파일만 Upwork를 통해 보내세요.",
+    "Upwork에서 US$15 PDF 패키지 보기"
   ],
   "zh-CN": [
     "服务",
@@ -367,7 +407,12 @@ const messages = {
     "修复前的 CSV",
     "修复后的 CSV",
     "只移除 sku 列首尾的空白字符。其他值（包括名称中的逗号和前导零）保持不变。",
-    "这是合成数据示例，并非客户成果。此页面仅展示示例，不接收文件或编辑数据。"
+    "这是合成数据示例，并非客户成果。此页面仅展示示例，不接收文件或编辑数据。",
+    "将 PDF 产品目录表格转换为 CSV 或 XLSX",
+    "这是虚构的 CSV 示例，并非客户成果：8 行输入，5 行导出，3 行待核查。异常报告记录缺失值、重复编码和金额不符。本示例仅验证 CSV，未验证 XLSX。",
+    "Upwork 15 美元套餐：1 份已脱敏且文字可选中的 PDF，最多 4 页、30 行、8 列；2 天、1 次修改。不支持 OCR 或扫描版 PDF。",
+    "请提供您有权使用的 PDF、所需列名和输出格式，以及验证规则。仅通过 Upwork 发送已脱敏的文件。",
+    "在 Upwork 查看 15 美元 PDF 套餐"
   ],
   "hi": [
     "सेवाएँ",
@@ -408,7 +453,12 @@ const messages = {
     "बदलाव से पहले CSV",
     "बदलाव के बाद CSV",
     "केवल sku कॉलम के शुरू और अंत का खाली स्थान हटाया जाता है। नामों में मौजूद कॉमा और शुरुआत के शून्य सहित बाकी मान ज्यों के त्यों रहते हैं।",
-    "यह काल्पनिक उदाहरण है, किसी ग्राहक का परिणाम नहीं। पृष्ठ केवल उदाहरण दिखाता है; यह फ़ाइल नहीं लेता और डेटा संपादित नहीं करता।"
+    "यह काल्पनिक उदाहरण है, किसी ग्राहक का परिणाम नहीं। पृष्ठ केवल उदाहरण दिखाता है; यह फ़ाइल नहीं लेता और डेटा संपादित नहीं करता।",
+    "PDF कैटलॉग की तालिका को CSV या XLSX में बदलें",
+    "यह काल्पनिक CSV उदाहरण है, ग्राहक का परिणाम नहीं: 8 इनपुट पंक्तियों में 5 निर्यात की गईं और 3 समीक्षा के लिए रोकी गईं। अपवाद रिपोर्ट में अनुपलब्ध मान, एक दोहराया कोड और राशि का अंतर दर्ज है। इस उदाहरण में केवल CSV सत्यापित है, XLSX नहीं।",
+    "Upwork का US$15 पैकेज: चुनने योग्य टेक्स्ट वाला 1 PDF जिसमें निजी जानकारी छिपाई गई हो; अधिकतम 4 पृष्ठ, 30 पंक्तियाँ, 8 कॉलम; 2 दिन, 1 संशोधन। OCR या स्कैन किए गए PDF नहीं।",
+    "ऐसा PDF दें जिसे उपयोग करने का अधिकार आपके पास हो, वांछित कॉलम और आउटपुट प्रारूप तथा जाँच नियम बताएं। निजी जानकारी छिपाई गई फ़ाइलें केवल Upwork पर भेजें।",
+    "Upwork पर US$15 PDF पैकेज देखें"
   ]
 };
 export const serviceTranslations = Object.fromEntries(Object.entries(messages).map(([locale, values]) => {

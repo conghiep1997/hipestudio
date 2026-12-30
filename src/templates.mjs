@@ -170,6 +170,13 @@ function servicesPage(productCount) {
       </div>
       <p class="service-example-note">Đây là ví dụ giả lập, không phải kết quả của khách hàng. Trang chỉ hiển thị ví dụ, không nhận tệp hoặc chỉnh sửa dữ liệu.</p>
     </section>
+    <section class="service-example" id="pdf-service-proof" aria-labelledby="pdf-service-proof-title">
+      <h2 id="pdf-service-proof-title">Chuyển bảng danh mục PDF sang CSV hoặc XLSX</h2>
+      <p>Ví dụ CSV giả lập, không phải kết quả khách hàng: 8 dòng đầu vào, 5 dòng được xuất, 3 dòng giữ lại để kiểm tra. Báo cáo ngoại lệ ghi rõ giá trị thiếu, mã trùng và số tiền không khớp. Ví dụ này chỉ kiểm chứng CSV, không kiểm chứng XLSX.</p>
+      <p>Gói Upwork US$15: 1 PDF đã ẩn thông tin, có văn bản chọn được; tối đa 4 trang, 30 dòng, 8 cột; 2 ngày, 1 lần sửa. Không OCR hoặc PDF dạng ảnh quét.</p>
+      <p>Cần tệp PDF bạn có quyền sử dụng, tên cột và định dạng đầu ra mong muốn, cùng quy tắc kiểm tra. Chỉ gửi tài liệu đã ẩn thông tin qua Upwork.</p>
+      <a class="button" href="https://www.upwork.com/services/product/admin-customer-support-convert-your-product-catalog-pdf-to-csv-xlsx-with-an-exception-report-2138151109419951443" target="_blank" rel="noopener noreferrer">Xem gói PDF US$15 trên Upwork</a>
+    </section>
     <section class="service-request" id="request-quote" aria-labelledby="service-request-title">
       <h2 id="service-request-title">Chuẩn bị nội dung yêu cầu</h2>
       <p id="service-privacy" class="service-privacy">Chỉ dùng ví dụ đã ẩn thông tin hoặc giả lập. Không gửi mật khẩu, API key, dữ liệu khách hàng, ngân hàng hoặc hồ sơ riêng tư. Không cần tải tệp lên.</p>
