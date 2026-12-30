@@ -16,3 +16,17 @@ test('localized secondary PDF discovery immediately after unchanged custom quote
  assert.equal(translate(source,'en'),'PDF catalog table conversion: US$15. See sample and package.');
 });
 test('secondary text link has accessible target and existing focus contrast, no global style',()=>{const css=fs.readFileSync(new URL('../src/site.css',import.meta.url),'utf8');assert.match(css,/\.service-quote \.service-pdf-link\{[^}]*min-height:44px[^}]*overflow-wrap:anywhere/);assert.match(css,/a:focus-visible/);});
+test('PDF and Excel/CSV dual-intent metadata on every service locale only',()=>{
+ for(const locale of locales){
+  const h=renderServices(locale,'https://hipestudio.xyz',products.length), title=h.match(/<title>([^<]*)<\/title>/)[1], desc=h.match(/<meta name="description" content="([^"]*)">/)[1];
+  assert.match(title,/PDF.*CSV\/XLSX/,locale);
+  assert.match(title,/Excel/,locale);
+  assert.match(desc,/PDF/,locale);assert.match(desc,/CSV\/XLSX/,locale);assert.match(desc,/15/,locale);assert.match(desc,/25–60/,locale);
+  assert.ok(h.includes('<meta property="og:title" content="'+title+'">'),locale);
+  assert.ok(h.includes('<meta name="twitter:title" content="'+title+'">'),locale);
+  assert.ok(h.includes('<meta property="og:description" content="'+desc+'">'),locale);
+  assert.ok(h.includes('<meta name="twitter:description" content="'+desc+'">'),locale);
+  assert.match(h,/<h1 id="service-title">Custom Excel &amp; CSV Fix<\/h1>/,locale);
+  assert.doesNotMatch(renderHome(products,locale).match(/<title>([^<]*)<\/title>/)[1],/PDF.*CSV\/XLSX/,locale);
+ }
+});

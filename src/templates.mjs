@@ -204,9 +204,29 @@ function servicesPage(productCount) {
   </div>`, '', productCount, 'Báo giá pilot cho một vấn đề Excel hoặc CSV: US$25–60; thống nhất phạm vi và nghiệm thu trước khi làm.');
 }
 
+// Service-page search and sharing copy only; keep the localized body and routing unchanged.
+const serviceMetadata = {
+  en: ['PDF to CSV/XLSX & Excel/CSV Fixes', 'Convert a selectable-text PDF catalog to CSV/XLSX for US$15 (up to 4 pages, no OCR). Excel/CSV fix pilot quote: US$25–60.'],
+  vi: ['Chuyển PDF sang CSV/XLSX và sửa Excel/CSV', 'Chuyển danh mục PDF có thể chọn văn bản sang CSV/XLSX với giá US$15 (tối đa 4 trang, không OCR). Báo giá pilot sửa Excel/CSV: US$25–60.'],
+  es: ['Conversión PDF a CSV/XLSX y corrección Excel/CSV', 'Convierte un catálogo PDF con texto seleccionable a CSV/XLSX por US$15 (hasta 4 páginas, sin OCR). Presupuesto piloto para Excel/CSV: US$25–60.'],
+  pt: ['Conversão de PDF em CSV/XLSX e correção de Excel/CSV', 'Converta um catálogo PDF com texto selecionável em CSV/XLSX por US$15 (até 4 páginas, sem OCR). Orçamento piloto para Excel/CSV: US$25–60.'],
+  fr: ['Conversion PDF en CSV/XLSX et correction Excel/CSV', 'Convertissez un catalogue PDF à texte sélectionnable en CSV/XLSX pour 15 US$ (4 pages max., sans OCR). Devis pilote Excel/CSV : 25–60 US$.'],
+  de: ['PDF in CSV/XLSX umwandeln & Excel/CSV korrigieren', 'PDF-Katalog mit auswählbarem Text in CSV/XLSX umwandeln: 15 US$ (bis zu 4 Seiten, ohne OCR). Pilotangebot für Excel/CSV-Korrektur: 25–60 US$.'],
+  ja: ['PDFからCSV/XLSXへの変換とExcel/CSVの修正', 'テキスト選択可能なPDFカタログをCSV/XLSXに変換：15米ドル（最大4ページ、OCRなし）。Excel/CSV修正のお試し見積もり：25–60米ドル。'],
+  ko: ['PDF를 CSV/XLSX로 변환하고 Excel/CSV 수정', '텍스트 선택이 가능한 PDF 카탈로그를 CSV/XLSX로 변환: 미화 15달러(최대 4페이지, OCR 제외). Excel/CSV 수정 시범 견적: 미화 25–60달러.'],
+  'zh-CN': ['PDF 转 CSV/XLSX 及 Excel/CSV 修复', '将文本可选中的 PDF 产品目录转为 CSV/XLSX，15 美元（最多 4 页，不含 OCR）。Excel/CSV 修复试单报价：25–60 美元。'],
+  hi: ['PDF से CSV/XLSX में बदलाव और Excel/CSV सुधार', 'चयन योग्य टेक्स्ट वाले PDF कैटलॉग को CSV/XLSX में बदलें: US$15 (अधिकतम 4 पेज, OCR नहीं)। Excel/CSV सुधार का पायलट कोट: US$25–60।'],
+};
+
 export function renderServices(locale = 'en', origin, productCount = 12) {
   const html = servicesPage(productCount).replace('<a href="/services/">Dịch vụ</a>', '<a href="/services/" aria-current="page">Dịch vụ</a>');
-  return localizePage(html, locale, '/services/', origin);
+  const localized = localizePage(html, locale, '/services/', origin);
+  const [heading, summary] = serviceMetadata[locale];
+  const title = esc(heading + ' · Hipe Studio'), description = esc(summary);
+  return localized.replace(/<head>[^]*?<\/head>/, head => head
+    .replace(/<title>[^<]*<\/title>/, () => '<title>' + title + '</title>')
+    .replace(/(<meta (?:property="og:title"|name="twitter:title") content=")[^"]*(">)/g, (_, prefix, suffix) => prefix + title + suffix)
+    .replace(/(<meta (?:name="description"|property="og:description"|name="twitter:description") content=")[^"]*(">)/g, (_, prefix, suffix) => prefix + description + suffix));
 }
 
 export function renderHome(products, locale = 'en', origin) { return localizePage(home(products.map(resolveTableSnapRelease)), locale, '/', origin); }
