@@ -29,3 +29,27 @@ test('rejects missing, negative, non-integer units, and out-of-range percentages
     assert.throws(() => calculateProfit({ ...DEFAULTS, ...patch }), { name: 'ValidationError' });
   }
 });
+
+const noPeriodCosts = { ...DEFAULTS, listPrice: 20, unitCost: 8, discountRate: 0, feeRate: 0.1, fixedFee: 0, shipping: 0, refunds: 0, adSpend: 0 };
+
+test('zero period costs require zero sales with positive contribution', () => {
+  for (const units of [0, 1]) {
+    const result = calculateProfit({ ...noPeriodCosts, units });
+    assert.equal(result.breakEvenUnits, 0);
+    assert.equal(result.profit, units * 10);
+  }
+});
+
+test('positive period costs require at least one unit and round up at each threshold', () => {
+  for (const [fixedFee, expected] of [[Number.MIN_VALUE, 1], [0.01, 1], [20, 2], [21, 3]]) {
+    assert.equal(calculateProfit({ ...noPeriodCosts, fixedFee }).breakEvenUnits, expected, String(fixedFee));
+  }
+});
+
+test('nonpositive contribution keeps break-even unavailable even without period costs', () => {
+  for (const unitCost of [18, 19]) {
+    for (const fixedFee of [0, 1]) {
+      assert.equal(calculateProfit({ ...noPeriodCosts, unitCost, fixedFee }).breakEvenUnits, null);
+    }
+  }
+});
